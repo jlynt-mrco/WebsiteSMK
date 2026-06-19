@@ -1,0 +1,942 @@
+﻿<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+
+
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMK Nusantara | Profil Sekolah Modern</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    
+
+    <!-- Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+            <script>
+
+        (function() {
+
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+
+            const colorPresets = {
+
+            red: {
+
+                    50: '#fef2f2',
+
+                    100: '#fee2e2',
+
+                    200: '#fecaca',
+
+                    300: '#fca5a5',
+
+                    400: '#f87171',
+
+                    500: '#ef4444',
+
+                    600: '#dc2626',
+
+                    650: '#b91c1c',
+
+                    700: '#b91c1c',
+
+                    800: '#991b1b',
+
+                    900: '#7f1d1d',
+
+                    950: '#450a0a'
+
+                },
+
+                green: {
+
+                    50: '#f0fdf4',
+
+                    100: '#dcfce7',
+
+                    200: '#bbf7d0',
+
+                    300: '#86efac',
+
+                    400: '#1b7a4c',
+
+                    500: '#198754',
+
+                    600: '#135e3b',
+
+                    650: '#0f4c30',
+
+                    700: '#0d4029',
+
+                    800: '#0b3320',
+
+                    900: '#082618',
+
+                    950: '#05130c'
+
+                },
+
+                navy: {
+
+                    50: '#f0f4f8',
+
+                    100: '#dbe3ec',
+
+                    200: '#bdcbda',
+
+                    300: '#90abcb',
+
+                    400: '#5d85b7',
+
+                    500: '#3b659c',
+
+                    600: '#19396a',
+
+                    650: '#142e56',
+
+                    700: '#142e56',
+
+                    800: '#102443',
+
+                    900: '#0d1e37',
+
+                    950: '#07101f'
+
+                }
+
+            };
+
+            const r = {
+
+                red: '220, 38, 38',
+
+                green: '19, 94, 59',
+
+                navy: '25, 57, 106'
+
+            };
+
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+
+
+            window.tailwindConfigColors = {
+
+                primary: '#0f172a',
+
+                secondary: '#1e293b',
+
+                accent: '#fbbf24',
+
+                teal: '#14b8a6',
+
+                red: colorPresets[themeColor] || colorPresets.red
+
+            };
+
+        })();
+
+
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'sans-serif'],
+
+                        display: ['Outfit', 'sans-serif'],
+
+                    },
+
+                    colors: window.tailwindConfigColors,
+
+                    animation: {
+
+                        'spin-slow': 'spin 3s linear infinite',
+
+                        'marquee': 'marquee 25s linear infinite',
+
+                        'marquee-y': 'marqueeY 15s linear infinite',
+
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+
+                    },
+
+                    keyframes: {
+
+                        marquee: {
+
+                            '0%': { transform: 'translateX(0%)' },
+
+                            '100%': { transform: 'translateX(-50%)' },
+
+                        },
+
+                        marqueeY: {
+
+                            '0%': { transform: 'translateY(0%)' },
+
+                            '100%': { transform: 'translateY(-50%)' },
+
+                        },
+
+                        pulseGlow: {
+
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+
+
+
+</head>
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+
+<div id="preloader">
+
+        <div class="flex flex-col items-center">
+
+            <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12" stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+        <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+        <script src="../header/header.js"></script>
+
+<style>
+
+    .program-img-placeholder {
+
+        width: 100%;
+
+        aspect-ratio: 4 / 3;
+
+        border-radius: 16px;
+
+        border: 2px solid #e2e8f0;
+
+        background: #f8fafc;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        overflow: hidden;
+
+    }
+
+    .dark .program-img-placeholder {
+
+        border-color: #334155;
+
+        background: #1e293b;
+
+    }
+
+    .program-img-placeholder img {
+
+        width: 100%; height: 100%;
+
+        object-fit: cover; border-radius: 14px;
+
+    }
+
+    .program-label {
+
+        font-family: 'Outfit', sans-serif;
+
+        font-size: 0.78rem;
+
+        font-weight: 700;
+
+        letter-spacing: 0.12em;
+
+        text-transform: uppercase;
+
+        color: rgb(var(--brand-color, 220, 38, 38));
+
+        margin-bottom: 8px;
+
+    }
+
+    .program-divider {
+
+        width: 48px; height: 3px;
+
+        background: rgb(var(--brand-color, 220, 38, 38));
+
+        border-radius: 99px;
+
+        margin: 16px 0;
+
+    }
+
+    /* Rata kanan-kiri untuk semua paragraf deskripsi program */
+
+    #keahlian p.text-slate-600,
+
+    #keahlian p.text-slate-500 {
+
+        text-align: justify;
+
+    }
+
+</style>
+
+
+
+<main style="padding-top: 80px; min-height: 80vh;" class="bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+    <!-- Hero Header -->
+
+    <section class="pt-12 pb-6">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center gs-reveal">
+
+                <span class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Portal Informasi</span>
+
+                <h2 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white">
+
+                    KONSENTRASI KEAHLIAN
+
+                </h2>
+
+                <p class="text-slate-500 dark:text-slate-400 mt-2 font-semibold">SMKN 1 MOJOKERTO</p>
+
+                <div class="w-24 h-1 bg-red-600 mx-auto mt-4 rounded-full"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<section id="keahlian" class="py-12 bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-24">
+
+
+
+        <!-- ===== TKR ===== -->
+
+        <div id="tkr" class="flex flex-col md:flex-row items-center gap-14 gs-reveal">
+
+            <!-- Foto -->
+
+            <div class="w-full md:w-[48%] shrink-0">
+
+                <div class="program-img-placeholder">
+
+                    <!-- Ganti dengan <img src="../images/tkr.jpg" alt="TKR"> -->
+
+                </div>
+
+            </div>
+
+            <!-- Teks -->
+
+            <div class="w-full md:flex-1">
+
+                <p class="program-label">Program</p>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white leading-tight">
+
+                    Teknik Kendaraan Ringan
+
+                </h2>
+
+                <div class="program-divider"></div>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+
+                    Program TKR membekali siswa dengan kemampuan merawat, menganalisis, dan memperbaiki kendaraan bermotor roda empat secara menyeluruh — mulai dari sistem mesin, kelistrikan, hingga chassis dan transmisi, sesuai standar industri otomotif modern.
+
+                </p>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+
+                    Siswa akan menguasai teknologi injeksi (EFI), pembacaan scan tool diagnostik, serta prosedur servis berkala yang diterapkan di bengkel resmi. Pembelajaran berbasis praktik langsung menggunakan kendaraan dan peralatan berstandar industri.
+
+                </p>
+
+                <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-bold">
+
+                    <span class="font-bold text-red-600 dark:text-red-500">Prospek Kerja:</span>
+
+                    Teknisi Dealer Resmi, Mekanik Profesional, Quality Control Otomotif, Wirausaha Bengkel, Operator Alat Berat.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ===== DKV ===== -->
+
+        <div id="dkv" class="flex flex-col md:flex-row-reverse items-center gap-14 gs-reveal">
+
+            <!-- Foto -->
+
+            <div class="w-full md:w-[48%] shrink-0">
+
+                <div class="program-img-placeholder">
+
+                    <!-- Ganti dengan <img src="../images/dkv.jpg" alt="DKV"> -->
+
+                </div>
+
+            </div>
+
+            <!-- Teks -->
+
+            <div class="w-full md:flex-1">
+
+                <p class="program-label">Program</p>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white leading-tight">
+
+                    Desain Komunikasi Visual
+
+                </h2>
+
+                <div class="program-divider"></div>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+
+                    Program DKV mengembangkan kreativitas dan kemampuan komunikasi visual siswa melalui desain grafis, fotografi, videografi, animasi 2D/3D, serta produksi konten digital yang relevan dengan kebutuhan industri kreatif masa kini.
+
+                </p>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+
+                    Siswa belajar menggunakan software profesional seperti Adobe Illustrator, Photoshop, Premiere Pro, dan Blender. Kurikulum dirancang agar lulusan siap berkarya di agensi kreatif, studio desain, maupun sebagai freelancer independen.
+
+                </p>
+
+                <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-bold">
+
+                    <span class="font-bold text-red-600 dark:text-red-500">Prospek Kerja:</span>
+
+                    Graphic Designer, Videographer, Animator, UI/UX Designer, Content Creator, Illustrator.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ===== TKJ ===== -->
+
+        <div id="tkj" class="flex flex-col md:flex-row items-center gap-14 gs-reveal">
+
+            <!-- Foto -->
+
+            <div class="w-full md:w-[48%] shrink-0">
+
+                <div class="program-img-placeholder">
+
+                    <!-- Ganti dengan <img src="../images/tkj.jpg" alt="TKJ"> -->
+
+                </div>
+
+            </div>
+
+            <!-- Teks -->
+
+            <div class="w-full md:flex-1">
+
+                <p class="program-label">Program</p>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white leading-tight">
+
+                    Teknik Komputer Dan Jaringan
+
+                </h2>
+
+                <div class="program-divider"></div>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+
+                    Program TKJ mempersiapkan siswa untuk menguasai dunia teknologi informasi dan jaringan komputer — mencakup konfigurasi router & switch, instalasi server, administrasi sistem operasi berbasis Linux maupun Windows Server, serta dasar-dasar keamanan siber.
+
+                </p>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+
+                    Siswa mendapatkan pengalaman langsung membangun jaringan lokal (LAN/WAN), melakukan troubleshooting infrastruktur IT, hingga merancang topologi jaringan skala menengah. Program ini menjadi fondasi kuat bagi yang ingin berkarir di industri teknologi informasi.
+
+                </p>
+
+                <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-bold">
+
+                    <span class="font-bold text-red-600 dark:text-red-500">Prospek Kerja:</span>
+
+                    Network Administrator, System Engineer, IT Support, Cyber Security Analyst, Cloud Engineer.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ===== DPIB ===== -->
+
+        <div id="dpib" class="flex flex-col md:flex-row-reverse items-center gap-14 gs-reveal">
+
+            <!-- Foto -->
+
+            <div class="w-full md:w-[48%] shrink-0">
+
+                <div class="program-img-placeholder">
+
+                    <!-- Ganti dengan <img src="../images/dpib.jpg" alt="DPIB"> -->
+
+                </div>
+
+            </div>
+
+            <!-- Teks -->
+
+            <div class="w-full md:flex-1">
+
+                <p class="program-label">Program</p>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white leading-tight">
+
+                    Desain Permodelan Bangunan
+
+                </h2>
+
+                <div class="program-divider"></div>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+
+                    Program DPIB mengajarkan siswa cara merancang, memodelkan, dan menghitung anggaran bangunan menggunakan perangkat lunak arsitektur modern seperti AutoCAD, SketchUp, dan Revit. Siswa juga mempelajari gambar kerja, rencana anggaran biaya (RAB), serta prinsip green architecture.
+
+                </p>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+
+                    Kurikulum mencakup praktek lapangan langsung yang memperkenalkan siswa pada proses konstruksi nyata, mulai dari tahap perencanaan hingga pengawasan. Lulusan siap bekerja di perusahaan kontraktor, konsultan, maupun proyek pemerintah.
+
+                </p>
+
+                <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-bold">
+
+                    <span class="font-bold text-red-600 dark:text-red-500">Prospek Kerja:</span>
+
+                    Drafter Arsitektur, Estimator Proyek, Pengawas Konstruksi, Quantity Surveyor, Wirausaha Properti.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ===== TSM ===== -->
+
+        <div id="tsm" class="flex flex-col md:flex-row items-center gap-14 gs-reveal">
+
+            <!-- Foto -->
+
+            <div class="w-full md:w-[48%] shrink-0">
+
+                <div class="program-img-placeholder">
+
+                    <!-- Ganti dengan <img src="../images/tsm.jpg" alt="TSM"> -->
+
+                </div>
+
+            </div>
+
+            <!-- Teks -->
+
+            <div class="w-full md:flex-1">
+
+                <p class="program-label">Program</p>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white leading-tight">
+
+                    Teknik Sepeda Motor
+
+                </h2>
+
+                <div class="program-divider"></div>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+
+                    Program TSM membekali siswa dengan kompetensi merawat dan memperbaiki sepeda motor secara profesional — meliputi sistem mesin, transmisi CVT dan manual, suspensi, rem, serta kelistrikan kendaraan roda dua modern termasuk teknologi injeksi (EFI).
+
+                </p>
+
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+
+                    Pembelajaran dilakukan secara praktis menggunakan unit sepeda motor dan scan tool berstandar dealer resmi. Siswa juga dilatih soft skill pelayanan pelanggan dan manajemen bengkel sehingga siap berwirausaha mandiri maupun bergabung dengan jaringan bengkel nasional.
+
+                </p>
+
+                <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-bold">
+
+                    <span class="font-bold text-red-600 dark:text-red-500">Prospek Kerja:</span>
+
+                    Mekanik Dealer Resmi, Kepala Mekanik, Wirausaha Bengkel Motor, Teknisi Modifikasi, Assembling Operator.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+
+
+    <footer id="kontak" class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Col 1: Identity & Contact -->
+
+                <div class="space-y-6">
+
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+
+                        <span class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN 1 MOJOKERTO</span>
+
+                        <span class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+
+                    </p>
+
+                    <ul class="space-y-3 text-sm">
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="mailto:info@smkn1mojokerto.sch.id" class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+
+                        </li>
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+
+                        </li>
+
+                        <li class="flex items-start gap-3">
+
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur</span>
+
+                        </li>
+
+                    </ul>
+
+                    <div class="flex space-x-3">
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fas fa-globe text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-instagram text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-facebook-f text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-whatsapp text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-youtube text-sm"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 2: Menu Utama & Aplikasi Siswa -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Menu Utama</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="../index.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+
+                            <li><a href="profil.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a></li>
+
+                            <li><a href="keahlian.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi Keahlian</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+
+                            <li><a href="spmb.html" class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Layanan Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Perpustakaan Digital</a>
+
+                            </li>
+
+                            <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Bursa Kerja Khusus (BKK)</a></li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Layanan Konseling</a>
+
+                            </li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Sistem Informasi Akademik</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 3: Berita Sekolah & Pengunjung Website -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Berita Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kegiatan Sekolah</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Prestasi</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Pengumuman</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kemitraan & Kerja Sama</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Karya & Inovasi Siswa</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Jam Pelayanan</h4>
+
+                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+
+                            <li class="flex justify-between"><span>Senin - Kamis:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Jumat:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span
+
+                                    class="font-bold text-red-600 font-bold">Tutup</span></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 4: Lokasi Sekolah -->
+
+                <div>
+
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Lokasi Sekolah</h4>
+
+                    <div class="w-full overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+
+                        <iframe src="https://maps.google.com/maps?q=SMKN%201%20Mojokerto&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-48 border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom: Partner Logos & Copyright -->
+
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <!-- Partner logos in grayscale, colored on hover -->
+
+                <div class="flex flex-wrap items-center gap-6 opacity-75 hover:opacity-100 transition-opacity">
+
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Partner Kami:</span>
+
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-black tracking-widest text-slate-400 dark:text-slate-500">
+
+                        <span class="hover:text-red-600 transition cursor-default">INFRA</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">JAGOAN HOSTING</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">KOMDIGI</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">MASPION IT</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">GARUDA SPARK</span>
+
+                    </div>
+
+                </div>
+
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+<button id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-teal text-white flex items-center justify-center neon-btn opacity-0 invisible transition-all duration-300 z-50">
+
+        <i class="fas fa-fan animate-spin-slow text-xl"></i>
+
+    </button>
+
+<div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center opacity-0 transition-opacity duration-300">
+
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-accent text-3xl"><i class="fas fa-times"></i></button>
+
+        <img id="lightbox-img" src="" alt="Zoomed image" class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+
+    </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+<script src="../main.js"></script>
+
+
+
+</body></html>
+

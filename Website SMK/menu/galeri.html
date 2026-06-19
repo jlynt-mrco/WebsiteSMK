@@ -1,0 +1,1318 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="scroll-smooth">
+
+
+
+<head>
+
+
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMK Nusantara | Profil Sekolah Modern</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link
+
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800;900&amp;display=swap"
+
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+    <!-- Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+            <script>
+
+        (function() {
+
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+
+            const colorPresets = {
+
+            red: {
+
+                    50: '#fef2f2',
+
+                    100: '#fee2e2',
+
+                    200: '#fecaca',
+
+                    300: '#fca5a5',
+
+                    400: '#f87171',
+
+                    500: '#ef4444',
+
+                    600: '#dc2626',
+
+                    650: '#b91c1c',
+
+                    700: '#b91c1c',
+
+                    800: '#991b1b',
+
+                    900: '#7f1d1d',
+
+                    950: '#450a0a'
+
+                },
+
+                green: {
+
+                    50: '#f0fdf4',
+
+                    100: '#dcfce7',
+
+                    200: '#bbf7d0',
+
+                    300: '#86efac',
+
+                    400: '#1b7a4c',
+
+                    500: '#198754',
+
+                    600: '#135e3b',
+
+                    650: '#0f4c30',
+
+                    700: '#0d4029',
+
+                    800: '#0b3320',
+
+                    900: '#082618',
+
+                    950: '#05130c'
+
+                },
+
+                navy: {
+
+                    50: '#f0f4f8',
+
+                    100: '#dbe3ec',
+
+                    200: '#bdcbda',
+
+                    300: '#90abcb',
+
+                    400: '#5d85b7',
+
+                    500: '#3b659c',
+
+                    600: '#19396a',
+
+                    650: '#142e56',
+
+                    700: '#142e56',
+
+                    800: '#102443',
+
+                    900: '#0d1e37',
+
+                    950: '#07101f'
+
+                }
+
+            };
+
+            const r = {
+
+                red: '220, 38, 38',
+
+                green: '19, 94, 59',
+
+                navy: '25, 57, 106'
+
+            };
+
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+
+
+            window.tailwindConfigColors = {
+
+                primary: '#0f172a',
+
+                secondary: '#1e293b',
+
+                accent: '#fbbf24',
+
+                teal: '#14b8a6',
+
+                red: colorPresets[themeColor] || colorPresets.red
+
+            };
+
+        })();
+
+
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'sans-serif'],
+
+                        display: ['Outfit', 'sans-serif'],
+
+                    },
+
+                    colors: window.tailwindConfigColors,
+
+                    animation: {
+
+                        'spin-slow': 'spin 3s linear infinite',
+
+                        'marquee': 'marquee 25s linear infinite',
+
+                        'marquee-y': 'marqueeY 15s linear infinite',
+
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+
+                    },
+
+                    keyframes: {
+
+                        marquee: {
+
+                            '0%': { transform: 'translateX(0%)' },
+
+                            '100%': { transform: 'translateX(-50%)' },
+
+                        },
+
+                        marqueeY: {
+
+                            '0%': { transform: 'translateY(0%)' },
+
+                            '100%': { transform: 'translateY(-50%)' },
+
+                        },
+
+                        pulseGlow: {
+
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+
+
+
+</head>
+
+
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+
+    <div id="preloader">
+
+        <div class="flex flex-col items-center">
+
+            <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none"
+
+                xmlns="http://www.w3.org/2000/svg">
+
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12"
+
+                    stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+            <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+            <script src="../header/header.js"></script>
+
+    <main style="padding-top: 80px; min-height: 80vh;"
+
+        class="bg-slate-50 dark:bg-primary text-slate-800 dark:text-slate-100 transition-colors duration-500">
+
+        <!-- Hero Header -->
+
+        <section class="pt-12 pb-6">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center gs-reveal">
+
+                    <span
+
+                        class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Portal
+
+                        Informasi</span>
+
+                    <h2 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white">
+
+                        GALERI KEGIATAN
+
+                    </h2>
+
+                    <p class="text-slate-500 dark:text-slate-400 mt-2 font-semibold">SMKN 1 MOJOKERTO</p>
+
+                    <div class="w-24 h-1 bg-red-600 mx-auto mt-4 rounded-full"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== ALBUM GRID VIEW ===== -->
+
+        <section id="album-list-view" class="py-6">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+
+                <!-- Grid 4 Kolom (Dinamis) -->
+
+                <div id="albums-grid-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 gs-reveal">
+
+                    <!-- Album cards will be injected dynamically -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== ALBUM DETAIL VIEW ===== -->
+
+        <section id="album-detail-view" class="py-12 hidden">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+
+                <div class="flex items-center justify-between mb-8">
+
+                    <button onclick="backToGallery()"
+
+                        class="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-red-600 transition font-bold text-sm bg-white dark:bg-secondary border border-slate-200 dark:border-slate-700 px-4 py-2 rounded-full shadow-sm">
+
+                        <i class="fas fa-arrow-left"></i> Kembali ke Galeri
+
+                    </button>
+
+                </div>
+
+
+
+                <div class="text-center mb-12">
+
+                    <h2 id="detail-title"
+
+                        class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white mb-2">
+
+                        Nama Album
+
+                    </h2>
+
+                    <p id="detail-subtitle" class="text-slate-500 dark:text-slate-400">
+
+                        Berikut ini beberapa dokumentasi kegiatan :
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- Grid 12 Foto -->
+
+                <div id="detail-images-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+
+                    <!-- Diisi via JS -->
+
+                </div>
+
+
+
+                <!-- Navigasi / Pagination -->
+
+                <div class="flex items-center justify-between max-w-xs mx-auto">
+
+                    <button onclick="navigateAlbum('prev')"
+
+                        class="w-12 h-12 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center transition shadow-md">
+
+                        <i class="fas fa-chevron-left text-lg"></i>
+
+                    </button>
+
+                    <button onclick="navigateAlbum('next')"
+
+                        class="w-12 h-12 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center transition shadow-md">
+
+                        <i class="fas fa-chevron-right text-lg"></i>
+
+                    </button>
+
+                </div>
+
+
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <footer id="kontak"
+
+        class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Col 1: Identity & Contact -->
+
+                <div class="space-y-6">
+
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+
+                        <span
+
+                            class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN
+
+                            1 MOJOKERTO</span>
+
+                        <span
+
+                            class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+
+                    </p>
+
+                    <ul class="space-y-3 text-sm">
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="mailto:info@smkn1mojokerto.sch.id"
+
+                                class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+
+                        </li>
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+
+                        </li>
+
+                        <li class="flex items-start gap-3">
+
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota
+
+                                Mojokerto, Jawa Timur</span>
+
+                        </li>
+
+                    </ul>
+
+                    <div class="flex space-x-3">
+
+                        <a href="#"
+
+                            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fas fa-globe text-sm"></i>
+
+                        </a>
+
+                        <a href="#"
+
+                            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-instagram text-sm"></i>
+
+                        </a>
+
+                        <a href="#"
+
+                            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-facebook-f text-sm"></i>
+
+                        </a>
+
+                        <a href="#"
+
+                            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-whatsapp text-sm"></i>
+
+                        </a>
+
+                        <a href="#"
+
+                            class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-youtube text-sm"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 2: Menu Utama & Aplikasi Siswa -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Menu Utama</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="../index.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+
+                            <li><a href="profil.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a>
+
+                            </li>
+
+                            <li><a href="keahlian.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi
+
+                                    Keahlian</a></li>
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+
+                            <li><a href="spmb.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Layanan Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Perpustakaan Digital</a>
+
+                            </li>
+
+                            <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Bursa Kerja Khusus (BKK)</a></li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Layanan Konseling</a>
+
+                            </li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Sistem Informasi Akademik</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 3: Berita Sekolah & Pengunjung Website -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Berita Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Kegiatan Sekolah</a>
+
+                            </li>
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Prestasi</a></li>
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Pengumuman</a></li>
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Kemitraan & Kerja
+
+                                    Sama</a></li>
+
+                            <li><a href="berita.html"
+
+                                    class="hover:text-red-600 dark:hover:text-red-500 transition">Karya & Inovasi
+
+                                    Siswa</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Jam Pelayanan</h4>
+
+                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+
+                            <li class="flex justify-between"><span>Senin - Kamis:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Jumat:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span
+
+                                    class="font-bold text-red-600 font-bold">Tutup</span></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 4: Lokasi Sekolah -->
+
+                <div>
+
+                    <h4
+
+                        class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                        Lokasi Sekolah</h4>
+
+                    <div
+
+                        class="w-full overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+
+                        <iframe
+
+                            src="https://maps.google.com/maps?q=SMKN%201%20Mojokerto&t=&z=14&ie=UTF8&iwloc=&output=embed"
+
+                            class="w-full h-48 border-0" allowfullscreen="" loading="lazy"
+
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom: Partner Logos & Copyright -->
+
+            <div
+
+                class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <!-- Partner logos in grayscale, colored on hover -->
+
+                <div class="flex flex-wrap items-center gap-6 opacity-75 hover:opacity-100 transition-opacity">
+
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Partner Kami:</span>
+
+                    <div
+
+                        class="flex flex-wrap items-center gap-4 text-xs font-black tracking-widest text-slate-400 dark:text-slate-500">
+
+                        <span class="hover:text-red-600 transition cursor-default">INFRA</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">JAGOAN HOSTING</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">KOMDIGI</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">MASPION IT</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">GARUDA SPARK</span>
+
+                    </div>
+
+                </div>
+
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <button id="scrollTopBtn"
+
+        class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center neon-btn opacity-0 invisible transition-all duration-300 z-50">
+
+        <i class="fas fa-arrow-up text-xl"></i>
+
+    </button>
+
+
+
+    <div id="lightbox"
+
+        class="fixed inset-0 z-[100] bg-black/95 hidden items-center justify-center opacity-0 transition-opacity duration-300">
+
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-red-500 text-3xl"><i
+
+                class="fas fa-times"></i></button>
+
+        <img id="lightbox-img" src="" alt="Zoomed image"
+
+            class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <script src="../main.js"></script>
+
+    <script src="../db.js"></script>
+
+
+
+    <!-- ===== GALLERY CONTROLLER SCRIPT ===== -->
+
+    <script>
+
+        const initialAlbumData = {
+
+            "pameran-karya": {
+
+                title: "Pameran Karya Siswa",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "omni-sains": {
+
+                title: "OMNI Sains Indonesia",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1530210124221-d342b1235018?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1445620466293-d731999d714d?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1554475901-4538ddfbccc2?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1579389083046-e3df9c2b3325?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "jambore-aino": {
+
+                title: "Jambore AINO 2025",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1533240332313-0db49b439ad3?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1508873696983-2df519f0397e?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1501555088652-021faa106b9b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "pagelaran-budaya": {
+
+                title: "Pagelaran Kebudayaan",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1508962914676-134849a727f0?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1484755560693-a4074577af3a?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1481886107889-be2a7de3fe67?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "hut-pgri": {
+
+                title: "HUT PGRI Ke-79",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1544535830-9df3f56fff6a?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1501290791795-1424f0576e4e?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1588072432836-e10032774350?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1510531704581-5b2870972060?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "in-house-training": {
+
+                title: "In House Training 2024",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1515187029135-18ee286d815b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1542744094-2ab25be78b90?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-15222071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "pengurus-osis": {
+
+                title: "Pengurus Osis 2024-2025",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1531545514256-b1400bc00f31?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1515187029135-18ee286d815b?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            },
+
+            "kunjungan-prakerin": {
+
+                title: "Kunjungan Prakerin",
+
+                images: [
+
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1537462715879-360eeb61a0bc?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1563770660941-20978e870e26?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1581092335397-9583fe92d232?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?q=80&w=800&auto=format&fit=crop",
+
+                    "https://images.unsplash.com/photo-1513828742140-ccaa34f3be09?q=80&w=800&auto=format&fit=crop"
+
+                ]
+
+            }
+
+        };
+
+
+
+        let albumData = {};
+
+        let albumKeys = [];
+
+
+
+        async function initGallery() {
+
+            albumData = await DB.load('albumData', initialAlbumData);
+
+            albumKeys = Object.keys(albumData);
+
+            renderAlbums();
+
+            handleHashChange();
+
+        }
+
+
+
+        function renderAlbums() {
+
+            const container = document.getElementById('albums-grid-container');
+
+            if (!container) return;
+
+            container.innerHTML = Object.keys(albumData).map(key => {
+
+                const album = albumData[key];
+
+                const coverImage = album.images && album.images.length > 0 ? album.images[0] : 'https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=800&auto=format&fit=crop';
+
+                return `
+
+                    <div class="bg-white dark:bg-secondary rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition duration-300 flex flex-col animate-fade-in">
+
+                        <div class="aspect-square bg-slate-100 dark:bg-slate-800 overflow-hidden">
+
+                            <img src="${coverImage}"
+
+                                alt="${album.title}"
+
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+
+                        </div>
+
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+
+                            <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 leading-snug">${album.title}</h4>
+
+                            <button onclick="showAlbum('${key}')"
+
+                                class="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs py-2.5 px-4 rounded-lg transition text-center">
+
+                                Masuk ke Album
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                `;
+
+            }).join('');
+
+        }
+
+
+
+        let currentAlbumId = "";
+
+
+
+        // Trigger dynamic rendering on window load
+
+        initGallery();
+
+;
+
+
+
+        function showAlbum(albumId) {
+
+            if (!albumData[albumId]) return;
+
+            currentAlbumId = albumId;
+
+            window.location.hash = albumId;
+
+
+
+            document.getElementById('detail-title').innerText = albumData[albumId].title;
+
+
+
+            const grid = document.getElementById('detail-images-grid');
+
+            grid.innerHTML = "";
+
+
+
+            albumData[albumId].images.forEach((imgUrl, idx) => {
+
+                const item = document.createElement('div');
+
+                item.className = "relative group aspect-video rounded-xl overflow-hidden cursor-pointer bg-slate-100 dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-800";
+
+                item.onclick = () => openLightbox(imgUrl);
+
+
+
+                item.innerHTML = `
+
+                <img src="${imgUrl}" alt="Dokumentasi ${idx + 1}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+
+                    <i class="fas fa-search-plus text-white text-2xl"></i>
+
+                </div>
+
+            `;
+
+                grid.appendChild(item);
+
+            });
+
+
+
+            document.getElementById('album-list-view').classList.add('hidden');
+
+            document.getElementById('album-detail-view').classList.remove('hidden');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        }
+
+
+
+        function backToGallery() {
+
+            window.location.hash = "";
+
+            document.getElementById('album-detail-view').classList.add('hidden');
+
+            document.getElementById('album-list-view').classList.remove('hidden');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        }
+
+
+
+        function navigateAlbum(direction) {
+
+            if (!currentAlbumId) return;
+
+            let index = albumKeys.indexOf(currentAlbumId);
+
+            if (direction === 'next') {
+
+                index = (index + 1) % albumKeys.length;
+
+            } else {
+
+                index = (index - 1 + albumKeys.length) % albumKeys.length;
+
+            }
+
+            showAlbum(albumKeys[index]);
+
+        }
+
+
+
+        function handleHashChange() {
+
+            const hash = window.location.hash.substring(1);
+
+            if (hash && albumData[hash]) {
+
+                showAlbum(hash);
+
+            } else {
+
+                backToGallery();
+
+            }
+
+        }
+
+
+
+        // Lightbox Controls
+
+        function openLightbox(url) {
+
+            const lightbox = document.getElementById('lightbox');
+
+            const img = document.getElementById('lightbox-img');
+
+            img.src = url;
+
+            lightbox.classList.remove('hidden');
+
+            lightbox.classList.add('flex');
+
+            setTimeout(() => {
+
+                lightbox.classList.remove('opacity-0');
+
+                img.classList.remove('scale-95');
+
+            }, 50);
+
+        }
+
+
+
+        function closeLightbox() {
+
+            const lightbox = document.getElementById('lightbox');
+
+            const img = document.getElementById('lightbox-img');
+
+            lightbox.classList.add('opacity-0');
+
+            img.classList.add('scale-95');
+
+            setTimeout(() => {
+
+                lightbox.classList.add('hidden');
+
+                lightbox.classList.remove('flex');
+
+            }, 300);
+
+        }
+
+
+
+        window.addEventListener('hashchange', handleHashChange);
+
+    </script>
+
+
+
+</body>
+
+
+
+</html>
+

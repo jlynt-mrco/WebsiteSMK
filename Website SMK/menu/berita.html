@@ -1,0 +1,1366 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="scroll-smooth">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Berita Terkini | SMKN 1 MOJOKERTO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+            <script>
+
+        (function() {
+
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+
+            const colorPresets = {
+
+            red: {
+
+                    50: '#fef2f2',
+
+                    100: '#fee2e2',
+
+                    200: '#fecaca',
+
+                    300: '#fca5a5',
+
+                    400: '#f87171',
+
+                    500: '#ef4444',
+
+                    600: '#dc2626',
+
+                    650: '#b91c1c',
+
+                    700: '#b91c1c',
+
+                    800: '#991b1b',
+
+                    900: '#7f1d1d',
+
+                    950: '#450a0a'
+
+                },
+
+                green: {
+
+                    50: '#f0fdf4',
+
+                    100: '#dcfce7',
+
+                    200: '#bbf7d0',
+
+                    300: '#86efac',
+
+                    400: '#1b7a4c',
+
+                    500: '#198754',
+
+                    600: '#135e3b',
+
+                    650: '#0f4c30',
+
+                    700: '#0d4029',
+
+                    800: '#0b3320',
+
+                    900: '#082618',
+
+                    950: '#05130c'
+
+                },
+
+                navy: {
+
+                    50: '#f0f4f8',
+
+                    100: '#dbe3ec',
+
+                    200: '#bdcbda',
+
+                    300: '#90abcb',
+
+                    400: '#5d85b7',
+
+                    500: '#3b659c',
+
+                    600: '#19396a',
+
+                    650: '#142e56',
+
+                    700: '#142e56',
+
+                    800: '#102443',
+
+                    900: '#0d1e37',
+
+                    950: '#07101f'
+
+                }
+
+            };
+
+            const r = {
+
+                red: '220, 38, 38',
+
+                green: '19, 94, 59',
+
+                navy: '25, 57, 106'
+
+            };
+
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+
+
+            window.tailwindConfigColors = {
+
+                primary: '#0f172a',
+
+                secondary: '#1e293b',
+
+                accent: '#fbbf24',
+
+                teal: '#14b8a6',
+
+                red: colorPresets[themeColor] || colorPresets.red
+
+            };
+
+        })();
+
+
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'sans-serif'],
+
+                        display: ['Outfit', 'sans-serif'],
+
+                    },
+
+                    colors: window.tailwindConfigColors,
+
+                    animation: {
+
+                        'spin-slow': 'spin 3s linear infinite',
+
+                        'marquee': 'marquee 25s linear infinite',
+
+                        'marquee-y': 'marqueeY 15s linear infinite',
+
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+
+                    },
+
+                    keyframes: {
+
+                        marquee: {
+
+                            '0%': { transform: 'translateX(0%)' },
+
+                            '100%': { transform: 'translateX(-50%)' },
+
+                        },
+
+                        marqueeY: {
+
+                            '0%': { transform: 'translateY(0%)' },
+
+                            '100%': { transform: 'translateY(-50%)' },
+
+                        },
+
+                        pulseGlow: {
+
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+
+    <style>
+
+        /* Thin & beautiful scrollbar for the modal */
+
+        .custom-scrollbar::-webkit-scrollbar {
+
+            width: 6px;
+
+            height: 6px;
+
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+
+            background: transparent;
+
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+
+            background: rgba(156, 163, 175, 0.4);
+
+            border-radius: 9999px;
+
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+
+            background: rgba(239, 68, 68, 0.8);
+
+        }
+
+        .custom-scrollbar {
+
+            scrollbar-width: thin;
+
+            scrollbar-color: rgba(156, 163, 175, 0.4) transparent;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+
+
+
+<!-- Preloader -->
+
+<div id="preloader">
+
+    <div class="flex flex-col items-center">
+
+        <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12" stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+
+        </svg>
+
+    </div>
+
+</div>
+
+
+
+<!-- Navbar -->
+
+        <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+        <script src="../header/header.js"></script>
+
+
+
+
+
+
+
+<!-- Main Content -->
+
+<main style="padding-top: 80px; min-height: 80vh;" class="bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+    <!-- Hero Header -->
+
+    <section class="pt-12 pb-6">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center gs-reveal">
+
+                <span class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Portal Informasi</span>
+
+                <h2 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white">
+
+                    BERITA TERKINI
+
+                </h2>
+
+                <p class="text-slate-500 dark:text-slate-400 mt-2 font-semibold">SMKN 1 MOJOKERTO</p>
+
+                <div class="w-24 h-1 bg-red-600 mx-auto mt-4 rounded-full"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="py-6 bg-slate-50 dark:bg-primary">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+
+            <!-- Search Bar -->
+
+            <div class="relative mb-6">
+
+                <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+
+                <input id="search-input" type="text" placeholder="Cari berita..."
+
+                    class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-red-500 shadow-sm"
+
+                    oninput="filterBerita()">
+
+            </div>
+
+
+
+            <!-- Category Filters -->
+
+            <div class="flex flex-wrap gap-2 mb-8" id="category-filters">
+
+                <button onclick="setCategory('Semua', this)" class="cat-btn active px-4 py-1.5 rounded-full text-sm font-semibold bg-red-600 text-white transition">Semua</button>
+
+                <button onclick="setCategory('Prestasi', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Prestasi</button>
+
+                <button onclick="setCategory('Kegiatan Sekolah', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Kegiatan Sekolah</button>
+
+                <button onclick="setCategory('Pengumuman', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Pengumuman</button>
+
+                <button onclick="setCategory('Kemitraan & Kerja Sama', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Kemitraan &amp; Kerja Sama</button>
+
+                <button onclick="setCategory('Karya & Inovasi Siswa', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Karya &amp; Inovasi Siswa</button>
+
+                <button onclick="setCategory('Artikel & Edukasi', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Artikel &amp; Edukasi</button>
+
+                <button onclick="setCategory('Alumni', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">Alumni</button>
+
+            </div>
+
+
+
+            <!-- News Grid -->
+
+            <div id="berita-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10"></div>
+
+
+
+            <!-- Empty state -->
+
+            <div id="empty-state" class="hidden text-center py-20 text-slate-400">
+
+                <i class="fas fa-newspaper text-5xl mb-4"></i>
+
+                <p class="text-lg font-medium">Tidak ada berita ditemukan.</p>
+
+            </div>
+
+
+
+            <!-- Pagination -->
+
+            <div class="flex items-center justify-between mt-8">
+
+                <button id="prev-btn" onclick="changePage(-1)" class="w-10 h-10 rounded-full bg-red-100 dark:bg-slate-800 text-red-600 dark:text-slate-300 flex items-center justify-center hover:bg-red-600 hover:text-white transition disabled:opacity-30 disabled:cursor-not-allowed">
+
+                    <i class="fas fa-chevron-left text-sm"></i>
+
+                </button>
+
+                <div id="page-numbers" class="flex items-center gap-2"></div>
+
+                <button id="next-btn" onclick="changePage(1)" class="w-10 h-10 rounded-full bg-red-100 dark:bg-slate-800 text-red-600 dark:text-slate-300 flex items-center justify-center hover:bg-red-600 hover:text-white transition">
+
+                    <i class="fas fa-chevron-right text-sm"></i>
+
+                </button>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- Footer -->
+
+    <footer id="kontak" class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Col 1: Identity & Contact -->
+
+                <div class="space-y-6">
+
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+
+                        <span class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN 1 MOJOKERTO</span>
+
+                        <span class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+
+                    </p>
+
+                    <ul class="space-y-3 text-sm">
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="mailto:info@smkn1mojokerto.sch.id" class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+
+                        </li>
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+
+                        </li>
+
+                        <li class="flex items-start gap-3">
+
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur</span>
+
+                        </li>
+
+                    </ul>
+
+                    <div class="flex space-x-3">
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fas fa-globe text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-instagram text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-facebook-f text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-whatsapp text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-youtube text-sm"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 2: Menu Utama & Aplikasi Siswa -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Menu Utama</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="../index.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+
+                            <li><a href="profil.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a></li>
+
+                            <li><a href="keahlian.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi Keahlian</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+
+                            <li><a href="spmb.html" class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Layanan Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Perpustakaan Digital</a>
+
+                            </li>
+
+                            <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Bursa Kerja Khusus (BKK)</a></li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Layanan Konseling</a>
+
+                            </li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Sistem Informasi Akademik</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 3: Berita Sekolah & Pengunjung Website -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Berita Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kegiatan Sekolah</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Prestasi</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Pengumuman</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kemitraan & Kerja Sama</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Karya & Inovasi Siswa</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Jam Pelayanan</h4>
+
+                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+
+                            <li class="flex justify-between"><span>Senin - Kamis:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Jumat:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span
+
+                                    class="font-bold text-red-600 font-bold">Tutup</span></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 4: Lokasi Sekolah -->
+
+                <div>
+
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Lokasi Sekolah</h4>
+
+                    <div class="w-full overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+
+                        <iframe src="https://maps.google.com/maps?q=SMKN%201%20Mojokerto&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-48 border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom: Partner Logos & Copyright -->
+
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <!-- Partner logos in grayscale, colored on hover -->
+
+                <div class="flex flex-wrap items-center gap-6 opacity-75 hover:opacity-100 transition-opacity">
+
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Partner Kami:</span>
+
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-black tracking-widest text-slate-400 dark:text-slate-500">
+
+                        <span class="hover:text-red-600 transition cursor-default">INFRA</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">JAGOAN HOSTING</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">KOMDIGI</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">MASPION IT</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">GARUDA SPARK</span>
+
+                    </div>
+
+                </div>
+
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+<button id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center opacity-0 invisible transition-all duration-300 z-50 hover:bg-red-700 shadow-lg">
+
+    <i class="fas fa-arrow-up text-lg"></i>
+
+</button>
+
+
+
+<!-- Modal Detail Berita (Blog Style) -->
+
+<div id="berita-modal" class="fixed inset-0 z-[100] bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-2 md:p-6 transition-all duration-300 opacity-0">
+
+    <div class="bg-white dark:bg-slate-900 rounded-3xl w-full max-w-6xl max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl border border-slate-100 dark:border-slate-800 transform scale-95 transition-transform duration-300 relative flex flex-col">
+
+        <!-- Close Button (Absolute floating) -->
+
+        <button onclick="closeBeritaModal()" class="absolute top-4 right-4 z-50 w-10 h-10 rounded-full bg-black/60 hover:bg-red-600 text-white flex items-center justify-center transition shadow-lg">
+
+            <i class="fas fa-times text-lg"></i>
+
+        </button>
+
+
+
+        <div id="modal-content" class="p-6 md:p-10">
+
+            <!-- Content will be injected dynamically -->
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script src="../main.js"></script>
+
+<script src="../db.js"></script>
+
+<script>
+
+// ── Data Berita (Fallback Default) ──────────────────────────────────
+
+const initialBerita = [
+
+    { id:1,  judul:'Siswa SMKN 1 MOJOKERTO Raih Juara 1 LKS Tingkat Provinsi', kategori:'Prestasi',             tanggal:'2025-11-27', gambar:'https://images.unsplash.com/photo-1544717305-2782549b5136?w=600&auto=format&fit=crop' },
+
+    { id:2,  judul:'Upacara Peringatan Hari Pahlawan Berlangsung Khidmat', kategori:'Kegiatan Sekolah',         tanggal:'2025-11-24', gambar:'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&auto=format&fit=crop' },
+
+    { id:3,  judul:'Dies Natalis SMKN 1 MOJOKERTO ke-6: Perayaan Kreativitas', kategori:'Kegiatan Sekolah',     tanggal:'2025-11-20', gambar:'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop' },
+
+    { id:4,  judul:'Siswa XII Raih Juara 3 FITCOM 3.0 di Universitas Dinamika', kategori:'Prestasi',            tanggal:'2025-11-17', gambar:'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&auto=format&fit=crop' },
+
+    { id:5,  judul:'MoU dengan PT Astra International Ditandatangani Resmi',    kategori:'Kemitraan & Kerja Sama', tanggal:'2025-11-13', gambar:'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&auto=format&fit=crop' },
+
+    { id:6,  judul:'Tidak Sekadar Ziarah: Memupuk Semangat Nasionalisme Siswa', kategori:'Kegiatan Sekolah',    tanggal:'2025-11-10', gambar:'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&auto=format&fit=crop' },
+
+    { id:7,  judul:'Siswa TKJ Jalani TKA sebagai Langkah Menuju Kompetensi',   kategori:'Kegiatan Sekolah',     tanggal:'2025-11-06', gambar:'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop' },
+
+    { id:8,  judul:'SMKN 1 MOJOKERTO Loloskan Dua Inovasi ke FIKSI Nasional',  kategori:'Karya & Inovasi Siswa', tanggal:'2025-11-03', gambar:'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop' },
+
+    { id:9,  judul:'Penerimaan Peserta Didik Baru Tahun Ajaran 2026/2027',      kategori:'Pengumuman',           tanggal:'2025-10-28', gambar:'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&auto=format&fit=crop' },
+
+    { id:10, judul:'Workshop Desain Grafis Bersama Alumni Sukses DKV',          kategori:'Alumni',               tanggal:'2025-10-20', gambar:'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&auto=format&fit=crop' },
+
+    { id:11, judul:'Tips Sukses Menghadapi Ujian Kompetensi Keahlian',          kategori:'Artikel & Edukasi',    tanggal:'2025-10-15', gambar:'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&auto=format&fit=crop' },
+
+    { id:12, judul:'Kunjungan Industri Siswa TSM ke Yamaha Motor Indonesia',    kategori:'Kegiatan Sekolah',     tanggal:'2025-10-10', gambar:'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop' },
+
+];
+
+
+
+// Rich news contents initializer (Multiple photos & Detailed descriptions)
+
+initialBerita.forEach(b => {
+
+    // Generate related photos
+
+    b.galeri = [
+
+        b.gambar,
+
+        'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop',
+
+        'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop',
+
+        'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop'
+
+    ];
+
+    b.penulis = "Humas SKANESA";
+
+    b.dibaca = Math.floor(Math.random() * 4) + 2 + " Menit Baca";
+
+    b.dilihat = Math.floor(Math.random() * 400) + 150 + " Dilihat";
+
+    
+
+    if (b.id === 1) {
+
+        b.deskripsi = `
+
+            <p class="mb-4">Kabar membanggakan menyelimuti keluarga besar SMKN 1 MOJOKERTO (SKANESA). Salah satu siswa terbaik kami dari konsentrasi keahlian Teknik Kendaraan Ringan (TKR) berhasil membawa pulang trophy <strong>Juara 1</strong> dalam Lomba Kompetensi Siswa (LKS) Tingkat Provinsi Jawa Timur.</p>
+
+            <p class="mb-4">Lomba yang diikuti oleh ratusan sekolah vokasi terbaik ini menguji ketahanan fisik, pemecahan masalah mesin secara presisi, serta penyetelan sistem kelistrikan otomotif modern. Dengan bimbingan intensif dari guru pendamping, siswa kami berhasil mengungguli seluruh peserta dengan poin yang sangat memuaskan.</p>
+
+            <blockquote class="border-l-4 border-red-600 pl-4 my-6 italic text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/40 py-2 pr-2 rounded-r-lg">"Prestasi ini tidak lepas dari dedikasi tiada henti, latihan terjadwal di bengkel standar industri sekolah, serta doa restu dari orang tua dan seluruh guru," ungkap sang juara penuh haru.</blockquote>
+
+            <p class="mb-4">Dengan hasil ini, SMKN 1 MOJOKERTO akan mewakili Jawa Timur ke ajang LKS Tingkat Nasional. Manajemen sekolah berkomitmen penuh mendukung kesiapan teknis dan mental demi meraih prestasi puncak tingkat nasional.</p>
+
+        `;
+
+    } else if (b.id === 2) {
+
+        b.deskripsi = `
+
+            <p class="mb-4">Peringatan Hari Pahlawan tahun ini dilaksanakan secara meriah dan khidmat di halaman utama SMKN 1 MOJOKERTO. Seluruh guru, tenaga kependidikan, serta perwakilan siswa hadir dengan mengenakan pakaian adat tradisional dan kostum pejuang tempo dulu.</p>
+
+            <p class="mb-4">Bertindak selaku inspektur upacara, Kepala Sekolah menekankan bahwa pahlawan masa kini adalah generasi muda yang menguasai ilmu pengetahuan, teknologi, serta memiliki moral dan akhlak yang mulia. Beliau berpesan agar siswa-siswi mengisi kemerdekaan dengan karya nyata dan kreativitas tanpa batas.</p>
+
+            <p class="mb-4">Di akhir upacara, suasana haru sekaligus semangat membara dirasakan oleh seluruh hadirin saat penampilan teatrikal drama kolosal perjuangan Arek-Arek Suroboyo dibawakan dengan apik oleh ekstrakurikuler Teater SKANESA.</p>
+
+        `;
+
+    } else if (b.id === 3) {
+
+        b.deskripsi = `
+
+            <p class="mb-4">Kemeriahan perayaan Dies Natalis ke-6 SMKN 1 MOJOKERTO sukses mencuri perhatian publik. Acara yang bertajuk "Sinergi Kreativitas Menuju Sekolah Unggul" ini diisi dengan pameran gelar karya siswa dari seluruh program keahlian.</p>
+
+            <p class="mb-4">Pengunjung disuguhkan demo mesin modifikasi dari program keahlian TSM/TKR, pameran seni visual dari DKV, hingga maket arsitektur ramah lingkungan dari jurusan DPIB. Pentas seni musik, tari tradisional, serta berbagai lomba antarkelas turut menyemarakkan acara tahunan ini.</p>
+
+            <p class="mb-4">Kepala Sekolah menyampaikan rasa syukur atas perkembangan pesat sekolah selama enam tahun ini dan berharap SKANESA terus konsisten mencetak lulusan yang mandiri, kreatif, dan siap berwirausaha.</p>
+
+        `;
+
+    } else if (b.id === 4) {
+
+        b.deskripsi = `
+
+            <p class="mb-4">Tim riset dan inovasi digital siswa kelas XII SMKN 1 MOJOKERTO berhasil mengukir prestasi gemilang dengan meraih Juara 3 dalam kompetisi FITCOM 3.0 tingkat nasional yang digelar oleh Universitas Dinamika Surabaya.</p>
+
+            <p class="mb-4">Inovasi yang diusung oleh tim SKANESA berupa prototipe sistem pemantau kualitas udara berbasis IoT (Internet of Things) untuk ruangan kelas. Prototipe ini dinilai juri sangat aplikatif, ekonomis, serta memiliki relevansi tinggi terhadap kesehatan lingkungan belajar saat ini.</p>
+
+            <p class="mb-4">"Kami sangat bangga dengan bimbingan para guru TKJ dan fasilitas laboratorium IoT sekolah yang sangat memadai untuk melakukan riset seperti ini," ujar ketua tim inovasi.</p>
+
+        `;
+
+    } else {
+
+        b.deskripsi = `
+
+            <p class="mb-4">SMKN 1 MOJOKERTO terus berupaya meningkatkan kualitas pembelajaran kejuruan melalui kerja sama erat dengan berbagai mitra dunia usaha dan dunia industri (DUDI).</p>
+
+            <p class="mb-4">Melalui sinkronisasi kurikulum, guru tamu dari industri, serta pelaksanaan praktek kerja lapangan (PKL) yang terstruktur, siswa dipersiapkan agar memiliki kompetensi teknis dan karakter kerja profesional (*soft skills*) yang sesuai kebutuhan pasar kerja terkini.</p>
+
+            <p class="mb-4">Sekolah meyakini bahwa pendekatan pembelajaran berbasis projek nyata (project-based learning) merupakan kunci utama keberhasilan dalam mencetak lulusan berkualitas premium yang siap kerja, melanjutkan studi, maupun berwirausaha.</p>
+
+        `;
+
+    }
+
+});
+
+
+
+let allBerita = [];
+
+
+
+async function initNews() {
+
+    allBerita = await DB.load('allBerita', initialBerita);
+
+    
+
+    const defaultNewsCategories = [
+
+        "Prestasi",
+
+        "Kegiatan Sekolah",
+
+        "Pengumuman",
+
+        "Kemitraan & Kerja Sama",
+
+        "Karya & Inovasi Siswa",
+
+        "Artikel & Edukasi",
+
+        "Alumni"
+
+    ];
+
+    const newsCategories = await DB.load('newsCategories', defaultNewsCategories);
+
+    const filterContainer = document.getElementById('category-filters');
+
+    if (filterContainer && newsCategories) {
+
+        filterContainer.innerHTML = `
+
+            <button onclick="setCategory('Semua', this)" class="cat-btn active px-4 py-1.5 rounded-full text-sm font-semibold bg-red-600 text-white transition">Semua</button>
+
+            ${newsCategories.map(cat => `
+
+                <button onclick="setCategory('${cat}', this)" class="cat-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-red-400 hover:text-red-600 transition">${cat}</button>
+
+            `).join('')}
+
+        `;
+
+    }
+
+
+
+    renderGrid();
+
+}
+
+
+
+const ITEMS_PER_PAGE = 8;
+
+let currentPage = 1;
+
+let activeCategory = 'Semua';
+
+let searchQuery = '';
+
+
+
+function getFiltered() {
+
+    return allBerita.filter(b => {
+
+        const matchCat = activeCategory === 'Semua' || b.kategori === activeCategory;
+
+        const matchSearch = b.judul.toLowerCase().includes(searchQuery.toLowerCase());
+
+        return matchCat && matchSearch;
+
+    });
+
+}
+
+
+
+function renderGrid() {
+
+    const filtered = getFiltered();
+
+    const totalPages = Math.ceil(filtered.length / ITEMS_PER_PAGE);
+
+    if (currentPage > totalPages) currentPage = 1;
+
+
+
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+
+    const pageItems = filtered.slice(start, start + ITEMS_PER_PAGE);
+
+
+
+    const grid = document.getElementById('berita-grid');
+
+    const empty = document.getElementById('empty-state');
+
+
+
+    if (pageItems.length === 0) {
+
+        grid.innerHTML = '';
+
+        empty.classList.remove('hidden');
+
+    } else {
+
+        empty.classList.add('hidden');
+
+        grid.innerHTML = pageItems.map(b => `
+
+            <div onclick="openBeritaModal(${b.id})" class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group cursor-pointer border border-slate-100 dark:border-slate-700">
+
+                <div class="relative h-44 overflow-hidden">
+
+                    <img src="${b.gambar}" alt="${b.judul}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+
+                </div>
+
+                <div class="p-4">
+
+                    <p class="text-xs font-bold text-red-600 mb-1">${b.kategori}</p>
+
+                    <h3 class="font-bold text-slate-800 dark:text-white text-sm leading-snug line-clamp-2 mb-2 group-hover:text-red-600 transition-colors">${b.judul}</h3>
+
+                    <p class="text-xs text-slate-400">${formatDate(b.tanggal)}</p>
+
+                </div>
+
+            </div>
+
+        `).join('');
+
+    }
+
+
+
+    renderPagination(totalPages);
+
+}
+
+
+
+function formatDate(str) {
+
+    const d = new Date(str);
+
+    return d.toLocaleDateString('id-ID', { day:'numeric', month:'long', year:'numeric' });
+
+}
+
+
+
+function renderPagination(totalPages) {
+
+    const container = document.getElementById('page-numbers');
+
+    const prevBtn = document.getElementById('prev-btn');
+
+    const nextBtn = document.getElementById('next-btn');
+
+
+
+    prevBtn.disabled = currentPage === 1;
+
+    nextBtn.disabled = currentPage === totalPages || totalPages === 0;
+
+
+
+    let pages = [];
+
+    if (totalPages <= 5) {
+
+        for (let i = 1; i <= totalPages; i++) pages.push(i);
+
+    } else {
+
+        pages = [1, 2];
+
+        if (currentPage > 3) pages.push('...');
+
+        if (currentPage > 2 && currentPage < totalPages - 1) pages.push(currentPage);
+
+        if (currentPage < totalPages - 2) pages.push('...');
+
+        pages.push(totalPages - 1, totalPages);
+
+        pages = [...new Set(pages)];
+
+    }
+
+
+
+    container.innerHTML = pages.map(p => {
+
+        if (p === '...') return `<span class="text-slate-400 px-1">...</span>`;
+
+        const active = p === currentPage;
+
+        return `<button onclick="goToPage(${p})" class="w-9 h-9 rounded-full text-sm font-bold transition ${active ? 'bg-red-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-red-600 hover:text-white hover:border-red-600'}">${p}</button>`;
+
+    }).join('');
+
+}
+
+
+
+function goToPage(p) { currentPage = p; renderGrid(); window.scrollTo({top:0, behavior:'smooth'}); }
+
+function changePage(dir) { currentPage += dir; renderGrid(); window.scrollTo({top:0, behavior:'smooth'}); }
+
+function setCategory(cat, el) {
+
+    activeCategory = cat;
+
+    currentPage = 1;
+
+    document.querySelectorAll('.cat-btn').forEach(b => {
+
+        b.classList.remove('bg-red-600','text-white');
+
+        b.classList.add('bg-white','dark:bg-slate-800','text-slate-600','dark:text-slate-300','border','border-slate-200','dark:border-slate-700');
+
+    });
+
+    el.classList.add('bg-red-600','text-white');
+
+    el.classList.remove('bg-white','dark:bg-slate-800','text-slate-600','dark:text-slate-300','border','border-slate-200','dark:border-slate-700');
+
+    renderGrid();
+
+}
+
+function filterBerita() { searchQuery = document.getElementById('search-input').value; currentPage = 1; renderGrid(); }
+
+
+
+// ── Detail Berita Modal Controllers ─────────────────────────────────
+
+function openBeritaModal(id) {
+
+    const b = allBerita.find(item => item.id === id);
+
+    if (!b) return;
+
+
+
+    const modal = document.getElementById('berita-modal');
+
+    const content = document.getElementById('modal-content');
+
+    
+
+    // Find related articles (same category or random, excluding current)
+
+    const related = allBerita.filter(item => item.id !== b.id && (item.kategori === b.kategori || Math.random() > 0.5)).slice(0, 3);
+
+
+
+    content.innerHTML = `
+
+        <!-- Category & Title -->
+
+        <div class="mb-4">
+
+            <span class="inline-block bg-red-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+
+                ${b.kategori}
+
+            </span>
+
+        </div>
+
+        <h2 class="font-display font-black text-2xl md:text-4xl text-slate-800 dark:text-white leading-tight mb-4">
+
+            ${b.judul}
+
+        </h2>
+
+
+
+        <!-- Metadata -->
+
+        <div class="flex flex-wrap gap-4 text-xs text-slate-500 dark:text-slate-400 font-semibold mb-8 border-b border-slate-100 dark:border-slate-800 pb-4">
+
+            <div class="flex items-center gap-1.5">
+
+                <i class="fas fa-user text-red-600"></i>
+
+                <span>${b.penulis}</span>
+
+            </div>
+
+            <div class="flex items-center gap-1.5">
+
+                <i class="fas fa-calendar-alt text-red-600"></i>
+
+                <span>${formatDate(b.tanggal)}</span>
+
+            </div>
+
+            <div class="flex items-center gap-1.5">
+
+                <i class="fas fa-eye text-red-600"></i>
+
+                <span>${b.dilihat}</span>
+
+            </div>
+
+            <div class="flex items-center gap-1.5">
+
+                <i class="fas fa-clock text-red-600"></i>
+
+                <span>${b.dibaca}</span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Gallery / Photo Section (Multiple photos) -->
+
+        <div class="mb-8">
+
+            <!-- Active Image -->
+
+            <div class="rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 relative mb-4 flex items-center justify-center max-h-[65vh] w-full">
+
+                <img id="active-modal-img" src="${b.galeri[0]}" alt="${b.judul}" class="w-full h-auto max-h-[65vh] object-contain transition-all duration-300">
+
+            </div>
+
+            <!-- Thumbnails (Horizontal below active image) -->
+
+            <div class="flex gap-3 overflow-x-auto pb-2 custom-scrollbar">
+
+                ${b.galeri.map((img, idx) => `
+
+                    <div onclick="changeModalActiveImage('${img}', this)" class="thumbnail-item relative rounded-xl overflow-hidden h-14 w-20 md:h-20 md:w-28 shrink-0 cursor-pointer border-2 ${idx === 0 ? 'border-red-600' : 'border-transparent'} hover:border-red-500 transition-all duration-300">
+
+                        <img src="${img}" alt="Thumbnail" class="w-full h-full object-cover">
+
+                    </div>
+
+                `).join('')}
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Description Content -->
+
+        <div class="prose prose-slate dark:prose-invert max-w-none text-slate-600 dark:text-slate-300 leading-relaxed text-justify mb-8 text-base">
+
+            ${b.deskripsi}
+
+        </div>
+
+
+
+        <!-- Related News (Berita Terkait) -->
+
+        <div class="border-t border-slate-100 dark:border-slate-800 pt-8 mt-8">
+
+            <h4 class="font-display font-bold text-lg text-slate-800 dark:text-white mb-6">Berita Terkait</h4>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                ${related.map(r => `
+
+                    <div onclick="openBeritaModal(${r.id})" class="flex gap-3 bg-slate-50 dark:bg-slate-800/50 p-3 rounded-xl cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+
+                        <img src="${r.gambar}" class="w-16 h-16 object-cover rounded-lg shrink-0" alt="Related thumbnail">
+
+                        <div class="flex flex-col justify-center">
+
+                            <h5 class="text-xs font-bold text-slate-800 dark:text-white line-clamp-2 leading-snug hover:text-red-600 transition-colors">${r.judul}</h5>
+
+                            <span class="text-[10px] text-slate-400 mt-1">${formatDate(r.tanggal)}</span>
+
+                        </div>
+
+                    </div>
+
+                `).join('')}
+
+            </div>
+
+        </div>
+
+    `;
+
+
+
+    // Show modal with animation
+
+    modal.classList.remove('hidden');
+
+    modal.classList.add('flex');
+
+    document.body.style.overflow = 'hidden'; // Lock background scroll
+
+    
+
+    // Smooth transition
+
+    setTimeout(() => {
+
+        modal.classList.remove('opacity-0');
+
+        modal.querySelector('.transform').classList.remove('scale-95');
+
+        modal.querySelector('.transform').classList.add('scale-100');
+
+    }, 10);
+
+}
+
+
+
+function closeBeritaModal() {
+
+    const modal = document.getElementById('berita-modal');
+
+    modal.classList.add('opacity-0');
+
+    modal.querySelector('.transform').classList.remove('scale-100');
+
+    modal.querySelector('.transform').classList.add('scale-95');
+
+    
+
+    setTimeout(() => {
+
+        modal.classList.remove('flex');
+
+        modal.classList.add('hidden');
+
+        document.body.style.overflow = ''; // Unlock background scroll
+
+    }, 300);
+
+}
+
+
+
+function changeModalActiveImage(src, el) {
+
+    const activeImg = document.getElementById('active-modal-img');
+
+    activeImg.classList.add('opacity-0');
+
+    
+
+    setTimeout(() => {
+
+        activeImg.src = src;
+
+        activeImg.classList.remove('opacity-0');
+
+    }, 150);
+
+
+
+    // Update border status
+
+    document.querySelectorAll('.thumbnail-item').forEach(item => {
+
+        item.classList.remove('border-red-600');
+
+        item.classList.add('border-transparent');
+
+    });
+
+    el.classList.remove('border-transparent');
+
+    el.classList.add('border-red-600');
+
+}
+
+
+
+// Close modal when clicking outside the content box
+
+window.addEventListener('click', (e) => {
+
+    const modal = document.getElementById('berita-modal');
+
+    if (e.target === modal) {
+
+        closeBeritaModal();
+
+    }
+
+});
+
+
+
+initNews();
+
+</script>
+
+</body>
+
+</html>
+

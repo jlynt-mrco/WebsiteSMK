@@ -1,0 +1,151 @@
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex flex-col justify-center cursor-pointer gs-reveal"
+            onclick="window.location.href='index.html'">
+            <span class="font-display font-black text-xl md:text-2xl text-primary dark:text-white tracking-tight leading-none">
+                SMKN 1 MOJOKERTO
+            </span>
+            <span class="font-display font-bold text-[10px] md:text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">
+                MOJOKERTO
+            </span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden xl:flex items-center space-x-2">
+            <a href="index.html"
+                class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav">
+                <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors">HOME</span>
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+            </a>
+
+            <!-- Profil Dropdown -->
+            <div class="relative group">
+                <button class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav flex items-center">
+                    <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors flex items-center">
+                        PROFIL <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </span>
+                    <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+                </button>
+                <div class="absolute top-full left-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left scale-95 group-hover:scale-100 border border-slate-100 dark:border-slate-700 z-50 overflow-hidden">
+                    <a href="menu/profil.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Tentang Kami</a>
+                    <a href="menu/kesiswaan.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Ekstrakurikuler</a>
+                </div>
+            </div>
+
+            <!-- Kompetensi Keahlian -->
+            <a href="menu/keahlian.html"
+                class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav">
+                <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors">KOMPETENSI KEAHLIAN</span>
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+            </a>
+
+            <!-- SPMB -->
+            <a href="menu/spmb.html"
+                class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav">
+                <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors">SPMB</span>
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+            </a>
+
+            <!-- BKK Dropdown -->
+            <div class="relative group">
+                <button class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav flex items-center">
+                    <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors flex items-center">
+                        BKK <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </span>
+                    <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+                </button>
+                <div class="absolute top-full left-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left scale-95 group-hover:scale-100 border border-slate-100 dark:border-slate-700 z-50 overflow-hidden">
+                    <a href="menu/bkk.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Informasi BKK</a>
+                    <a href="menu/loker.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Lowongan Kerja</a>
+                </div>
+            </div>
+
+            <!-- Berita Dropdown -->
+            <div class="relative group">
+                <button class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav flex items-center">
+                    <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors flex items-center">
+                        BERITA <i class="fas fa-chevron-down text-[10px] ml-1"></i>
+                    </span>
+                    <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+                </button>
+                <div class="absolute top-full left-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left scale-95 group-hover:scale-100 border border-slate-100 dark:border-slate-700 z-50 overflow-hidden">
+                    <a href="menu/berita.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Berita Terkini</a>
+                    <a href="menu/galeri.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Galeri Kegiatan</a>
+                    <a href="menu/alumni.html" class="block px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 dark:hover:text-white transition">Alumni</a>
+                </div>
+            </div>
+
+            <!-- Kontak -->
+            <a href="menu/kontak.html"
+                class="nav-link relative px-3 py-2 rounded-md text-[13px] font-bold tracking-wide group/nav">
+                <span class="relative z-10 group-hover/nav:text-red-600 dark:group-hover/nav:text-red-500 transition-colors">KONTAK</span>
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-red-600 dark:bg-slate-900 transition-all duration-300 group-hover/nav:w-1/2 rounded-full"></span>
+            </a>
+        </div>
+
+        <!-- Utilities -->
+        <div class="flex items-center space-x-2 xl:space-x-4">
+            <!-- Mobile Menu Button -->
+            <div class="xl:hidden flex items-center">
+                <button id="mobile-menu-btn"
+                    class="text-slate-800 dark:text-white hover:text-red-600 focus:outline-none p-2">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile Menu (Hidden by default) -->
+<div id="mobile-menu"
+    class="hidden glass absolute w-full max-h-[85vh] overflow-y-auto border-t border-slate-200 dark:border-slate-800">
+    <div class="px-4 py-4 space-y-1">
+        <a href="index.html"
+            class="block px-3 py-2 rounded-md text-base font-bold hover:bg-red-600 hover:text-white transition">HOME</a>
+
+        <div class="pt-4 pb-2">
+            <div class="text-[10px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-wider px-3 mb-2">
+                PROFIL</div>
+            <a href="menu/profil.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Tentang Kami</a>
+            <a href="menu/kesiswaan.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Ekstrakurikuler</a>
+        </div>
+
+        <div class="pt-2 pb-2">
+            <a href="menu/keahlian.html"
+                class="block px-3 py-2 rounded-md text-base font-bold hover:bg-red-600 hover:text-white transition">KOMPETENSI KEAHLIAN</a>
+        </div>
+
+        <div class="pt-2 pb-2">
+            <a href="menu/spmb.html"
+                class="block px-3 py-2 rounded-md text-base font-bold hover:bg-red-600 hover:text-white transition">SPMB</a>
+        </div>
+
+        <div class="pt-2 pb-2">
+            <div class="text-[10px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-wider px-3 mb-2">
+                BKK</div>
+            <a href="menu/bkk.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Informasi BKK</a>
+            <a href="menu/loker.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Lowongan Kerja</a>
+        </div>
+
+        <div class="pt-2 pb-2">
+            <div class="text-[10px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-wider px-3 mb-2">
+                BERITA</div>
+            <a href="menu/berita.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Berita Terkini</a>
+            <a href="menu/galeri.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Galeri Kegiatan</a>
+            <a href="menu/alumni.html"
+                class="block px-3 py-2 rounded-md text-sm font-medium hover:bg-red-600 hover:text-white transition pl-6">Alumni</a>
+        </div>
+
+        <div class="pt-2 pb-2">
+            <a href="menu/kontak.html"
+                class="block px-3 py-2 rounded-md text-base font-bold hover:bg-red-600 hover:text-white transition">KONTAK</a>
+        </div>
+    </div>
+</div>

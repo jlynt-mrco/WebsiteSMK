@@ -1,0 +1,2994 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="scroll-smooth">
+
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPMB | SMKN 1 MOJOKERTO</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+    <!-- Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+            <script>
+
+        (function() {
+
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+
+            const colorPresets = {
+
+            red: {
+
+                    50: '#fef2f2',
+
+                    100: '#fee2e2',
+
+                    200: '#fecaca',
+
+                    300: '#fca5a5',
+
+                    400: '#f87171',
+
+                    500: '#ef4444',
+
+                    600: '#dc2626',
+
+                    650: '#b91c1c',
+
+                    700: '#b91c1c',
+
+                    800: '#991b1b',
+
+                    900: '#7f1d1d',
+
+                    950: '#450a0a'
+
+                },
+
+                green: {
+
+                    50: '#f0fdf4',
+
+                    100: '#dcfce7',
+
+                    200: '#bbf7d0',
+
+                    300: '#86efac',
+
+                    400: '#1b7a4c',
+
+                    500: '#198754',
+
+                    600: '#135e3b',
+
+                    650: '#0f4c30',
+
+                    700: '#0d4029',
+
+                    800: '#0b3320',
+
+                    900: '#082618',
+
+                    950: '#05130c'
+
+                },
+
+                navy: {
+
+                    50: '#f0f4f8',
+
+                    100: '#dbe3ec',
+
+                    200: '#bdcbda',
+
+                    300: '#90abcb',
+
+                    400: '#5d85b7',
+
+                    500: '#3b659c',
+
+                    600: '#19396a',
+
+                    650: '#142e56',
+
+                    700: '#142e56',
+
+                    800: '#102443',
+
+                    900: '#0d1e37',
+
+                    950: '#07101f'
+
+                }
+
+            };
+
+            const r = {
+
+                red: '220, 38, 38',
+
+                green: '19, 94, 59',
+
+                navy: '25, 57, 106'
+
+            };
+
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+
+
+            window.tailwindConfigColors = {
+
+                primary: '#0f172a',
+
+                secondary: '#1e293b',
+
+                accent: '#fbbf24',
+
+                teal: '#14b8a6',
+
+                red: colorPresets[themeColor] || colorPresets.red
+
+            };
+
+        })();
+
+
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'sans-serif'],
+
+                        display: ['Outfit', 'sans-serif'],
+
+                    },
+
+                    colors: window.tailwindConfigColors,
+
+                    animation: {
+
+                        'spin-slow': 'spin 3s linear infinite',
+
+                        'marquee': 'marquee 25s linear infinite',
+
+                        'marquee-y': 'marqueeY 15s linear infinite',
+
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+
+                    },
+
+                    keyframes: {
+
+                        marquee: {
+
+                            '0%': { transform: 'translateX(0%)' },
+
+                            '100%': { transform: 'translateX(-50%)' },
+
+                        },
+
+                        marqueeY: {
+
+                            '0%': { transform: 'translateY(0%)' },
+
+                            '100%': { transform: 'translateY(-50%)' },
+
+                        },
+
+                        pulseGlow: {
+
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+
+    <script src="../db.js"></script>
+
+    <style>
+
+        .sidebar-scroll::-webkit-scrollbar {
+
+            height: 4px;
+
+            width: 4px;
+
+        }
+
+        .sidebar-scroll::-webkit-scrollbar-thumb {
+
+            background: rgb(var(--brand-color, 220, 38, 38));
+
+            border-radius: 4px;
+
+        }
+
+        .sidebar-scroll::-webkit-scrollbar-track {
+
+            background: transparent;
+
+        }
+
+        .active-tab-animate {
+
+            animation: slideUpFade 0.4s ease forwards;
+
+        }
+
+        @keyframes slideUpFade {
+
+            from {
+
+                opacity: 0;
+
+                transform: translateY(15px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform: translateY(0);
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+
+    <div id="preloader">
+
+        <div class="flex flex-col items-center">
+
+            <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12" stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+            <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+            <script src="../header/header.js"></script>
+
+
+
+    <!-- Main Dashboard Section -->
+
+    <main style="padding-top: 80px; min-height: 80vh;" class="bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+        <!-- Hero Header -->
+
+        <section class="pt-12 pb-6">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center gs-reveal">
+
+                    <span class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Portal Informasi</span>
+
+                    <h2 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white">
+
+                        SPMB 2026/2027
+
+                    </h2>
+
+                    <p class="text-slate-500 dark:text-slate-400 mt-2 font-semibold">SMKN 1 MOJOKERTO</p>
+
+                    <div class="w-24 h-1 bg-red-600 mx-auto mt-4 rounded-full"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Dashboard Layout Container -->
+
+        <section class="py-6 pb-24 relative z-20">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-8">
+
+                    
+
+                    <!-- LEFT COLUMN: Navigation Sidebar (Sticky on desktop, horizontal scroll on mobile) -->
+
+                    <div class="lg:sticky lg:top-24 h-fit">
+
+                        <div class="card-glass p-4 rounded-2xl border border-slate-200/60 dark:border-slate-800 shadow-xl space-y-4">
+
+                            <div class="hidden lg:block pb-2 border-b border-slate-100 dark:border-slate-800">
+
+                                <h3 class="font-display font-extrabold text-sm tracking-wider text-slate-400 uppercase">Menu SPMB</h3>
+
+                            </div>
+
+                            
+
+                            <!-- Sidebar buttons for desktop, scroll container handles mobile -->
+
+                            <div class="flex lg:flex-col overflow-x-auto lg:overflow-x-visible whitespace-nowrap lg:whitespace-normal gap-2 pb-3 lg:pb-0 sidebar-scroll">
+
+                                <button onclick="switchSpmbTab('informasi')" data-tab="informasi" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-red-600 text-white shadow-lg shadow-red-600/20">
+
+                                    <i class="fas fa-info-circle text-sm shrink-0"></i> Informasi Umum
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('jadwal')" data-tab="jadwal" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-calendar-alt text-sm shrink-0"></i> Jadwal
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('persyaratan')" data-tab="persyaratan" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-file-signature text-sm shrink-0"></i> Persyaratan
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('jalur')" data-tab="jalur" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-route text-sm shrink-0"></i> Jalur Pendaftaran
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('daya-tampung')" data-tab="daya-tampung" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-users text-sm shrink-0"></i> Daya Tampung
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('tata-cara')" data-tab="tata-cara" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-list-ol text-sm shrink-0"></i> Tata Cara
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('pengumuman')" data-tab="pengumuman" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-bullhorn text-sm shrink-0"></i> Pengumuman
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('kontak-panitia')" data-tab="kontak-panitia" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-phone-alt text-sm shrink-0"></i> Kontak Panitia
+
+                                </button>
+
+                                <button onclick="switchSpmbTab('daftar-sekarang')" data-tab="daftar-sekarang" class="spmb-tab-btn px-4 py-2.5 rounded-xl font-bold text-sm tracking-wide transition-all inline-flex items-center gap-2 border bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700">
+
+                                    <i class="fas fa-external-link-alt text-sm shrink-0"></i> Daftar Sekarang
+
+                                </button>
+
+                            </div>
+
+
+
+                            <a id="sidebar-portal-btn" href="https://ppdbjatim.net" target="_blank" class="hidden lg:flex items-center justify-center gap-2 w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-extrabold text-xs py-3 rounded-xl shadow-md transition-all uppercase tracking-wider animate-pulse-glow">
+
+                                Portal Jatim <i class="fas fa-chevron-right text-[10px]"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <!-- RIGHT COLUMN: Tab Panel Contents -->
+
+                    <div class="w-full">
+
+                        <div class="card-glass p-8 rounded-2xl border border-slate-200/60 dark:border-slate-800 shadow-xl min-h-[500px] flex flex-col justify-between">
+
+                            
+
+                            <!-- TAB A: INFORMASI UMUM -->
+
+                            <div id="tab-informasi" class="spmb-tab-content active-tab-animate space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-info-circle text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Informasi Umum SPMB</h3>
+
+                                </div>
+
+                                <div class="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-400 space-y-4">
+
+                                    <p class="leading-relaxed">
+
+                                        Selamat datang di portal informasi Sistem Penerimaan Murid Baru (SPMB) **SMKN 1 MOJOKERTO**. 
+
+                                        Sebagai salah satu Sekolah Menengah Kejuruan Pusat Keunggulan di Jawa Timur, kami berkomitmen untuk melahirkan lulusan yang berkarakter unggul, kompeten secara teknis, dan berwawasan industri digital.
+
+                                    </p>
+
+                                    <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800 space-y-3">
+
+                                        <h4 class="font-bold text-slate-800 dark:text-white text-sm">Keikutsertaan SPMB Jawa Timur:</h4>
+
+                                        <p class="text-xs md:text-sm">
+
+                                            Seluruh rangkaian proses pendaftaran dan seleksi calon peserta didik baru SMKN 1 MOJOKERTO terintegrasi secara penuh dalam sistem **SPMB Provinsi Jawa Timur Tahun Ajaran 2026/2027**. 
+
+                                        </p>
+
+                                    </div>
+
+                                    <div class="p-5 rounded-2xl bg-red-50 dark:bg-red-950/20 border-l-4 border-red-600 space-y-2">
+
+                                        <p class="text-xs md:text-sm font-semibold text-red-800 dark:text-red-400">
+
+                                            <i class="fas fa-exclamation-triangle mr-2"></i> PEMBERITAHUAN PENTING:
+
+                                        </p>
+
+                                        <p class="text-xs md:text-sm text-red-700 dark:text-slate-300">
+
+                                            Seluruh proses pendaftaran dilakukan melalui portal resmi SPMB Jawa Timur. Panitia di sekolah hanya melayani helpdesk konsultasi dan fasilitasi pendaftaran mandiri.
+
+                                        </p>
+
+                                    </div>
+
+                                    <div class="space-y-2">
+
+                                        <h4 class="font-bold text-slate-800 dark:text-white text-sm">Gambaran Singkat Alur Proses:</h4>
+
+                                        <ol class="list-decimal pl-5 text-xs md:text-sm space-y-2">
+
+                                            <li>Sekolah asal melakukan entri nilai rapor siswa secara online.</li>
+
+                                            <li>Siswa melakukan verifikasi nilai rapor dan mengajukan pengambilan PIN pendaftaran.</li>
+
+                                            <li>Siswa memilih jalur seleksi (Domisili, Afirmasi, Prestasi, atau Perpindahan Orang Tua).</li>
+
+                                            <li>Siswa melakukan pemilihan program keahlian di SMKN 1 MOJOKERTO.</li>
+
+                                            <li>Sistem melakukan seleksi otomatis dan mengumumkan hasil kelulusan.</li>
+
+                                            <li>Siswa yang lolos melakukan konfirmasi dan daftar ulang sesuai jadwal.</li>
+
+                                        </ol>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB B: JADWAL -->
+
+                            <div id="tab-jadwal" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-calendar-alt text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Jadwal Pelaksanaan</h3>
+
+                                </div>
+
+                                <div class="space-y-6">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Pastikan Anda tidak melewatkan setiap tahapan penting di bawah ini:</p>
+
+                                    
+
+                                    <!-- Timeline Container -->
+
+                                    <div class="relative pl-6 border-l-2 border-slate-200 dark:border-slate-800 space-y-8">
+
+                                        <!-- Step 1 -->
+
+                                        <div class="relative">
+
+                                            <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-teal ring-4 ring-white dark:ring-primary"></div>
+
+                                            <div class="space-y-1">
+
+                                                <div class="flex items-center gap-2">
+
+                                                    <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">Verifikasi Nilai Rapor</h4>
+
+                                                    <span class="bg-teal/10 text-teal text-[10px] font-bold px-2 py-0.5 rounded-full">Selesai</span>
+
+                                                </div>
+
+                                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">25 Mei – 8 Juni 2026</p>
+
+                                                <p class="text-xs text-slate-400 dark:text-slate-500">Pengecekan kebenaran nilai rapor semester 1 s.d. 5 yang diunggah oleh sekolah asal.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 2 -->
+
+                                        <div class="relative">
+
+                                            <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-red-600 ring-4 ring-white dark:ring-primary animate-pulse"></div>
+
+                                            <div class="space-y-1">
+
+                                                <div class="flex items-center gap-2">
+
+                                                    <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">Pengambilan PIN Pendaftaran</h4>
+
+                                                    <span class="bg-red-600/10 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded-full">Berjalan</span>
+
+                                                </div>
+
+                                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">12 Juni – 2 Juli 2026</p>
+
+                                                <p class="text-xs text-slate-400 dark:text-slate-500">Login menggunakan Nomor Induk Siswa Nasional (NISN) untuk menentukan lokasi domisili dan mendapatkan PIN.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 3 -->
+
+                                        <div class="relative">
+
+                                            <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-primary"></div>
+
+                                            <div class="space-y-1">
+
+                                                <div class="flex items-center gap-2">
+
+                                                    <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">Pendaftaran Seleksi Online</h4>
+
+                                                    <span class="bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-[10px] font-bold px-2 py-0.5 rounded-full">Mendatang</span>
+
+                                                </div>
+
+                                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">3 Juli – 10 Juli 2026</p>
+
+                                                <p class="text-xs text-slate-400 dark:text-slate-500">Pemilihan sekolah tujuan dan jurusan (kompetensi keahlian) yang diminati.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 4 -->
+
+                                        <div class="relative">
+
+                                            <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-primary"></div>
+
+                                            <div class="space-y-1">
+
+                                                <div class="flex items-center gap-2">
+
+                                                    <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">Pengumuman Kelulusan</h4>
+
+                                                    <span class="bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-[10px] font-bold px-2 py-0.5 rounded-full">Mendatang</span>
+
+                                                </div>
+
+                                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">14 Juli 2026 (Pukul 08:00 WIB)</p>
+
+                                                <p class="text-xs text-slate-400 dark:text-slate-500">Hasil diumumkan serentak secara online melalui situs resmi.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 5 -->
+
+                                        <div class="relative">
+
+                                            <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-primary"></div>
+
+                                            <div class="space-y-1">
+
+                                                <div class="flex items-center gap-2">
+
+                                                    <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">Daftar Ulang di Sekolah</h4>
+
+                                                    <span class="bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-[10px] font-bold px-2 py-0.5 rounded-full">Mendatang</span>
+
+                                                </div>
+
+                                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">15 Juli – 16 Juli 2026</p>
+
+                                                <p class="text-xs text-slate-400 dark:text-slate-500">Penyerahan dokumen persyaratan asli ke posko pendaftaran SMKN 1 MOJOKERTO.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB C: PERSYARATAN -->
+
+                            <div id="tab-persyaratan" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-file-signature text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Persyaratan Dokumen</h3>
+
+                                </div>
+
+                                <div class="space-y-4">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Siapkan berkas-berkas pendaftaran dalam bentuk digital (PDF/JPG) maupun berkas fisik untuk daftar ulang:</p>
+
+                                    
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                                        <!-- Doc 1 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Kartu Keluarga (KK)</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Dikeluarkan minimal 1 (satu) tahun sebelum tanggal dimulainya pendaftaran SPMB.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Doc 2 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Akta Kelahiran</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Surat keterangan lahir asli yang sah, dengan usia maksimal 21 tahun per 1 Juli 2026.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Doc 3 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Rapor SMP/Sederajat</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Nilai rapor gabungan semester 1 s.d. 5 dari sekolah asal yang telah divalidasi operator.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Doc 4 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Nomor Induk Siswa Nasional (NISN)</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">NISN resmi yang aktif dan terdaftar secara valid dalam database nasional Dapodik.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Doc 5 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Pas Foto Terbaru</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Foto digital berwarna dengan ukuran 3x4 (Background merah) format JPG.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Doc 6 -->
+
+                                        <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Dokumen Khusus Penunjang</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kartu KIP/PIP (Afirmasi), Piagam Prestasi (Jalur Prestasi), SK Mutasi Orang Tua (Jalur Mutasi).</p>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB D: JALUR PENDAFTARAN -->
+
+                            <div id="tab-jalur" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-route text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Jalur Pendaftaran</h3>
+
+                                </div>
+
+                                <div class="space-y-6">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Pilih jalur pendaftaran yang sesuai dengan kondisi dan kualifikasi Anda:</p>
+
+                                    
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                                        <!-- Jalur 1 -->
+
+                                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm space-y-3">
+
+                                            <div class="flex items-center justify-between">
+
+                                                <h4 class="font-display font-bold text-slate-800 dark:text-white">Jalur Domisili (Zonasi)</h4>
+
+                                                <span class="bg-red-500/10 text-red-500 font-bold text-xs px-2.5 py-1 rounded-full">Kuota 50%</span>
+
+                                            </div>
+
+                                            <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+
+                                                Diberikan prioritas tinggi bagi calon siswa dengan domisili terdekat dari lokasi sekolah SMKN 1 MOJOKERTO.
+
+                                            </p>
+
+                                            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+
+                                                <strong>Syarat khusus:</strong> KK asli yang membuktikan domisili minimum 1 tahun di lokasi terkait.
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Jalur 2 -->
+
+                                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm space-y-3">
+
+                                            <div class="flex items-center justify-between">
+
+                                                <h4 class="font-display font-bold text-slate-800 dark:text-white">Jalur Afirmasi</h4>
+
+                                                <span class="bg-red-500/10 text-red-500 font-bold text-xs px-2.5 py-1 rounded-full">Kuota 15%</span>
+
+                                            </div>
+
+                                            <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+
+                                                Dikhususkan bagi anak dari keluarga kurang mampu, anak buruh industri, dan calon peserta didik disabilitas.
+
+                                            </p>
+
+                                            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+
+                                                <strong>Syarat khusus:</strong> Bukti kepemilikan Kartu KIP, PIP, PKH, KPS, atau kartu jaminan sosial lainnya dari pemerintah.
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Jalur 3 -->
+
+                                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm space-y-3">
+
+                                            <div class="flex items-center justify-between">
+
+                                                <h4 class="font-display font-bold text-slate-800 dark:text-white">Jalur Prestasi</h4>
+
+                                                <span class="bg-red-500/10 text-red-500 font-bold text-xs px-2.5 py-1 rounded-full">Kuota 30%</span>
+
+                                            </div>
+
+                                            <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+
+                                                Menggunakan akumulasi rata-rata nilai akademis rapor gabungan atau pencapaian prestasi lomba non-akademis.
+
+                                            </p>
+
+                                            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+
+                                                <strong>Syarat khusus:</strong> Rata-rata nilai rapor memadai atau piagam kejuaraan minimal tingkat Kabupaten/Kota Juara 1-3.
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Jalur 4 -->
+
+                                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm space-y-3">
+
+                                            <div class="flex items-center justify-between">
+
+                                                <h4 class="font-display font-bold text-slate-800 dark:text-white">Jalur Mutasi Orang Tua</h4>
+
+                                                <span class="bg-red-500/10 text-red-500 font-bold text-xs px-2.5 py-1 rounded-full">Kuota 5%</span>
+
+                                            </div>
+
+                                            <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+
+                                                Jalur khusus bagi pendaftar yang orang tua/walinya dipindahtugaskan dinas kerjanya, atau anak kandung pendidik.
+
+                                            </p>
+
+                                            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+
+                                                <strong>Syarat khusus:</strong> Surat Keputusan (SK) mutasi tugas orang tua dari instansi/perusahaan resmi.
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB F: DAYA TAMPUNG -->
+
+                            <div id="tab-daya-tampung" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-users text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Daya Tampung Kuota</h3>
+
+                                </div>
+
+                                <div class="space-y-6">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Kapasitas tampung calon siswa baru SMKN 1 MOJOKERTO Tahun Ajaran 2026/2027:</p>
+
+                                    
+
+                                    <!-- Editable Table -->
+
+                                    <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md">
+
+                                        <table class="w-full text-left border-collapse bg-white dark:bg-slate-800">
+
+                                            <thead>
+
+                                                <tr class="bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
+
+                                                    <th class="p-4 font-bold text-slate-800 dark:text-slate-200 text-sm">Kompetensi Keahlian (Jurusan)</th>
+
+                                                    <th class="p-4 font-bold text-slate-800 dark:text-slate-200 text-sm w-44 text-center">Daya Tampung (Kuota)</th>
+
+                                                </tr>
+
+                                            </thead>
+
+                                            <tbody id="daya-tampung-body">
+
+                                                <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                                    <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">Teknik Kendaraan Ringan (TKR)</td>
+
+                                                    <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">108 Siswa</td>
+
+                                                </tr>
+
+                                                <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                                    <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">Desain Komunikasi Visual (DKV)</td>
+
+                                                    <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">72 Siswa</td>
+
+                                                </tr>
+
+                                                <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                                    <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">Teknik Komputer dan Jaringan (TKJ)</td>
+
+                                                    <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">108 Siswa</td>
+
+                                                </tr>
+
+                                                <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                                    <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">Desain Pemodelan Bangunan (DPIB)</td>
+
+                                                    <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">72 Siswa</td>
+
+                                                </tr>
+
+                                                <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                                    <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">Teknik Sepeda Motor (TSM)</td>
+
+                                                    <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">72 Siswa</td>
+
+                                                </tr>
+
+                                                <tr class="bg-slate-50 dark:bg-slate-900/50 font-bold">
+
+                                                    <td class="p-4 text-sm text-slate-800 dark:text-white">TOTAL KUOTA DAYA TAMPUNG</td>
+
+                                                    <td class="p-4 text-center text-sm text-red-600 dark:text-red-500">432 Siswa</td>
+
+                                                </tr>
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB G: TATA CARA PENDAFTARAN -->
+
+                            <div id="tab-tata-cara" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-list-ol text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Tata Cara Pendaftaran</h3>
+
+                                </div>
+
+                                <div class="space-y-6">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Ikuti alur pendaftaran resmi SPMB Jawa Timur di bawah ini secara bertahap:</p>
+
+                                    
+
+                                    <div class="space-y-4">
+
+                                        <!-- Step 1 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">1</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Verifikasi Rapor</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Login ke portal SPMB Jatim menggunakan NISN untuk memeriksa kebenaran nilai rapor SMP Anda.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 2 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">2</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Ambil PIN Pendaftaran</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Ajukan pengambilan PIN dengan memasukkan data KK, domisili, dan mengunggah berkas wajib.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 3 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">3</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Login Portal Pendaftaran</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Masuk kembali ke portal menggunakan kombinasi NISN dan PIN pendaftaran Anda yang valid.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 4 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">4</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Pilih Sekolah</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Pilih sekolah tujuan pendaftaran Anda, yakni **SMKN 1 MOJOKERTO**.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 5 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">5</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Pilih Jurusan</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Tentukan hingga 3 kompetensi keahlian yang paling Anda prioritaskan di SMKN 1 MOJOKERTO.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 6 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">6</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Finalisasi & Cetak Bukti</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Periksa ulang pilihan Anda, tekan tombol Submit, lalu unduh dan cetak Bukti Pendaftaran.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Step 7 -->
+
+                                        <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                            <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">7</div>
+
+                                            <div class="space-y-1">
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Pantau Hasil Real-Time</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400">Secara berkala cek posisi peringkat Anda pada laman hasil seleksi portal SPMB Jatim.</p>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB I: PENGUMUMAN -->
+
+                            <div id="tab-pengumuman" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-bullhorn text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Pengumuman Terbaru</h3>
+
+                                </div>
+
+                                <div class="space-y-4">
+
+                                    
+
+                                    <!-- List Item 1 -->
+
+                                    <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+
+                                        <div class="space-y-1">
+
+                                            <div class="flex items-center gap-2 flex-wrap">
+
+                                                <span class="bg-red-600/10 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded">PDF</span>
+
+                                                <span class="text-[10px] text-slate-400 font-semibold">22 Mei 2026</span>
+
+                                            </div>
+
+                                            <h4 class="font-bold text-sm text-slate-800 dark:text-white">Brosur Resmi SPMB SMKN 1 MOJOKERTO TA 2026/2027</h4>
+
+                                            <p class="text-xs text-slate-500 dark:text-slate-400">Panduan lengkap kompetensi keahlian, profil sekolah, dan peta jalur.</p>
+
+                                        </div>
+
+                                        <a href="#" class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition shadow-md shrink-0">
+
+                                            <i class="fas fa-download"></i> Unduh Brosur
+
+                                        </a>
+
+                                    </div>
+
+
+
+                                    <!-- List Item 2 -->
+
+                                    <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+
+                                        <div class="space-y-1">
+
+                                            <div class="flex items-center gap-2 flex-wrap">
+
+                                                <span class="bg-blue-600/10 text-blue-600 text-[10px] font-bold px-2 py-0.5 rounded">Info Terbaru</span>
+
+                                                <span class="text-[10px] text-slate-400 font-semibold">15 Mei 2026</span>
+
+                                            </div>
+
+                                            <h4 class="font-bold text-sm text-slate-800 dark:text-white">Ketentuan Batas Akhir Sinkronisasi Nilai Rapor</h4>
+
+                                            <p class="text-xs text-slate-500 dark:text-slate-400">Informasi batas waktu entri nilai rapor oleh sekolah asal di sistem dindik.</p>
+
+                                        </div>
+
+                                        <a href="#" class="inline-flex items-center gap-2 bg-slate-900 dark:bg-slate-700 hover:bg-black dark:hover:bg-slate-600 text-white font-bold text-xs px-4 py-2 rounded-xl transition shadow-md shrink-0">
+
+                                            Detail Info
+
+                                        </a>
+
+                                    </div>
+
+
+
+                                    <!-- List Item 3 -->
+
+                                    <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+
+                                        <div class="space-y-1">
+
+                                            <div class="flex items-center gap-2 flex-wrap">
+
+                                                <span class="bg-teal/10 text-teal text-[10px] font-bold px-2 py-0.5 rounded">Berita</span>
+
+                                                <span class="text-[10px] text-slate-400 font-semibold">10 Mei 2026</span>
+
+                                            </div>
+
+                                            <h4 class="font-bold text-sm text-slate-800 dark:text-white">Jadwal Pelayanan Offline Helpdesk SPMB di Kampus</h4>
+
+                                            <p class="text-xs text-slate-500 dark:text-slate-400">Informasi jam layanan konsultasi tatap muka bagi orang tua dan calon siswa baru.</p>
+
+                                        </div>
+
+                                        <a href="#" class="inline-flex items-center gap-2 bg-slate-900 dark:bg-slate-700 hover:bg-black dark:hover:bg-slate-600 text-white font-bold text-xs px-4 py-2 rounded-xl transition shadow-md shrink-0">
+
+                                            Detail Berita
+
+                                        </a>
+
+                                    </div>
+
+
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB J: KONTAK PANITIA -->
+
+                            <div id="tab-kontak-panitia" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-phone-alt text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Kontak Panitia</h3>
+
+                                </div>
+
+                                <div class="space-y-6">
+
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Butuh bantuan atau informasi tambahan mengenai pendaftaran? Hubungi panitia helpdesk kami:</p>
+
+                                    
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                                        <!-- Contact WA 1 -->
+
+                                        <a href="https://wa.me/6281234567890" target="_blank" class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-red-600 dark:hover:border-red-500 transition-all bg-white/40 dark:bg-slate-800/40 flex items-center gap-4 group">
+
+                                            <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-500 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+
+                                                <i class="fab fa-whatsapp text-2xl"></i>
+
+                                            </div>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">WhatsApp Panitia 1</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">0812-3456-7890 (Pak Budi)</p>
+
+                                            </div>
+
+                                        </a>
+
+                                        <!-- Contact WA 2 -->
+
+                                        <a href="https://wa.me/6289876543210" target="_blank" class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-red-600 dark:hover:border-red-500 transition-all bg-white/40 dark:bg-slate-800/40 flex items-center gap-4 group">
+
+                                            <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-500 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+
+                                                <i class="fab fa-whatsapp text-2xl"></i>
+
+                                            </div>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">WhatsApp Panitia 2</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">0898-7654-3210 (Bu Siti)</p>
+
+                                            </div>
+
+                                        </a>
+
+                                        <!-- Contact Email -->
+
+                                        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex items-center gap-4">
+
+                                            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center shrink-0">
+
+                                                <i class="fas fa-envelope text-xl"></i>
+
+                                            </div>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Email Panitia</h4>
+
+                                                <a href="mailto:spmb@smkn1mojokerto.sch.id" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 hover:underline">spmb@smkn1mojokerto.sch.id</a>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Contact Service Hours -->
+
+                                        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex items-center gap-4">
+
+                                            <div class="w-12 h-12 rounded-xl bg-slate-500/10 text-slate-500 dark:text-slate-400 flex items-center justify-center shrink-0">
+
+                                                <i class="far fa-clock text-xl"></i>
+
+                                            </div>
+
+                                            <div>
+
+                                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Jam Layanan Helpdesk</h4>
+
+                                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Senin - Jumat: 08:00 - 15:00 WIB | Sabtu: 08:00 - 12:00 WIB</p>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                    
+
+                                    <!-- Helpdesk Address -->
+
+                                    <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 space-y-2">
+
+                                        <h4 class="font-bold text-sm text-slate-800 dark:text-white"><i class="fas fa-map-marker-alt text-red-600 mr-2"></i>Alamat Layanan Helpdesk Offline:</h4>
+
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed pl-6">
+
+                                            Kampus SMKN 1 MOJOKERTO (Gedung Pusat Informasi & Layanan Publik Lantai 1), Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- TAB K: DAFTAR SEKARANG -->
+
+                            <div id="tab-daftar-sekarang" class="spmb-tab-content hidden space-y-6">
+
+                                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-external-link-alt text-lg"></i></div>
+
+                                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Daftar Sekarang</h3>
+
+                                </div>
+
+                                <div class="text-center py-10 space-y-6 max-w-lg mx-auto">
+
+                                    <div class="w-20 h-20 bg-red-600/10 text-red-600 rounded-full flex items-center justify-center mx-auto animate-pulse">
+
+                                        <i class="fas fa-paper-plane text-4xl"></i>
+
+                                    </div>
+
+                                    <div class="space-y-2">
+
+                                        <h4 class="font-display font-black text-xl md:text-2xl text-slate-800 dark:text-white">Sudah Siap Melakukan Pendaftaran?</h4>
+
+                                        <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+
+                                            Anda akan diarahkan langsung menuju portal pendaftaran terpusat resmi Dinas Pendidikan Provinsi Jawa Timur (PPDB Jatim).
+
+                                        </p>
+
+                                    </div>
+
+                                    <div class="pt-4">
+
+                                        <a href="https://ppdbjatim.net" target="_blank" class="inline-flex items-center gap-3 bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm md:text-base px-8 py-4 rounded-full shadow-lg shadow-red-600/30 hover:shadow-xl hover:scale-105 transition-all transform uppercase tracking-wider">
+
+                                            DAFTAR SPMB <i class="fas fa-arrow-right"></i>
+
+                                        </a>
+
+                                    </div>
+
+                                    <p class="text-[10px] text-slate-400 dark:text-slate-500">
+
+                                        * Pastikan Anda telah memiliki PIN pendaftaran dan berkas persyaratan yang lengkap sebelum mengakses portal.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <!-- Bottom Footer Note for all tabs -->
+
+                            <div class="pt-6 mt-8 border-t border-slate-100 dark:border-slate-800 text-[10px] text-slate-400 dark:text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+
+                                <span>SMKN 1 MOJOKERTO | SPMB TA 2026/2027</span>
+
+                                <span>Pendaftaran Mandiri: <a href="https://ppdbjatim.net" target="_blank" class="text-red-600 hover:underline">ppdbjatim.net</a></span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer id="kontak" class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Col 1: Identity & Contact -->
+
+                <div class="space-y-6">
+
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+
+                        <span class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN 1 MOJOKERTO</span>
+
+                        <span class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+
+                    </p>
+
+                    <ul class="space-y-3 text-sm">
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="mailto:info@smkn1mojokerto.sch.id" class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+
+                        </li>
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+
+                        </li>
+
+                        <li class="flex items-start gap-3">
+
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur</span>
+
+                        </li>
+
+                    </ul>
+
+                    <div class="flex space-x-3">
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fas fa-globe text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-instagram text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-facebook-f text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-whatsapp text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-youtube text-sm"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 2: Menu Utama & Aplikasi Siswa -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Menu Utama</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="../index.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+
+                            <li><a href="profil.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a></li>
+
+                            <li><a href="keahlian.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi Keahlian</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+
+                            <li><a href="spmb.html" class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Layanan Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Perpustakaan Digital</a>
+
+                            </li>
+
+                            <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Bursa Kerja Khusus (BKK)</a></li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Layanan Konseling</a>
+
+                            </li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Sistem Informasi Akademik</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 3: Berita Sekolah & Pengunjung Website -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Berita Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kegiatan Sekolah</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Prestasi</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Pengumuman</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kemitraan & Kerja Sama</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Karya & Inovasi Siswa</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Jam Pelayanan</h4>
+
+                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+
+                            <li class="flex justify-between"><span>Senin - Kamis:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Jumat:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span
+
+                                    class="font-bold text-red-600 font-bold">Tutup</span></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 4: Lokasi Sekolah -->
+
+                <div>
+
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Lokasi Sekolah</h4>
+
+                    <div class="w-full overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+
+                        <iframe src="https://maps.google.com/maps?q=SMKN%201%20Mojokerto&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-48 border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom: Partner Logos & Copyright -->
+
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <!-- Partner logos in grayscale, colored on hover -->
+
+                <div class="flex flex-wrap items-center gap-6 opacity-75 hover:opacity-100 transition-opacity">
+
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Partner Kami:</span>
+
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-black tracking-widest text-slate-400 dark:text-slate-500">
+
+                        <span class="hover:text-red-600 transition cursor-default">INFRA</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">JAGOAN HOSTING</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">KOMDIGI</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">MASPION IT</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">GARUDA SPARK</span>
+
+                    </div>
+
+                </div>
+
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- Scroll Top Button -->
+
+    <button id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-teal text-white flex items-center justify-center neon-btn opacity-0 invisible transition-all duration-300 z-50">
+
+        <i class="fas fa-fan animate-spin-slow text-xl"></i>
+
+    </button>
+
+
+
+    <!-- Lightbox -->
+
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center opacity-0 transition-opacity duration-300">
+
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-accent text-3xl"><i class="fas fa-times"></i></button>
+
+        <img id="lightbox-img" src="" alt="Zoomed image" class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+
+    </div>
+
+
+
+    <!-- Scripts -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <script src="../main.js"></script>
+
+
+
+    <!-- Dashboard Interaction Javascript -->
+
+    <script>
+
+        // Default initial data for SPMB (will auto-sync to DB)
+
+        const defaultSpmbData = {
+
+            informasi: {
+
+                deskripsi: "Selamat datang di portal informasi Sistem Penerimaan Murid Baru (SPMB) **SMKN 1 MOJOKERTO**. Sebagai salah satu Sekolah Menengah Kejuruan Pusat Keunggulan di Jawa Timur, kami berkomitmen untuk melahirkan lulusan yang berkarakter unggul, kompeten secara teknis, dan berwawasan industri digital.",
+
+                highlightTitle: "Keikutsertaan SPMB Jawa Timur:",
+
+                highlightText: "Seluruh rangkaian proses pendaftaran dan seleksi calon peserta didik baru SMKN 1 MOJOKERTO terintegrasi secara penuh dalam sistem **SPMB Provinsi Jawa Timur Tahun Ajaran 2026/2027**.",
+
+                warningTitle: "PEMBERITAHUAN PENTING:",
+
+                warningText: "Seluruh proses pendaftaran dilakukan melalui portal resmi SPMB Jawa Timur. Panitia di sekolah hanya melayani helpdesk konsultasi dan fasilitasi pendaftaran mandiri.",
+
+                alurProses: [
+
+                    "Sekolah asal melakukan entri nilai rapor siswa secara online.",
+
+                    "Siswa melakukan verifikasi nilai rapor dan mengajukan pengambilan PIN pendaftaran.",
+
+                    "Siswa memilih jalur seleksi (Domisili, Afirmasi, Prestasi, atau Perpindahan Orang Tua).",
+
+                    "Siswa melakukan pemilihan program keahlian di SMKN 1 MOJOKERTO.",
+
+                    "Sistem melakukan seleksi otomatis dan mengumumkan hasil kelulusan.",
+
+                    "Siswa yang lolos melakukan konfirmasi dan daftar ulang sesuai jadwal."
+
+                ]
+
+            },
+
+            jadwal: [
+
+                {
+
+                    id: 1,
+
+                    title: "Verifikasi Nilai Rapor",
+
+                    status: "Selesai",
+
+                    date: "25 Mei – 8 Juni 2026",
+
+                    description: "Pengecekan kebenaran nilai rapor semester 1 s.d. 5 yang diunggah oleh sekolah asal."
+
+                },
+
+                {
+
+                    id: 2,
+
+                    title: "Pengambilan PIN Pendaftaran",
+
+                    status: "Berjalan",
+
+                    date: "12 Juni – 2 Juli 2026",
+
+                    description: "Login menggunakan Nomor Induk Siswa Nasional (NISN) untuk menentukan lokasi domisili dan mendapatkan PIN."
+
+                },
+
+                {
+
+                    id: 3,
+
+                    title: "Pendaftaran Seleksi Online",
+
+                    status: "Mendatang",
+
+                    date: "3 Juli – 10 Juli 2026",
+
+                    description: "Pemilihan sekolah tujuan dan jurusan (kompetensi keahlian) yang diminati."
+
+                },
+
+                {
+
+                    id: 4,
+
+                    title: "Pengumuman Kelulusan",
+
+                    status: "Mendatang",
+
+                    date: "14 Juli 2026 (Pukul 08:00 WIB)",
+
+                    description: "Hasil diumumkan serentak secara online melalui situs resmi."
+
+                },
+
+                {
+
+                    id: 5,
+
+                    title: "Daftar Ulang di Sekolah",
+
+                    status: "Mendatang",
+
+                    date: "15 Juli – 16 Juli 2026",
+
+                    description: "Penyerahan dokumen persyaratan asli ke posko pendaftaran SMKN 1 MOJOKERTO."
+
+                }
+
+            ],
+
+            persyaratan: [
+
+                {
+
+                    id: 1,
+
+                    title: "Kartu Keluarga (KK)",
+
+                    description: "Dikeluarkan minimal 1 (satu) tahun sebelum tanggal dimulainya pendaftaran SPMB."
+
+                },
+
+                {
+
+                    id: 2,
+
+                    title: "Akta Kelahiran",
+
+                    description: "Surat keterangan lahir asli yang sah, dengan usia maksimal 21 tahun per 1 Juli 2026."
+
+                },
+
+                {
+
+                    id: 3,
+
+                    title: "Rapor SMP/Sederajat",
+
+                    description: "Nilai rapor gabungan semester 1 s.d. 5 dari sekolah asal yang telah divalidasi operator."
+
+                },
+
+                {
+
+                    id: 4,
+
+                    title: "Nomor Induk Siswa Nasional (NISN)",
+
+                    description: "NISN resmi yang aktif dan terdaftar secara valid dalam database nasional Dapodik."
+
+                },
+
+                {
+
+                    id: 5,
+
+                    title: "Pas Foto Terbaru",
+
+                    description: "Foto digital berwarna dengan ukuran 3x4 (Background merah) format JPG."
+
+                },
+
+                {
+
+                    id: 6,
+
+                    title: "Dokumen Khusus Penunjang",
+
+                    description: "Kartu KIP/PIP (Afirmasi), Piagam Prestasi (Jalur Prestasi), SK Mutasi Orang Tua (Jalur Mutasi)."
+
+                }
+
+            ],
+
+            jalur: [
+
+                {
+
+                    id: 1,
+
+                    title: "Jalur Domisili (Zonasi)",
+
+                    quota: "Kuota 50%",
+
+                    description: "Diberikan prioritas tinggi bagi calon siswa dengan domisili terdekat dari lokasi sekolah SMKN 1 MOJOKERTO.",
+
+                    specialRequirement: "KK asli yang membuktikan domisili minimum 1 tahun di lokasi terkait."
+
+                },
+
+                {
+
+                    id: 2,
+
+                    title: "Jalur Afirmasi",
+
+                    quota: "Kuota 15%",
+
+                    description: "Dikhususkan bagi anak dari keluarga kurang mampu, anak buruh industri, dan calon peserta didik disabilitas.",
+
+                    specialRequirement: "Bukti kepemilikan Kartu KIP, PIP, PKH, KPS, atau kartu jaminan sosial lainnya dari pemerintah."
+
+                },
+
+                {
+
+                    id: 3,
+
+                    title: "Jalur Prestasi",
+
+                    quota: "Kuota 30%",
+
+                    description: "Menggunakan akumulasi rata-rata nilai akademis rapor gabungan atau pencapaian prestasi lomba non-akademis.",
+
+                    specialRequirement: "Rata-rata nilai rapor memadai atau piagam kejuaraan minimal tingkat Kabupaten/Kota Juara 1-3."
+
+                },
+
+                {
+
+                    id: 4,
+
+                    title: "Jalur Mutasi Orang Tua",
+
+                    quota: "Kuota 5%",
+
+                    description: "Jalur khusus bagi pendaftar yang orang tua/walinya dipindahtugaskan dinas kerjanya, atau anak kandung pendidik.",
+
+                    specialRequirement: "Surat Keputusan (SK) mutasi tugas orang tua dari instansi/perusahaan resmi."
+
+                }
+
+            ],
+
+            dayaTampung: [
+
+                {
+
+                    id: 1,
+
+                    major: "Teknik Kendaraan Ringan (TKR)",
+
+                    capacity: 108
+
+                },
+
+                {
+
+                    id: 2,
+
+                    major: "Desain Komunikasi Visual (DKV)",
+
+                    capacity: 72
+
+                },
+
+                {
+
+                    id: 3,
+
+                    major: "Teknik Komputer dan Jaringan (TKJ)",
+
+                    capacity: 108
+
+                },
+
+                {
+
+                    id: 4,
+
+                    major: "Desain Pemodelan Bangunan (DPIB)",
+
+                    capacity: 72
+
+                },
+
+                {
+
+                    id: 5,
+
+                    major: "Teknik Sepeda Motor (TSM)",
+
+                    capacity: 72
+
+                }
+
+            ],
+
+            tataCara: [
+
+                {
+
+                    id: 1,
+
+                    title: "Verifikasi Rapor",
+
+                    description: "Login ke portal SPMB Jatim menggunakan NISN untuk memeriksa kebenaran nilai rapor SMP Anda."
+
+                },
+
+                {
+
+                    id: 2,
+
+                    title: "Ambil PIN Pendaftaran",
+
+                    description: "Ajukan pengambilan PIN dengan memasukkan data KK, domisili, dan mengunggah berkas wajib."
+
+                },
+
+                {
+
+                    id: 3,
+
+                    title: "Login Portal Pendaftaran",
+
+                    description: "Masuk kembali ke portal menggunakan kombinasi NISN and PIN pendaftaran Anda yang valid."
+
+                },
+
+                {
+
+                    id: 4,
+
+                    title: "Pilih Sekolah",
+
+                    description: "Pilih sekolah tujuan pendaftaran Anda, yakni **SMKN 1 MOJOKERTO**."
+
+                },
+
+                {
+
+                    id: 5,
+
+                    title: "Pilih Jurusan",
+
+                    description: "Tentukan hingga 3 kompetensi keahlian yang paling Anda prioritaskan di SMKN 1 MOJOKERTO."
+
+                },
+
+                {
+
+                    id: 6,
+
+                    title: "Finalisasi & Cetak Bukti",
+
+                    description: "Periksa ulang pilihan Anda, tekan tombol Submit, lalu unduh dan cetak Bukti Pendaftaran."
+
+                },
+
+                {
+
+                    id: 7,
+
+                    title: "Pantau Hasil Real-Time",
+
+                    description: "Secara berkala cek posisi peringkat Anda pada laman hasil seleksi portal SPMB Jatim."
+
+                }
+
+            ],
+
+            pengumuman: [
+
+                {
+
+                    id: 1,
+
+                    badgeType: "PDF",
+
+                    date: "22 Mei 2026",
+
+                    title: "Brosur Resmi SPMB SMKN 1 MOJOKERTO TA 2026/2027",
+
+                    description: "Panduan lengkap kompetensi keahlian, profil sekolah, dan peta jalur.",
+
+                    actionText: "Unduh Brosur",
+
+                    actionUrl: "#"
+
+                },
+
+                {
+
+                    id: 2,
+
+                    badgeType: "Info Terbaru",
+
+                    date: "15 Mei 2026",
+
+                    title: "Ketentuan Batas Akhir Sinkronisasi Nilai Rapor",
+
+                    description: "Informasi batas waktu entri nilai rapor oleh sekolah asal di sistem dindik.",
+
+                    actionText: "Detail Info",
+
+                    actionUrl: "#"
+
+                },
+
+                {
+
+                    id: 3,
+
+                    badgeType: "Berita",
+
+                    date: "10 Mei 2026",
+
+                    title: "Jadwal Pelayanan Offline Helpdesk SPMB di Kampus",
+
+                    description: "Informasi jam layanan konsultasi tatap muka bagi orang tua dan calon siswa baru.",
+
+                    actionText: "Detail Berita",
+
+                    actionUrl: "#"
+
+                }
+
+            ],
+
+            kontakPanitia: {
+
+                contacts: [
+
+                    {
+
+                        id: 1,
+
+                        name: "WhatsApp Panitia 1",
+
+                        phone: "0812-3456-7890 (Pak Budi)",
+
+                        link: "https://wa.me/6281234567890"
+
+                    },
+
+                    {
+
+                        id: 2,
+
+                        name: "WhatsApp Panitia 2",
+
+                        phone: "0898-7654-3210 (Bu Siti)",
+
+                        link: "https://wa.me/6289876543210"
+
+                    }
+
+                ],
+
+                email: "spmb@smkn1mojokerto.sch.id",
+
+                serviceHours: "Senin - Jumat: 08:00 - 15:00 WIB | Sabtu: 08:00 - 12:00 WIB",
+
+                address: "Kampus SMKN 1 MOJOKERTO (Gedung Pusat Informasi & Layanan Publik Lantai 1), Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur."
+
+            },
+
+            daftarSekarang: {
+
+                registrationUrl: "https://ppdbjatim.net",
+
+                title: "Sudah Siap Melakukan Pendaftaran?",
+
+                description: "Anda akan diarahkan langsung menuju portal pendaftaran terpusat resmi Dinas Pendidikan Provinsi Jawa Timur (PPDB Jatim).",
+
+                buttonText: "DAFTAR SPMB",
+
+                note: "* Pastikan Anda telah memiliki PIN pendaftaran dan berkas persyaratan yang lengkap sebelum mengakses portal."
+
+            }
+
+        };
+
+
+
+        // Parse markdown formatting helper
+
+        function parseMd(text) {
+
+            if (!text) return '';
+
+            return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+
+        }
+
+
+
+        // 1. Tab Switching Functionality
+
+        function switchSpmbTab(tabName) {
+
+            document.querySelectorAll('.spmb-tab-content').forEach(el => {
+
+                el.classList.add('hidden');
+
+                el.classList.remove('active-tab-animate');
+
+            });
+
+            document.querySelectorAll('.spmb-tab-btn').forEach(btn => {
+
+                btn.classList.remove('bg-red-600', 'text-white', 'shadow-lg', 'shadow-red-600/20');
+
+                btn.classList.add('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300', 'border-slate-200', 'dark:border-slate-700');
+
+            });
+
+            const activeTab = document.getElementById('tab-' + tabName);
+
+            if(activeTab) {
+
+                activeTab.classList.remove('hidden');
+
+                activeTab.classList.add('active-tab-animate');
+
+            }
+
+            document.querySelectorAll('[data-tab="' + tabName + '"]').forEach(btn => {
+
+                btn.classList.remove('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300', 'border-slate-200', 'dark:border-slate-700');
+
+                btn.classList.add('bg-red-600', 'text-white', 'shadow-lg', 'shadow-red-600/20');
+
+            });
+
+        }
+
+
+
+        // Render Functions
+
+        function renderInformasi(info) {
+
+            const container = document.getElementById('tab-informasi');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-info-circle text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Informasi Umum SPMB</h3>
+
+                </div>
+
+                <div class="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-400 space-y-4">
+
+                    <p class="leading-relaxed">${parseMd(info.deskripsi)}</p>
+
+                    <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800 space-y-3">
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm">${parseMd(info.highlightTitle)}</h4>
+
+                        <p class="text-xs md:text-sm">${parseMd(info.highlightText)}</p>
+
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-red-50 dark:bg-red-950/20 border-l-4 border-red-600 space-y-2">
+
+                        <p class="text-xs md:text-sm font-semibold text-red-800 dark:text-red-400">
+
+                            <i class="fas fa-exclamation-triangle mr-2"></i> ${parseMd(info.warningTitle)}
+
+                        </p>
+
+                        <p class="text-xs md:text-sm text-red-700 dark:text-slate-300">${parseMd(info.warningText)}</p>
+
+                    </div>
+
+                    <div class="space-y-2">
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm">Gambaran Singkat Alur Proses:</h4>
+
+                        <ol class="list-decimal pl-5 text-xs md:text-sm space-y-2">
+
+                            ${info.alurProses.map(step => `<li>${parseMd(step)}</li>`).join('')}
+
+                        </ol>
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderJadwal(jadwal) {
+
+            const container = document.getElementById('tab-jadwal');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-calendar-alt text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Jadwal Pelaksanaan</h3>
+
+                </div>
+
+                <div class="space-y-6">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Pastikan Anda tidak melewatkan setiap tahapan penting di bawah ini:</p>
+
+                    <div class="relative pl-6 border-l-2 border-slate-200 dark:border-slate-800 space-y-8">
+
+                        ${jadwal.map(item => {
+
+                            let statusBadge = '';
+
+                            let dotColor = 'bg-slate-300 dark:bg-slate-700';
+
+                            let dotPulse = '';
+
+                            
+
+                            if (item.status === 'Selesai') {
+
+                                statusBadge = '<span class="bg-teal/10 text-teal text-[10px] font-bold px-2 py-0.5 rounded-full">Selesai</span>';
+
+                                dotColor = 'bg-teal';
+
+                            } else if (item.status === 'Berjalan') {
+
+                                statusBadge = '<span class="bg-red-600/10 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded-full">Berjalan</span>';
+
+                                dotColor = 'bg-red-600';
+
+                                dotPulse = 'animate-pulse';
+
+                            } else {
+
+                                statusBadge = '<span class="bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-[10px] font-bold px-2 py-0.5 rounded-full">Mendatang</span>';
+
+                            }
+
+                            
+
+                            return `
+
+                                <div class="relative">
+
+                                    <div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full ${dotColor} ring-4 ring-white dark:ring-primary ${dotPulse}"></div>
+
+                                    <div class="space-y-1">
+
+                                        <div class="flex items-center gap-2">
+
+                                            <h4 class="font-bold text-slate-800 dark:text-white text-sm md:text-base">${parseMd(item.title)}</h4>
+
+                                            ${statusBadge}
+
+                                        </div>
+
+                                        <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-semibold">${item.date}</p>
+
+                                        <p class="text-xs text-slate-400 dark:text-slate-500">${parseMd(item.description)}</p>
+
+                                    </div>
+
+                                </div>
+
+                            `;
+
+                        }).join('')}
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderPersyaratan(reqs) {
+
+            const container = document.getElementById('tab-persyaratan');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-file-signature text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Persyaratan Dokumen</h3>
+
+                </div>
+
+                <div class="space-y-4">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Siapkan berkas-berkas pendaftaran dalam bentuk digital (PDF/JPG) maupun berkas fisik untuk daftar ulang:</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                        ${reqs.map(item => `
+
+                            <div class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                <i class="fas fa-check-circle text-red-600 mt-1 shrink-0"></i>
+
+                                <div>
+
+                                    <h4 class="font-bold text-sm text-slate-800 dark:text-white">${parseMd(item.title)}</h4>
+
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${parseMd(item.description)}</p>
+
+                                </div>
+
+                            </div>
+
+                        `).join('')}
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderJalur(jalur) {
+
+            const container = document.getElementById('tab-jalur');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-route text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Jalur Pendaftaran</h3>
+
+                </div>
+
+                <div class="space-y-6">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Pilih jalur pendaftaran yang sesuai dengan kondisi dan kualifikasi Anda:</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        ${jalur.map(item => `
+
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm space-y-3">
+
+                                <div class="flex items-center justify-between">
+
+                                    <h4 class="font-display font-bold text-slate-800 dark:text-white">${parseMd(item.title)}</h4>
+
+                                    <span class="bg-red-500/10 text-red-500 font-bold text-xs px-2.5 py-1 rounded-full">${parseMd(item.quota)}</span>
+
+                                </div>
+
+                                <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">${parseMd(item.description)}</p>
+
+                                <div class="text-[11px] font-semibold text-slate-650 dark:text-slate-350">
+
+                                    <strong>Syarat khusus:</strong> ${parseMd(item.specialRequirement)}
+
+                                </div>
+
+                            </div>
+
+                        `).join('')}
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderDayaTampung(daya) {
+
+            const container = document.getElementById('tab-daya-tampung');
+
+            if (!container) return;
+
+            const total = daya.reduce((sum, item) => sum + parseInt(item.capacity || 0), 0);
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-users text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Daya Tampung Kuota</h3>
+
+                </div>
+
+                <div class="space-y-6">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Kapasitas tampung calon siswa baru SMKN 1 MOJOKERTO Tahun Ajaran 2026/2027:</p>
+
+                    <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md">
+
+                        <table class="w-full text-left border-collapse bg-white dark:bg-slate-800">
+
+                            <thead>
+
+                                <tr class="bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
+
+                                    <th class="p-4 font-bold text-slate-800 dark:text-slate-200 text-sm">Kompetensi Keahlian (Jurusan)</th>
+
+                                    <th class="p-4 font-bold text-slate-800 dark:text-slate-200 text-sm w-44 text-center">Daya Tampung (Kuota)</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="daya-tampung-body">
+
+                                ${daya.map(item => `
+
+                                    <tr class="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800/50">
+
+                                        <td class="p-4 text-sm font-semibold text-slate-800 dark:text-white">${parseMd(item.major)}</td>
+
+                                        <td class="p-4 text-center text-sm font-bold text-slate-700 dark:text-slate-300">${item.capacity} Siswa</td>
+
+                                    </tr>
+
+                                `).join('')}
+
+                                <tr class="bg-slate-50 dark:bg-slate-900/50 font-bold">
+
+                                    <td class="p-4 text-sm text-slate-800 dark:text-white">TOTAL KUOTA DAYA TAMPUNG</td>
+
+                                    <td class="p-4 text-center text-sm text-red-600 dark:text-red-500">${total} Siswa</td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderTataCara(steps) {
+
+            const container = document.getElementById('tab-tata-cara');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-list-ol text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Tata Cara Pendaftaran</h3>
+
+                </div>
+
+                <div class="space-y-6">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Ikuti alur pendaftaran resmi SPMB Jawa Timur di bawah ini secara bertahap:</p>
+
+                    <div class="space-y-4">
+
+                        ${steps.map((item, idx) => `
+
+                            <div class="flex gap-4 p-4 rounded-xl border border-slate-200/60 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40">
+
+                                <div class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-md">${idx + 1}</div>
+
+                                <div class="space-y-1">
+
+                                    <h4 class="font-bold text-sm text-slate-800 dark:text-white">${parseMd(item.title)}</h4>
+
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">${parseMd(item.description)}</p>
+
+                                </div>
+
+                            </div>
+
+                        `).join('')}
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderPengumuman(announce) {
+
+            const container = document.getElementById('tab-pengumuman');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-bullhorn text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Pengumuman Terbaru</h3>
+
+                </div>
+
+                <div class="space-y-4">
+
+                    ${announce.map(item => {
+
+                        let badgeColor = 'bg-blue-600/10 text-blue-600';
+
+                        if (item.badgeType === 'PDF') {
+
+                            badgeColor = 'bg-red-600/10 text-red-600';
+
+                        } else if (item.badgeType === 'Berita') {
+
+                            badgeColor = 'bg-teal/10 text-teal';
+
+                        }
+
+                        
+
+                        let actionBtnClass = 'bg-slate-900 dark:bg-slate-700 hover:bg-black dark:hover:bg-slate-600';
+
+                        let iconHtml = '';
+
+                        const isDownload = item.actionText.includes('Unduh') || item.actionText.includes('Download') || item.badgeType === 'PDF';
+
+                        if (isDownload) {
+
+                            actionBtnClass = 'bg-red-600 hover:bg-red-700';
+
+                            iconHtml = '<i class="fas fa-download"></i> ';
+
+                        }
+
+                        
+
+                        return `
+
+                            <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+
+                                <div class="space-y-1">
+
+                                    <div class="flex items-center gap-2 flex-wrap">
+
+                                        <span class="${badgeColor} text-[10px] font-bold px-2 py-0.5 rounded">${item.badgeType}</span>
+
+                                        <span class="text-[10px] text-slate-400 font-semibold">${item.date}</span>
+
+                                    </div>
+
+                                    <h4 class="font-bold text-sm text-slate-800 dark:text-white">${parseMd(item.title)}</h4>
+
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">${parseMd(item.description)}</p>
+
+                                </div>
+
+                                <a href="${item.actionUrl || '#'}" target="_blank" class="inline-flex items-center gap-2 ${actionBtnClass} text-white font-bold text-xs px-4 py-2 rounded-xl transition shadow-md shrink-0">
+
+                                    ${iconHtml}${item.actionText}
+
+                                </a>
+
+                            </div>
+
+                        `;
+
+                    }).join('')}
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderKontakPanitia(k) {
+
+            const container = document.getElementById('tab-kontak-panitia');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-phone-alt text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Kontak Panitia</h3>
+
+                </div>
+
+                <div class="space-y-6">
+
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Butuh bantuan atau informasi tambahan mengenai pendaftaran? Hubungi panitia helpdesk kami:</p>
+
+                    
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                        ${k.contacts.map(c => `
+
+                            <a href="${c.link || '#'}" target="_blank" class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-red-600 dark:hover:border-red-500 transition-all bg-white/40 dark:bg-slate-800/40 flex items-center gap-4 group">
+
+                                <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-500 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+
+                                    <i class="fab fa-whatsapp text-2xl"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <h4 class="font-bold text-sm text-slate-800 dark:text-white">${parseMd(c.name)}</h4>
+
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${parseMd(c.phone)}</p>
+
+                                </div>
+
+                            </a>
+
+                        `).join('')}
+
+                        
+
+                        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex items-center gap-4">
+
+                            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center shrink-0">
+
+                                <i class="fas fa-envelope text-xl"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Email Panitia</h4>
+
+                                <a href="mailto:${k.email}" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 hover:underline">${k.email}</a>
+
+                            </div>
+
+                        </div>
+
+                        
+
+                        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 flex items-center gap-4">
+
+                            <div class="w-12 h-12 rounded-xl bg-slate-500/10 text-slate-500 dark:text-slate-400 flex items-center justify-center shrink-0">
+
+                                <i class="far fa-clock text-xl"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="font-bold text-sm text-slate-800 dark:text-white">Jam Layanan Helpdesk</h4>
+
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${parseMd(k.serviceHours)}</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-800/40 space-y-2">
+
+                        <h4 class="font-bold text-sm text-slate-800 dark:text-white"><i class="fas fa-map-marker-alt text-red-600 mr-2"></i>Alamat Layanan Helpdesk Offline:</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed pl-6">${parseMd(k.address)}</p>
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }
+
+
+
+        function renderDaftarSekarang(ds) {
+
+            const container = document.getElementById('tab-daftar-sekarang');
+
+            if (!container) return;
+
+            container.innerHTML = `
+
+                <div class="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+
+                    <div class="w-10 h-10 rounded-xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-600 dark:text-red-500"><i class="fas fa-external-link-alt text-lg"></i></div>
+
+                    <h3 class="font-display font-bold text-2xl text-slate-800 dark:text-white">Daftar Sekarang</h3>
+
+                </div>
+
+                <div class="text-center py-10 space-y-6 max-w-lg mx-auto">
+
+                    <div class="w-20 h-20 bg-red-600/10 text-red-600 rounded-full flex items-center justify-center mx-auto animate-pulse">
+
+                        <i class="fas fa-paper-plane text-4xl"></i>
+
+                    </div>
+
+                    <div class="space-y-2">
+
+                        <h4 class="font-display font-black text-xl md:text-2xl text-slate-800 dark:text-white">${parseMd(ds.title)}</h4>
+
+                        <p class="text-xs md:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">${parseMd(ds.description)}</p>
+
+                    </div>
+
+                    <div class="pt-4">
+
+                        <a href="${ds.registrationUrl}" target="_blank" class="inline-flex items-center gap-3 bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm md:text-base px-8 py-4 rounded-full shadow-lg shadow-red-600/30 hover:shadow-xl hover:scale-105 transition-all transform uppercase tracking-wider">
+
+                            ${parseMd(ds.buttonText)} <i class="fas fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <p class="text-[10px] text-slate-400 dark:text-slate-500">${parseMd(ds.note)}</p>
+
+                </div>
+
+            `;
+
+            // Update sidebar portal button as well
+
+            const sidebarBtn = document.getElementById('sidebar-portal-btn');
+
+            if (sidebarBtn) {
+
+                sidebarBtn.href = ds.registrationUrl;
+
+            }
+
+        }
+
+
+
+        // Initialize Dynamic Loading
+
+        async function initSpmb() {
+
+            const data = await DB.load('spmbData', defaultSpmbData);
+
+            renderInformasi(data.informasi);
+
+            renderJadwal(data.jadwal);
+
+            renderPersyaratan(data.persyaratan);
+
+            renderJalur(data.jalur);
+
+            renderDayaTampung(data.dayaTampung);
+
+            renderTataCara(data.tataCara);
+
+            renderPengumuman(data.pengumuman);
+
+            renderKontakPanitia(data.kontakPanitia);
+
+            renderDaftarSekarang(data.daftarSekarang);
+
+        }
+
+
+
+        window.addEventListener('DOMContentLoaded', () => {
+
+            initSpmb();
+
+        });
+
+    </script>
+
+</body>
+
+
+
+</html>
+

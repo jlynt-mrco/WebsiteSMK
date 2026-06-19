@@ -1,0 +1,472 @@
+/* ==========================================================================
+   SMK Nusantara - Mobile Responsive Layout & UI Overrides
+   Specifically targets viewports below 1024px (Tablets) and 768px (Mobile)
+   Ensures standard desktop view is 100% preserved.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Global Mobile Resets & Typographical Clamping
+   ========================================================================== */
+@media (max-width: 767px) {
+    /* Hero Title scaling to prevent awkward wrapping */
+    #home h1 {
+        font-size: clamp(2.8rem, 12vw, 5.5rem) !important;
+        letter-spacing: -0.02em !important;
+        line-height: 1.1 !important;
+    }
+    
+    #home p {
+        font-size: clamp(0.85rem, 3.8vw, 1.25rem) !important;
+        letter-spacing: 0.15em !important;
+    }
+    
+    /* General heading sizes for cleaner mobile layouts */
+    h2 {
+        font-size: 1.75rem !important;
+        line-height: 1.25 !important;
+    }
+    
+    h3 {
+        font-size: 1.3rem !important;
+        line-height: 1.3 !important;
+    }
+
+    /* Reduce excessive vertical spacing on mobile sections to speed up scroll experience */
+    .py-24 {
+        padding-top: 3.5rem !important;
+        padding-bottom: 3.5rem !important;
+    }
+    .pt-24 {
+        padding-top: 3.5rem !important;
+    }
+    .pb-24 {
+        padding-bottom: 3.5rem !important;
+    }
+
+    /* Adjust grids to behave better on mobile */
+    .gap-12 {
+        gap: 1.5rem !important;
+    }
+    .gap-8 {
+        gap: 1rem !important;
+    }
+    
+    /* Adjust general container paddings */
+    .px-4 {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    
+    /* Mobile-optimized Scroll to Top Button */
+    #scrollTopBtn {
+        bottom: 1.25rem !important;
+        right: 1.25rem !important;
+        width: 2.75rem !important;
+        height: 2.75rem !important;
+        font-size: 0.875rem !important;
+    }
+}
+
+/* ==========================================================================
+   2. Mobile Navbar & Slide-Down Menu Transitions
+   ========================================================================== */
+@media (max-width: 1023px) {
+    #navbar {
+        height: 70px !important;
+    }
+    #navbar .h-20 {
+        height: 70px !important;
+    }
+    
+    /* Premium slide-down transition when mobile menu is toggled */
+    @keyframes mobileMenuSlideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    #mobile-menu:not(.hidden) {
+        display: block !important;
+        animation: mobileMenuSlideDown 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.15);
+        border-radius: 0 0 1.25rem 1.25rem;
+    }
+}
+
+/* ==========================================================================
+   3. "Kenapa Harus Skanesa" Grid (2x2 Grid instead of 1x4 list)
+   ========================================================================== */
+@media (max-width: 767px) {
+    #alasan .grid-cols-1 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 1.25rem !important;
+    }
+    
+    #alasan .group {
+        padding: 1.25rem 0.75rem !important;
+        background: rgba(255, 255, 255, 0.6);
+        border-radius: 1.25rem;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    }
+    
+    .dark #alasan .group {
+        background: rgba(30, 41, 59, 0.5);
+        border-color: rgba(51, 65, 85, 0.5);
+    }
+    
+    #alasan .w-20 {
+        width: 3.5rem !important;
+        height: 3.5rem !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    #alasan .w-20 i {
+        font-size: 1.5rem !important;
+    }
+    
+    #alasan h3 {
+        font-size: 0.95rem !important;
+        font-weight: 700 !important;
+    }
+    
+    #alasan p {
+        font-size: 0.75rem !important;
+        line-height: 1.4 !important;
+    }
+}
+
+/* ==========================================================================
+   4. Program Keahlian Section (Horizontal Swipe Tabs & Correct Order)
+   ========================================================================== */
+@media (max-width: 767px) {
+    /* Translate the tabs wrapper into a horizontal swiping pill menu */
+    #program-keahlian .flex.flex-wrap.justify-center {
+        flex-wrap: nowrap !important;
+        justify-content: flex-start !important;
+        overflow-x: auto !important;
+        padding: 0.5rem 1rem !important;
+        margin-left: -1rem !important;
+        margin-right: -1rem !important;
+        gap: 0.75rem !important;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    #program-keahlian .flex.flex-wrap.justify-center::-webkit-scrollbar {
+        display: none !important;
+    }
+    
+    #program-keahlian .major-tab-btn {
+        flex-shrink: 0 !important;
+        font-size: 0.8rem !important;
+        padding: 0.6rem 1.25rem !important;
+    }
+}
+
+@media (max-width: 1023px) {
+    /* Change grid stack order so description comes BEFORE the placeholder image */
+    #program-keahlian .grid {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+    
+    #program-keahlian .lg\:col-span-5 {
+        order: 2 !important; /* Move image second */
+        margin-top: 1.5rem !important;
+        width: 100% !important;
+    }
+    
+    #program-keahlian .lg\:col-span-7 {
+        order: 1 !important; /* Move text description first */
+        width: 100% !important;
+    }
+
+    #program-keahlian .h-\[500px\] {
+        height: 250px !important;
+    }
+    
+    /* Make the content height auto-resize to prevent vertical overlaps */
+    #program-keahlian .lg\:col-span-7 {
+        min-height: auto !important;
+        position: relative !important;
+    }
+    
+    #program-keahlian .major-content {
+        position: relative !important;
+        display: none !important;
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    
+    #program-keahlian .major-content.opacity-100 {
+        display: block !important;
+        opacity: 1 !important;
+        transform: translateY(0);
+        pointer-events: auto !important;
+    }
+}
+
+/* ==========================================================================
+   5. Extracurricular (Ekskul) Grid (2x2 Grid instead of 1x4 list)
+   ========================================================================== */
+@media (max-width: 767px) {
+    #kesiswaan .grid.grid-cols-1 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.75rem !important;
+    }
+    
+    #kesiswaan .ekskul-card-wrap {
+        border-radius: 12px !important;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.06) !important;
+    }
+    
+    #kesiswaan .ekskul-bar {
+        padding: 0.75rem !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0.5rem !important;
+        text-align: center !important;
+    }
+    
+    #kesiswaan .ekskul-bar-name {
+        font-size: 0.8rem !important;
+        text-align: center !important;
+        margin-bottom: 2px !important;
+    }
+    
+    #kesiswaan .ekskul-btn-lihat {
+        width: 100% !important;
+        padding: 5px 0 !important;
+        font-size: 0.75rem !important;
+        text-align: center !important;
+        border-radius: 8px !important;
+    }
+}
+
+/* ==========================================================================
+   6. Profil Page Responsive Timeline (Prevents squeezed cards)
+   ========================================================================== */
+@media (max-width: 767px) {
+    /* Move timeline center line to the far left */
+    .timeline-wrap::before {
+        left: 20px !important;
+        transform: none !important;
+    }
+    
+    /* Align all timeline nodes to the left */
+    .tl-item, .tl-item.right {
+        justify-content: flex-start !important;
+        padding-left: 45px !important;
+        padding-right: 0 !important;
+        margin-bottom: 2.25rem !important;
+        width: 100% !important;
+    }
+    
+    /* Move the timing bullet to the left line */
+    .tl-dot {
+        left: 20px !important;
+        transform: translateX(-50%) !important;
+    }
+    
+    /* Make the info cards expand to full-width */
+    .tl-card {
+        max-width: 100% !important;
+        width: 100% !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03) !important;
+    }
+}
+
+/* ==========================================================================
+   7. SPMB Dashboard Layout Refinements
+   ========================================================================== */
+@media (max-width: 1023px) {
+    main {
+        padding-top: 70px !important; /* Offset for mobile navbar */
+    }
+    
+    /* SPMB tabs pill list scroll adjustments */
+    .sidebar-scroll {
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 0.5rem !important;
+        margin-bottom: -0.5rem !important;
+    }
+    .sidebar-scroll::-webkit-scrollbar {
+        display: none !important;
+    }
+    
+    .spmb-tab-btn {
+        flex-shrink: 0 !important;
+        padding: 0.6rem 1rem !important;
+        font-size: 0.8rem !important;
+        border-radius: 0.75rem !important;
+    }
+}
+
+/* ==========================================================================
+   8. Tables & Touch Scrolls
+   ========================================================================== */
+.sidebar-scroll,
+.overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+.sidebar-scroll::-webkit-scrollbar,
+.overflow-x-auto::-webkit-scrollbar {
+    display: none !important;
+}
+
+@media (max-width: 767px) {
+    /* Touch tables padding optimization */
+    table th, table td {
+        padding: 0.65rem 0.5rem !important;
+        font-size: 0.75rem !important;
+    }
+}
+
+/* ==========================================================================
+   9. BKK / Loker (Job Vacancy Page) Styling Optimization
+   ========================================================================== */
+@media (max-width: 767px) {
+    /* Optimize Search Bar spacing */
+    #loker-header {
+        padding-top: 2rem !important;
+        padding-bottom: 1rem !important;
+    }
+    
+    /* Prevent tags wrapping awkwardly in Job cards */
+    .active-loker-card span,
+    #loker-grid-view span {
+        font-size: 10px !important;
+    }
+}
+
+/* ==========================================================================
+   10. Mobile Bottom Navigation Bar (App-style Footer) & Scrollbars
+   ========================================================================== */
+.scrollbar-none::-webkit-scrollbar {
+    display: none !important;
+}
+.scrollbar-none {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+}
+
+#mobile-footer {
+    display: none;
+}
+
+@media (max-width: 1279px) {
+    /* Hide the old top-header mobile toggler and dropdown menu */
+    #mobile-menu-btn,
+    #mobile-menu {
+        display: none !important;
+    }
+
+    #mobile-footer {
+        display: block !important;
+        position: fixed !important;
+        bottom: 12px !important;
+        left: 12px !important;
+        right: 12px !important;
+        z-index: 9999 !important;
+    }
+
+    /* Add padding at the bottom of the document body so the floating bottom nav does not block layout content */
+    body {
+        padding-bottom: 90px !important;
+    }
+
+    /* Style the active tab to match the dynamic theme color */
+    #mobile-footer .mobile-nav-link.active,
+    #mobile-footer .mobile-submenu-trigger.active {
+        color: rgb(var(--brand-color, 220, 38, 38)) !important;
+    }
+    #mobile-footer .mobile-nav-link.active i,
+    #mobile-footer .mobile-submenu-trigger.active i {
+        color: rgb(var(--brand-color, 220, 38, 38)) !important;
+    }
+
+    /* Chevron rotation animation on open */
+    .mobile-submenu-trigger i.fa-chevron-up {
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .mobile-submenu-trigger.open i.fa-chevron-up {
+        transform: rotate(180deg) !important;
+    }
+
+    /* ==========================================================================
+       11. Mobile Submenu Overlay Card (Floating Upward Popover)
+       ========================================================================== */
+    .mobile-submenu {
+        display: flex !important;
+        position: fixed !important;
+        z-index: 10000 !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        transform: translate(-50%, 10px) !important;
+        transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.2s !important;
+        flex-direction: column !important;
+        min-width: 160px !important;
+        background-color: rgba(255, 255, 255, 0.98) !important;
+        border: 1px solid rgba(226, 232, 240, 0.8) !important;
+        border-radius: 1rem !important;
+        padding: 0.35rem !important;
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+        backdrop-filter: blur(12px) !important;
+    }
+    
+    .dark .mobile-submenu {
+        background-color: rgba(15, 23, 42, 0.98) !important;
+        border-color: rgba(51, 65, 85, 0.8) !important;
+    }
+
+    .mobile-submenu.open {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: translate(-50%, 0) !important;
+    }
+
+    .mobile-submenu a {
+        display: block !important;
+        padding: 0.6rem 1rem !important;
+        font-size: 0.75rem !important;
+        font-weight: 600 !important;
+        color: #334155 !important;
+        border-radius: 0.5rem !important;
+        transition: all 0.2s ease !important;
+        text-align: left !important;
+    }
+
+    .dark .mobile-submenu a {
+        color: #94a3b8 !important;
+    }
+
+    .mobile-submenu a:hover,
+    .mobile-submenu a:focus {
+        background-color: rgba(241, 245, 249, 0.9) !important;
+        color: rgb(var(--brand-color, 220, 38, 38)) !important;
+    }
+
+    .dark .mobile-submenu a:hover,
+    .dark .mobile-submenu a:focus {
+        background-color: rgba(30, 41, 59, 0.9) !important;
+        color: #ffffff !important;
+    }
+
+    /* Active page style inside submenu */
+    .mobile-submenu a.active {
+        background-color: rgb(var(--brand-color, 220, 38, 38)) !important;
+        color: #ffffff !important;
+    }
+    
+    .dark .mobile-submenu a.active {
+        background-color: rgb(var(--brand-color, 220, 38, 38)) !important;
+        color: #ffffff !important;
+    }
+}

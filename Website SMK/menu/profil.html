@@ -1,0 +1,1348 @@
+﻿<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+
+
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMK Nusantara | Profil Sekolah Modern</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    
+
+    <!-- Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+            <script>
+
+        (function() {
+
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+
+            const colorPresets = {
+
+            red: {
+
+                    50: '#fef2f2',
+
+                    100: '#fee2e2',
+
+                    200: '#fecaca',
+
+                    300: '#fca5a5',
+
+                    400: '#f87171',
+
+                    500: '#ef4444',
+
+                    600: '#dc2626',
+
+                    650: '#b91c1c',
+
+                    700: '#b91c1c',
+
+                    800: '#991b1b',
+
+                    900: '#7f1d1d',
+
+                    950: '#450a0a'
+
+                },
+
+                green: {
+
+                    50: '#f0fdf4',
+
+                    100: '#dcfce7',
+
+                    200: '#bbf7d0',
+
+                    300: '#86efac',
+
+                    400: '#1b7a4c',
+
+                    500: '#198754',
+
+                    600: '#135e3b',
+
+                    650: '#0f4c30',
+
+                    700: '#0d4029',
+
+                    800: '#0b3320',
+
+                    900: '#082618',
+
+                    950: '#05130c'
+
+                },
+
+                navy: {
+
+                    50: '#f0f4f8',
+
+                    100: '#dbe3ec',
+
+                    200: '#bdcbda',
+
+                    300: '#90abcb',
+
+                    400: '#5d85b7',
+
+                    500: '#3b659c',
+
+                    600: '#19396a',
+
+                    650: '#142e56',
+
+                    700: '#142e56',
+
+                    800: '#102443',
+
+                    900: '#0d1e37',
+
+                    950: '#07101f'
+
+                }
+
+            };
+
+            const r = {
+
+                red: '220, 38, 38',
+
+                green: '19, 94, 59',
+
+                navy: '25, 57, 106'
+
+            };
+
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+
+
+            window.tailwindConfigColors = {
+
+                primary: '#0f172a',
+
+                secondary: '#1e293b',
+
+                accent: '#fbbf24',
+
+                teal: '#14b8a6',
+
+                red: colorPresets[themeColor] || colorPresets.red
+
+            };
+
+        })();
+
+
+
+        tailwind.config = {
+
+            darkMode: 'class',
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['Inter', 'sans-serif'],
+
+                        display: ['Outfit', 'sans-serif'],
+
+                    },
+
+                    colors: window.tailwindConfigColors,
+
+                    animation: {
+
+                        'spin-slow': 'spin 3s linear infinite',
+
+                        'marquee': 'marquee 25s linear infinite',
+
+                        'marquee-y': 'marqueeY 15s linear infinite',
+
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+
+                    },
+
+                    keyframes: {
+
+                        marquee: {
+
+                            '0%': { transform: 'translateX(0%)' },
+
+                            '100%': { transform: 'translateX(-50%)' },
+
+                        },
+
+                        marqueeY: {
+
+                            '0%': { transform: 'translateY(0%)' },
+
+                            '100%': { transform: 'translateY(-50%)' },
+
+                        },
+
+                        pulseGlow: {
+
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+
+
+
+</head>
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+
+<div id="preloader">
+
+        <div class="flex flex-col items-center">
+
+            <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12" stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+        <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+        <script src="../header/header.js"></script>
+
+<style>
+
+    /* ===== Profil Page Styles ===== */
+
+    .profil-section-label {
+
+        display: inline-block;
+
+        background: rgb(var(--brand-color, 220, 38, 38));
+
+        color: #fff;
+
+        font-family: 'Outfit', sans-serif;
+
+        font-size: 0.72rem;
+
+        font-weight: 800;
+
+        letter-spacing: 0.12em;
+
+        text-transform: uppercase;
+
+        padding: 4px 14px;
+
+        border-radius: 999px;
+
+        margin-bottom: 20px;
+
+    }
+
+    .why-card {
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 20px 18px;
+
+        border-radius: 14px;
+
+        border: 1px solid #f1f5f9;
+
+        background: #fff;
+
+        transition: box-shadow 0.25s, transform 0.25s;
+
+    }
+
+    .dark .why-card {
+
+        background: #1e293b;
+
+        border-color: #334155;
+
+    }
+
+    .why-card:hover {
+
+        box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+
+        transform: translateY(-4px);
+
+    }
+
+    .why-icon {
+
+        width: 44px; height: 44px;
+
+        border-radius: 10px;
+
+        display: flex; align-items: center; justify-content: center;
+
+        font-size: 1.2rem;
+
+        background: rgba(var(--brand-color, 220, 38, 38), 0.1);
+
+        color: rgb(var(--brand-color, 220, 38, 38));
+
+        flex-shrink: 0;
+
+    }
+
+    /* Timeline */
+
+    .timeline-wrap {
+
+        position: relative;
+
+        padding: 20px 0;
+
+    }
+
+    .timeline-wrap::before {
+
+        content: '';
+
+        position: absolute;
+
+        left: 50%;
+
+        top: 0; bottom: 0;
+
+        width: 2px;
+
+        background: #e2e8f0;
+
+        transform: translateX(-50%);
+
+    }
+
+    .dark .timeline-wrap::before { background: #334155; }
+
+    .tl-item {
+
+        display: flex;
+
+        justify-content: flex-end;
+
+        padding-right: calc(50% + 40px);
+
+        margin-bottom: 56px;
+
+        position: relative;
+
+    }
+
+    .tl-item.right {
+
+        justify-content: flex-start;
+
+        padding-right: 0;
+
+        padding-left: calc(50% + 40px);
+
+    }
+
+    .tl-dot {
+
+        position: absolute;
+
+        left: 50%;
+
+        top: 18px;
+
+        transform: translateX(-50%);
+
+        width: 16px; height: 16px;
+
+        border-radius: 50%;
+
+        background: rgb(var(--brand-color, 220, 38, 38));
+
+        border: 3px solid #fff;
+
+        box-shadow: 0 0 0 2px rgb(var(--brand-color, 220, 38, 38));
+
+        z-index: 1;
+
+    }
+
+    .dark .tl-dot { border-color: #1e293b; }
+
+    .tl-card {
+
+        background: #fff;
+
+        border: 1px solid #f1f5f9;
+
+        border-radius: 14px;
+
+        padding: 18px 20px;
+
+        max-width: 380px;
+
+        width: 100%;
+
+        box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+
+    }
+
+    .dark .tl-card {
+
+        background: #1e293b;
+
+        border-color: #334155;
+
+    }
+
+    .tl-year {
+
+        font-family: 'Outfit', sans-serif;
+
+        font-size: 1.5rem;
+
+        font-weight: 900;
+
+        color: rgb(var(--brand-color, 220, 38, 38));
+
+        margin-bottom: 4px;
+
+    }
+
+    @media (max-width: 768px) {
+
+        .timeline-wrap::before { left: 20px; }
+
+        .tl-item, .tl-item.right {
+
+            justify-content: flex-start;
+
+            padding-left: 56px;
+
+            padding-right: 0;
+
+        }
+
+        .tl-dot { left: 20px; }
+
+        .tl-card { max-width: 100%; }
+
+    }
+
+</style>
+
+
+
+<main style="padding-top: 80px; min-height: 80vh;" class="bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+
+
+    <!-- Hero Header -->
+
+    <section class="pt-12 pb-6">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center gs-reveal">
+
+                <span class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">Portal Informasi</span>
+
+                <h2 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white">
+
+                    TENTANG KAMI
+
+                </h2>
+
+                <p class="text-slate-500 dark:text-slate-400 mt-2 font-semibold">SMKN 1 MOJOKERTO</p>
+
+                <div class="w-24 h-1 bg-red-600 mx-auto mt-4 rounded-full"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== 1. INTRO HERO ===== -->
+
+    <section class="py-12 bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+            <div class="flex flex-col md:flex-row items-center gap-14 gs-reveal">
+
+                <!-- Teks kiri -->
+
+                <div class="w-full md:flex-1">
+
+                    <h1 class="font-display font-black text-3xl md:text-4xl lg:text-5xl text-slate-800 dark:text-white leading-tight mb-6">
+
+                        Selamat Datang di<br>SMKN 1 Mojokerto
+
+                    </h1>
+
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-justify mb-4">
+
+                        Sekolah Menengah Kejuruan Negeri (SMKN) 1 Mojokerto merupakan institusi pendidikan kejuruan terkemuka di Kota Mojokerto yang telah berdiri sejak lama dan terus berkomitmen menghasilkan lulusan yang kompeten, berkarakter, dan siap bersaing di dunia kerja maupun dunia usaha.
+
+                    </p>
+
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-justify mb-4">
+
+                        SMKN 1 Mojokerto menyelenggarakan berbagai program keahlian yang relevan dengan kebutuhan industri, mulai dari Teknik Kendaraan Ringan, Desain Komunikasi Visual, Teknik Komputer & Jaringan, Desain Permodelan Bangunan, hingga Teknik Sepeda Motor. Kurikulum kami dirancang sesuai standar nasional dan kebutuhan dunia kerja yang terus berkembang.
+
+                    </p>
+
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-justify">
+
+                        SMKN 1 Mojokerto didirikan dengan tujuan untuk mempersiapkan generasi muda menjadi tenaga kerja terampil dan produktif sehingga mampu menciptakan lapangan kerja sendiri maupun berkontribusi dalam dunia industri nasional.
+
+                    </p>
+
+                </div>
+
+                <!-- Foto kanan -->
+
+                <div class="w-full md:w-[45%] shrink-0">
+
+                    <div class="rounded-2xl overflow-hidden border-2 border-slate-100 dark:border-slate-700 shadow-xl aspect-[4/3] bg-slate-50 dark:bg-slate-800 flex items-center justify-center">
+
+                        <!-- Ganti dengan: <img src="../images/gedung.jpg" alt="Gedung SMKN 1 Mojokerto" class="w-full h-full object-cover"> -->
+
+                        <i class="fas fa-school text-5xl text-slate-300 dark:text-slate-600"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== 2. MENGAPA KAMI ===== -->
+
+    <section class="py-20 bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+            <div class="text-center mb-12 gs-reveal">
+
+                <span class="profil-section-label">Mengapa Kami</span>
+
+                <h2 class="font-display font-black text-3xl md:text-4xl text-slate-800 dark:text-white">
+
+                    Mengapa SMKN 1 Mojokerto Menjadi Pilihan?
+
+                </h2>
+
+            </div>
+
+
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 gs-reveal">
+
+
+
+                <!-- 1 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-trophy"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Terakreditasi A</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">SMKN 1 Mojokerto terakreditasi "A" dan memenuhi standar pendidikan nasional.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 2 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Pengajar yang Kompeten</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Tenaga pendidik berpengalaman, bersertifikat, dan aktif mengikuti pelatihan industri.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 3 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-building"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Fasilitas Lengkap</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Perangkat belajar dengan kualitas premium menunjang berbagai kegiatan belajar siswa.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 4 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-graduation-cap"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Kurikulum Merdeka</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Menerapkan Kurikulum Merdeka Belajar dengan pendekatan Project-Based Learning.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 5 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-handshake"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Mitra Industri</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Kerjasama dengan puluhan perusahaan nasional untuk praktik kerja dan penyerapan lulusan.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 6 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-users"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Alumni Berprestasi</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Alumni kami siap kerja dan tersebar di berbagai perusahaan maupun berwirausaha mandiri.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 7 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-medal"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Prestasi Unggul</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Siswa kami meraih prestasi tingkat lokal, regional, maupun nasional setiap tahunnya.</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 8 -->
+
+                <div class="why-card">
+
+                    <div class="why-icon"><i class="fas fa-laptop-code"></i></div>
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm mb-1">Lab Berstandar Industri</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Laboratorium dan bengkel praktek dilengkapi peralatan sesuai standar industri terkini.</p>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== 3. SEJARAH / TIMELINE HORIZONTAL ===== -->
+
+    <section class="py-20 bg-slate-50 dark:bg-primary transition-colors duration-500 overflow-hidden">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+            <div class="mb-12 gs-reveal">
+
+                <h2 class="font-display font-black text-2xl md:text-3xl text-slate-800 dark:text-white">
+
+                    Perjalanan Panjang, Baru Saja Dimulai
+
+                </h2>
+
+            </div>
+
+
+
+            <!-- Horizontal Timeline -->
+
+            <div class="relative gs-reveal overflow-x-auto pb-4">
+
+                <div class="min-w-[700px]">
+
+
+
+                    <!-- Top: tahun + dot + garis -->
+
+                    <div class="flex items-start relative mb-0">
+
+                        <!-- Garis horizontal -->
+
+                        <div class="absolute top-[52px] left-0 right-0 h-0.5 bg-slate-200 dark:bg-slate-700 z-0"></div>
+
+
+
+                        <!-- Item 1: 2004 -->
+
+                        <div class="flex-1 flex flex-col items-center relative z-10">
+
+                            <span class="font-display font-black text-xl text-red-600 mb-3">2004</span>
+
+                            <div class="w-10 h-10 rounded-full border-2 border-red-600 bg-slate-50 dark:bg-primary transition-colors duration-500 flex items-center justify-center">
+
+                                <div class="w-3 h-3 rounded-full bg-red-600"></div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Item 2: 2007 -->
+
+                        <div class="flex-1 flex flex-col items-center relative z-10">
+
+                            <span class="font-display font-black text-xl text-red-600 mb-3">2007</span>
+
+                            <div class="w-10 h-10 rounded-full border-2 border-red-600 bg-slate-50 dark:bg-primary transition-colors duration-500 flex items-center justify-center">
+
+                                <div class="w-3 h-3 rounded-full bg-red-600"></div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Item 3: 2012 -->
+
+                        <div class="flex-1 flex flex-col items-center relative z-10">
+
+                            <span class="font-display font-black text-xl text-red-600 mb-3">2012</span>
+
+                            <div class="w-10 h-10 rounded-full border-2 border-red-600 bg-slate-50 dark:bg-primary transition-colors duration-500 flex items-center justify-center">
+
+                                <div class="w-3 h-3 rounded-full bg-red-600"></div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Item 4: 2018 -->
+
+                        <div class="flex-1 flex flex-col items-center relative z-10">
+
+                            <span class="font-display font-black text-xl text-red-600 mb-3">2018</span>
+
+                            <div class="w-10 h-10 rounded-full border-2 border-red-600 bg-slate-50 dark:bg-primary transition-colors duration-500 flex items-center justify-center">
+
+                                <div class="w-3 h-3 rounded-full bg-red-600"></div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Item 5: 2022 -->
+
+                        <div class="flex-1 flex flex-col items-center relative z-10">
+
+                            <span class="font-display font-black text-xl text-red-600 mb-3">2022</span>
+
+                            <div class="w-10 h-10 rounded-full border-2 border-red-600 bg-slate-50 dark:bg-primary transition-colors duration-500 flex items-center justify-center">
+
+                                <div class="w-3 h-3 rounded-full bg-red-600"></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Bottom: kartu deskripsi -->
+
+                    <div class="flex items-start mt-4 gap-3">
+
+
+
+                        <div class="flex-1 bg-white dark:bg-secondary border border-slate-100 dark:border-slate-700 rounded-xl p-4 transition-colors duration-500">
+
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">SMKN 1 Mojokerto resmi didirikan dengan dua program keahlian: Teknik Komputer & Jaringan dan Teknik Mekanik Otomotif.</p>
+
+                        </div>
+
+
+
+                        <div class="flex-1 bg-white dark:bg-secondary border border-slate-100 dark:border-slate-700 rounded-xl p-4 transition-colors duration-500">
+
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Pindah ke gedung sendiri di Jl. Raya Kedungsari, Magersari, dan terus mengembangkan fasilitas belajar.</p>
+
+                        </div>
+
+
+
+                        <div class="flex-1 bg-white dark:bg-secondary border border-slate-100 dark:border-slate-700 rounded-xl p-4 transition-colors duration-500">
+
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Membuka program DKV dan TKR. Meraih akreditasi "A" dari BAN-SM sebagai bukti standar mutu pendidikan.</p>
+
+                        </div>
+
+
+
+                        <div class="flex-1 bg-white dark:bg-secondary border border-slate-100 dark:border-slate-700 rounded-xl p-4 transition-colors duration-500">
+
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Revitalisasi laboratorium dan bengkel berstandar industri. Ditetapkan sebagai SMK Rujukan nasional.</p>
+
+                        </div>
+
+
+
+                        <div class="flex-1 bg-white dark:bg-secondary border border-slate-100 dark:border-slate-700 rounded-xl p-4 transition-colors duration-500">
+
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Implementasi penuh Kurikulum Merdeka Belajar dan menjadi SMK Pusat Keunggulan (PK) Kemendikbudristek.</p>
+
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== 4. PERJALANAN KEPEMIMPINAN ===== -->
+
+    <section class="py-20 bg-slate-50 dark:bg-primary transition-colors duration-500">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+            <div class="mb-12 gs-reveal">
+
+                <span class="profil-section-label">Kepemimpinan</span>
+
+                <h2 class="font-display font-black text-2xl md:text-3xl text-slate-800 dark:text-white">
+
+                    Perjalanan Kepemimpinan Sekolah
+
+                </h2>
+
+            </div>
+
+
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 gs-reveal">
+
+
+
+                <!-- KS 1 -->
+
+                <div class="bg-white dark:bg-secondary rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+
+                    <div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+
+                        <!-- Ganti dengan: <img src="../images/ks/ks1.jpg" alt="Drs. Harol Kristiandoko, M.T." class="w-full h-full object-cover"> -->
+
+                        <i class="fas fa-user text-4xl text-slate-300 dark:text-slate-600"></i>
+
+                    </div>
+
+                    <div class="p-4 text-center">
+
+                        <div class="inline-block bg-red-100 dark:bg-red-900/30 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded-full mb-2">2004 – 2018</div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm leading-snug">Drs. Harol Kristiandoko, M.T.</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kepala Sekolah ke-1</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- KS 2 -->
+
+                <div class="bg-white dark:bg-secondary rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+
+                    <div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+
+                        <!-- Ganti dengan: <img src="../images/ks/ks2.jpg" alt="Dra. Prapti Widodo, M.Si." class="w-full h-full object-cover"> -->
+
+                        <i class="fas fa-user text-4xl text-slate-300 dark:text-slate-600"></i>
+
+                    </div>
+
+                    <div class="p-4 text-center">
+
+                        <div class="inline-block bg-red-100 dark:bg-red-900/30 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded-full mb-2">2018 – 2022</div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm leading-snug">Dra. Prapti Widodo, M.Si.</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kepala Sekolah ke-2</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- KS 3 -->
+
+                <div class="bg-white dark:bg-secondary rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow">
+
+                    <div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+
+                        <!-- Ganti dengan: <img src="../images/ks/ks3.jpg" alt="Abadi, S.Pd., M.Pd." class="w-full h-full object-cover"> -->
+
+                        <i class="fas fa-user text-4xl text-slate-300 dark:text-slate-600"></i>
+
+                    </div>
+
+                    <div class="p-4 text-center">
+
+                        <div class="inline-block bg-red-100 dark:bg-red-900/30 text-red-600 text-[10px] font-bold px-2 py-0.5 rounded-full mb-2">2022 – 2025</div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm leading-snug">Abadi, S.Pd., M.Pd.</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kepala Sekolah ke-3</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- KS 4 (Aktif) -->
+
+                <div class="bg-white dark:bg-secondary rounded-2xl overflow-hidden border-2 border-red-600 shadow-md hover:shadow-lg transition-shadow relative">
+
+                    <div class="absolute top-3 right-3 bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full z-10">Aktif</div>
+
+                    <div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+
+                        <!-- Ganti dengan: <img src="../images/ks/ks4.jpg" alt="Hidayat, S.Pd., M.Pd." class="w-full h-full object-cover"> -->
+
+                        <i class="fas fa-user text-4xl text-slate-300 dark:text-slate-600"></i>
+
+                    </div>
+
+                    <div class="p-4 text-center">
+
+                        <div class="inline-block bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full mb-2">2025 – Sekarang</div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-sm leading-snug">Hidayat, S.Pd., M.Pd.</h4>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kepala Sekolah ke-4</p>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+</main>
+
+
+
+
+
+    <footer id="kontak" class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Col 1: Identity & Contact -->
+
+                <div class="space-y-6">
+
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+
+                        <span class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN 1 MOJOKERTO</span>
+
+                        <span class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+
+                    </p>
+
+                    <ul class="space-y-3 text-sm">
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="mailto:info@smkn1mojokerto.sch.id" class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+
+                        </li>
+
+                        <li class="flex items-center gap-3">
+
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+
+                        </li>
+
+                        <li class="flex items-start gap-3">
+
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur</span>
+
+                        </li>
+
+                    </ul>
+
+                    <div class="flex space-x-3">
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fas fa-globe text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-instagram text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-facebook-f text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-whatsapp text-sm"></i>
+
+                        </a>
+
+                        <a href="#" class="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 flex items-center justify-center text-red-600 dark:text-red-500 hover:bg-red-600 hover:text-white transition shadow-sm">
+
+                            <i class="fab fa-youtube text-sm"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 2: Menu Utama & Aplikasi Siswa -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Menu Utama</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="../index.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+
+                            <li><a href="profil.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a></li>
+
+                            <li><a href="keahlian.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi Keahlian</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+
+                            <li><a href="spmb.html" class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Layanan Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Perpustakaan Digital</a>
+
+                            </li>
+
+                            <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Bursa Kerja Khusus (BKK)</a></li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Layanan Konseling</a>
+
+                            </li>
+
+                            <li><a href="#" class="hover:text-red-600 dark:hover:text-red-500 transition">Sistem Informasi Akademik</a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 3: Berita Sekolah & Pengunjung Website -->
+
+                <div class="flex flex-col justify-between space-y-8">
+
+                    <div>
+
+                        <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Berita Sekolah</h4>
+
+                        <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kegiatan Sekolah</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Prestasi</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Pengumuman</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Kemitraan & Kerja Sama</a></li>
+
+                            <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Karya & Inovasi Siswa</a></li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4
+
+                            class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">
+
+                            Jam Pelayanan</h4>
+
+                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+
+                            <li class="flex justify-between"><span>Senin - Kamis:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Jumat:</span> <span
+
+                                    class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+
+                            <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span
+
+                                    class="font-bold text-red-600 font-bold">Tutup</span></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Col 4: Lokasi Sekolah -->
+
+                <div>
+
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Lokasi Sekolah</h4>
+
+                    <div class="w-full overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+
+                        <iframe src="https://maps.google.com/maps?q=SMKN%201%20Mojokerto&t=&z=14&ie=UTF8&iwloc=&output=embed" class="w-full h-48 border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom: Partner Logos & Copyright -->
+
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <!-- Partner logos in grayscale, colored on hover -->
+
+                <div class="flex flex-wrap items-center gap-6 opacity-75 hover:opacity-100 transition-opacity">
+
+                    <span class="text-xs uppercase font-bold tracking-wider text-slate-400">Partner Kami:</span>
+
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-black tracking-widest text-slate-400 dark:text-slate-500">
+
+                        <span class="hover:text-red-600 transition cursor-default">INFRA</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">JAGOAN HOSTING</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">KOMDIGI</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">MASPION IT</span>
+
+                        <span class="hover:text-red-600 transition cursor-default">GARUDA SPARK</span>
+
+                    </div>
+
+                </div>
+
+                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+<button id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-teal text-white flex items-center justify-center neon-btn opacity-0 invisible transition-all duration-300 z-50">
+
+        <i class="fas fa-fan animate-spin-slow text-xl"></i>
+
+    </button>
+
+<div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center opacity-0 transition-opacity duration-300">
+
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-accent text-3xl"><i class="fas fa-times"></i></button>
+
+        <img id="lightbox-img" src="" alt="Zoomed image" class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+
+    </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+<script src="../main.js"></script>
+
+
+
+</body></html>
+

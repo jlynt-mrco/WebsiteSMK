@@ -1,0 +1,1095 @@
+﻿<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lowongan Kerja BKK | SMKN 1 MOJOKERTO</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;800;900&amp;display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- DB Connector -->
+    <script src="../db.js"></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        (function() {
+            const themeColor = localStorage.getItem('themeColor') || 'red';
+            const colorPresets = {
+                red: {
+                    50: '#fef2f2',
+                    100: '#fee2e2',
+                    200: '#fecaca',
+                    300: '#fca5a5',
+                    400: '#f87171',
+                    500: '#ef4444',
+                    600: '#dc2626',
+                    650: '#b91c1c',
+                    700: '#b91c1c',
+                    800: '#991b1b',
+                    900: '#7f1d1d',
+                    950: '#450a0a'
+                },
+                green: {
+                    50: '#f0fdf4',
+                    100: '#dcfce7',
+                    200: '#bbf7d0',
+                    300: '#86efac',
+                    400: '#1b7a4c',
+                    500: '#198754',
+                    600: '#135e3b',
+                    650: '#0f4c30',
+                    700: '#0d4029',
+                    800: '#0b3320',
+                    900: '#082618',
+                    950: '#05130c'
+                },
+                navy: {
+                    50: '#f0f4f8',
+                    100: '#dbe3ec',
+                    200: '#bdcbda',
+                    300: '#90abcb',
+                    400: '#5d85b7',
+                    500: '#3b659c',
+                    600: '#19396a',
+                    650: '#142e56',
+                    700: '#142e56',
+                    800: '#102443',
+                    900: '#0d1e37',
+                    950: '#07101f'
+                }
+            };
+            const r = {
+                red: '220, 38, 38',
+                green: '19, 94, 59',
+                navy: '25, 57, 106'
+            };
+            document.documentElement.style.setProperty('--brand-color', r[themeColor] || r.red);
+
+            window.tailwindConfigColors = {
+                primary: '#0f172a',
+                secondary: '#1e293b',
+                accent: '#fbbf24',
+                teal: '#14b8a6',
+                red: colorPresets[themeColor] || colorPresets.red
+            };
+        })();
+
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: window.tailwindConfigColors,
+                    animation: {
+                        'spin-slow': 'spin 3s linear infinite',
+                        'pulse-glow': 'pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        pulseGlow: {
+                            '0%, 100%': { opacity: 1, filter: 'drop-shadow(0 0 5px #14b8a6)' },
+                            '50%': { opacity: .5, filter: 'drop-shadow(0 0 15px #14b8a6)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../mobile.css">
+    <style>
+        .custom-scroll::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: rgba(var(--brand-color, 220, 38, 38), 0.4);
+            border-radius: 99px;
+        }
+
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: rgba(var(--brand-color, 220, 38, 38), 0.8);
+        }
+
+        .custom-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .active-loker-card {
+            border-color: rgba(var(--brand-color, 220, 38, 38), 0.6) !important;
+            background-color: rgba(var(--brand-color, 220, 38, 38), 0.03) !important;
+            box-shadow: 0 4px 15px -3px rgba(var(--brand-color, 220, 38, 38), 0.1), 0 4px 6px -4px rgba(var(--brand-color, 220, 38, 38), 0.1) !important;
+        }
+    </style>
+</head>
+
+<body class="text-slate-800 dark:bg-primary dark:text-slate-200 transition-colors duration-500 font-sans">
+    <div id="preloader">
+        <div class="flex flex-col items-center">
+            <svg class="w-16 h-16 animate-spin text-red-600" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="12" stroke-dasharray="100.6 25.1 100.6 25.1" stroke-linecap="butt" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="fixed w-full z-50 glass" id="navbar"></nav>
+    <script src="../header/header.js"></script>
+
+    <!-- Main Container -->
+    <main style="padding-top: 80px; min-height: 80vh;" class="text-slate-800 dark:text-slate-200">
+        
+        <!-- Header Section (Only visible in Grid mode) -->
+        <header id="loker-header" class="pt-12 pb-6 transition-all duration-300">
+            <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+                <span class="inline-block bg-red-600 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Bursa Kerja Khusus</span>
+                <h1 class="font-display font-black text-3xl md:text-5xl text-slate-800 dark:text-white uppercase">Lowongan Pekerjaan</h1>
+                <p class="text-slate-500 dark:text-slate-400 text-sm font-semibold">Temukan Peluang Karir Terbaik Bersama Mitra Industri SMKN 1 Mojokerto</p>
+                <div class="w-24 h-1 bg-red-600 mx-auto rounded-full"></div>
+
+                <!-- Live search bar -->
+                <div class="max-w-md mx-auto pt-4 relative">
+                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                        <i class="fas fa-search text-xs"></i>
+                    </span>
+                    <input type="text" id="loker-search-input" onkeyup="filterLokerGrid()" placeholder="Cari posisi pekerjaan atau nama perusahaan..." class="w-full pl-10 pr-4 py-3 text-xs rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 focus:outline-none focus:border-red-600 transition shadow-sm">
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Content Area -->
+        <section class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            
+            <!-- GRID VIEW MODE (Foto 1) -->
+            <div id="loker-grid-view" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Empty State Grid -->
+            <div id="loker-empty-state" class="hidden text-center py-20 text-slate-400">
+                <i class="fas fa-briefcase text-5xl mb-4 text-slate-300"></i>
+                <p class="text-sm">Belum ada lowongan pekerjaan yang sesuai dengan pencarian Anda.</p>
+            </div>
+
+            <!-- SPLIT VIEW / MASTER-DETAIL MODE (Foto 2 & 3) -->
+            <div id="loker-split-view" class="hidden grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Master Column (Left pane - 4 cols on desktop) -->
+                <div class="lg:col-span-4 space-y-4 lg:sticky lg:top-24 max-h-[80vh] overflow-y-auto pr-2 custom-scroll" id="loker-master-column">
+                    <!-- Back Button at the top of Left pane -->
+                    <button onclick="exitSplitView()" class="w-full bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold py-3 px-4 rounded-2xl transition flex items-center justify-center gap-2 mb-4">
+                        <i class="fas fa-arrow-left"></i> Kembali ke Tampilan Utama
+                    </button>
+                    <!-- Job stack lists rendered dynamically -->
+                    <div id="loker-master-list" class="space-y-4"></div>
+                </div>
+
+                <!-- Detail Column (Right pane - 8 cols on desktop) -->
+                <div class="lg:col-span-8 bg-white dark:bg-secondary p-6 md:p-8 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-md space-y-6 hidden lg:block" id="loker-detail-column">
+                    <!-- Rendered dynamically on card click -->
+                    <div id="loker-detail-placeholder" class="text-center py-20 text-slate-400">
+                        <i class="fas fa-mouse-pointer text-4xl mb-3 block"></i>
+                        Pilih salah satu lowongan pekerjaan di sebelah kiri untuk melihat detail lengkap.
+                    </div>
+                    <div id="loker-detail-content" class="hidden space-y-6"></div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Mobile Detail Overlay Modal -->
+    <div id="loker-mobile-detail-modal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm hidden flex-col p-4">
+        <div class="bg-white dark:bg-secondary rounded-3xl w-full max-w-lg overflow-hidden shadow-2xl flex flex-col max-h-[90vh] mx-auto my-auto border border-slate-200 dark:border-slate-800">
+            <header class="p-4 bg-slate-50 dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between shrink-0">
+                <span class="text-xs font-bold text-slate-500 uppercase tracking-wide">Detail Lowongan Kerja</span>
+                <button onclick="closeMobileDetail()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-red-600 hover:text-white text-slate-500 flex items-center justify-center transition">
+                    <i class="fas fa-times text-sm"></i>
+                </button>
+            </header>
+            <div class="p-6 overflow-y-auto flex-1 space-y-6 custom-scroll" id="loker-mobile-detail-body">
+                <!-- Mobile details loaded here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Website Footer -->
+    <footer id="kontak" class="bg-slate-50 text-slate-700 dark:bg-slate-950 dark:text-slate-300 pt-16 pb-12 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Col 1: Identity & Contact -->
+                <div class="space-y-6">
+                    <div class="flex flex-col cursor-pointer" onclick="window.location.href='../index.html'">
+                        <span class="font-display font-black text-2xl text-slate-800 dark:text-white tracking-tight leading-none">SMKN 1 MOJOKERTO</span>
+                        <span class="font-display font-bold text-xs text-slate-500 dark:text-slate-400 tracking-[0.2em] mt-1">MOJOKERTO</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                        Bersama SMKN 1 MOJOKERTO, jadilah generasi tangguh, berakhlak, dan berwawasan digital.
+                    </p>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-red-600 dark:text-red-500 w-5 text-center"></i>
+                            <a href="mailto:info@smkn1mojokerto.sch.id" class="hover:text-red-600 transition">info@smkn1mojokerto.sch.id</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-red-600 dark:text-red-500 w-5 text-center"></i>
+                            <a href="tel:+62321321943" class="hover:text-red-600 transition">(0321) 321943</a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-red-600 dark:text-red-500 w-5 text-center mt-1"></i>
+                            <span class="text-slate-600 dark:text-slate-400">Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 2: Menu Utama -->
+                <div>
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Menu Utama</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+                        <li><a href="../index.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Beranda</a></li>
+                        <li><a href="profil.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Profil Sekolah</a></li>
+                        <li><a href="keahlian.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Konsentrasi Keahlian</a></li>
+                        <li><a href="berita.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Berita</a></li>
+                        <li><a href="spmb.html" class="hover:text-red-600 dark:hover:text-red-500 transition">SPMB</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Layanan BKK -->
+                <div>
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Layanan BKK</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+                        <li><a href="bkk.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Informasi Utama BKK</a></li>
+                        <li><a href="loker.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Info Lowongan Kerja</a></li>
+                        <li><a href="kontak.html" class="hover:text-red-600 dark:hover:text-red-500 transition">Hubungi Panitia BKK</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Pelayanan -->
+                <div>
+                    <h4 class="font-bold text-slate-800 dark:text-white text-base mb-4 relative after:content-[''] after:block after:w-8 after:h-0.5 after:bg-red-600 after:mt-1">Jam Pelayanan</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 font-medium">
+                        <li class="flex justify-between"><span>Senin - Kamis:</span> <span class="font-bold text-slate-800 dark:text-white">07.00 - 15.30 WIB</span></li>
+                        <li class="flex justify-between"><span>Jumat:</span> <span class="font-bold text-slate-800 dark:text-white">07.00 - 14.30 WIB</span></li>
+                        <li class="flex justify-between"><span>Sabtu - Minggu:</span> <span class="font-bold text-red-600">Tutup</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+                <p class="text-xs text-slate-550 dark:text-slate-400 font-medium">
+                    Copyright © 2026 All right reserved | SMKN 1 MOJOKERTO | Developed by Julyant Marco M.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top & Scripts -->
+    <button id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-teal text-white flex items-center justify-center opacity-0 invisible transition-all duration-300 z-50">
+        <i class="fas fa-arrow-up text-lg"></i>
+    </button>
+
+    <script>
+        // Default Sample Loker Data matching user's screenshots
+        const defaultLoker = [
+            {
+                id: 1,
+                logo: "",
+                company: "Havanna Family Reflexology",
+                title: "Therapist",
+                location: "Surabaya",
+                salary: "Rp 3.5 - 5.5 Juta",
+                posted: "21 jam yang lalu",
+                tags: ["Prioritas", "Kontrak", "Fresh Graduate", "Junior / Entry Level", "Spa & Pijat Relaksasi"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Kontrak",
+                    level: "Junior / Entry Level",
+                    function: "Terapis Massage",
+                    education: "SMA / SMK / STM Diploma / D1 / D2 / D3",
+                    salary: "Rp 3.5 - 5.5 Juta"
+                },
+                about: "Havanna Family Reflexology merupakan tempat reflexology keluarga yang menyediakan layanan pijat dan relaksasi dengan standar pelayanan yang ramah, sopan, dan profesional. Saat ini kami membuka kesempatan bergabung sebagai Terapis untuk penempatan cabang Surabaya.",
+                responsibilities: [
+                    "Melakukan treatment reflexology, body massage sesuai dengan SOP perusahaan",
+                    "Memberikan pelayanan yang ramah, sopan, dan profesional kepada customer",
+                    "Menjaga kenyamanan, kebersihan dan kerapihan area kerja serta ruang treatment",
+                    "Memastikan kualitas pelayanan sesuai standar perusahaan"
+                ],
+                qualifications: [
+                    "Pendidikan minimal SMA/K",
+                    "Dapat mengendarai motor",
+                    "Terbuka untuk kandidat tanpa pengalaman",
+                    "Bersedia Bekerja dengan Sistem Shift",
+                    "Bersedia ditempatkan di Cabang: Citraland / Darmo / Jemursari / Manyar Surabaya"
+                ],
+                benefits: "Training Gratis, Mess (S&K berlaku), Uang Makan (selama training dan tinggal di Mess), Performance Reward (Umrah/Perjalanan Ibadah)",
+                incentives: "Bonus Hari Raya, Bonus Kinerja",
+                applyUrl: "https://wa.me/6281234567890"
+            },
+            {
+                id: 2,
+                logo: "",
+                company: "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+                title: "Brand Marketing Analyst",
+                location: "Surabaya",
+                salary: "Rp 4 - 5 Juta",
+                posted: "1 hari yang lalu",
+                tags: ["Prioritas", "Full Time", "1-2 Tahun", "Staff / Officer", "Brand Marketing"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Full Time",
+                    level: "Staff / Officer",
+                    function: "Brand Marketing / Analyst",
+                    education: "D3 / S1 Semua Jurusan",
+                    salary: "Rp 4 - 5 Juta"
+                },
+                about: "Fabrica Indonesia (PT Karya Nuansa Bahagia) adalah perusahaan FMCG yang sedang berkembang pesat di Jawa Timur. Kami mencari Brand Marketing Analyst muda berbakat untuk mengoptimalkan performa brand kami.",
+                responsibilities: [
+                    "Melakukan riset pasar dan menganalisis tren perilaku konsumen secara periodik",
+                    "Merumuskan strategi promosi, positioning, dan branding produk di berbagai channel media",
+                    "Memantau ROI kampanye marketing dan membuat laporan analisis berkala",
+                    "Bekerjasama dengan tim sales dan design untuk integrasi campaign"
+                ],
+                qualifications: [
+                    "Pendidikan minimal D3/S1 Pemasaran, Komunikasi, atau setara",
+                    "Memiliki pengalaman minimal 1 tahun di bidang marketing/brand analyst",
+                    "Mampu menganalisis data digital marketing (Google Analytics, Social Media Metrics)",
+                    "Memiliki kemampuan komunikasi dan presentasi yang baik"
+                ],
+                benefits: "Gaji Pokok Kompetitif, Tunjangan Kesehatan, Laptop Kantor, Lingkungan Kerja Kreatif",
+                incentives: "Bonus Project, Bonus Kinerja Tahunan",
+                applyUrl: "mailto:recruitment@fabricaindonesia.com"
+            },
+            {
+                id: 3,
+                logo: "",
+                company: "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+                title: "Staff Finance and Accounting",
+                location: "Surabaya",
+                salary: "Rp 4 - 5 Juta",
+                posted: "15 jam yang lalu",
+                tags: ["Prioritas", "Full Time", "1-2 Tahun", "Staff / Officer", "Akuntansi Finansial"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Full Time",
+                    level: "Staff / Officer",
+                    function: "Akunting & Keuangan",
+                    education: "SMK / D3 / S1 Akuntansi",
+                    salary: "Rp 4 - 5 Juta"
+                },
+                about: "Kami membuka kesempatan bagi tenaga profesional di bidang keuangan untuk bergabung sebagai Staff Finance and Accounting di Fabrica Indonesia. Anda akan mengelola laporan arus kas, faktur perpajakan, serta rekonsiliasi bank.",
+                responsibilities: [
+                    "Menyusun laporan keuangan berkala (bulanan dan tahunan)",
+                    "Mengelola transaksi keuangan harian, faktur, dan pembayaran vendor",
+                    "Melakukan rekonsiliasi bank secara periodik",
+                    "Mengurus administrasi perpajakan perusahaan (PPN, PPh)"
+                ],
+                qualifications: [
+                    "Pendidikan minimal D3/S1 Akuntansi atau Keuangan",
+                    "Memiliki pengalaman minimal 1 tahun di posisi Finance/Accounting",
+                    "Menguasai software akuntansi (Zahir, Accurate, atau sejenisnya)",
+                    "Teliti, jujur, dan memiliki integritas tinggi"
+                ],
+                benefits: "Gaji Pokok, Tunjangan Hari Raya (THR), BPJS Kesehatan & Ketenagakerjaan",
+                incentives: "Uang Lembur, Bonus Kinerja",
+                applyUrl: "mailto:finance@fabricaindonesia.com"
+            },
+            {
+                id: 4,
+                logo: "",
+                company: "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+                title: "Telesales",
+                location: "Surabaya",
+                salary: "Rp 2 - 5 Juta",
+                posted: "14 jam yang lalu",
+                tags: ["Prioritas", "Full Time", "1-2 Tahun", "Staff / Officer", "Telemarketing / Telesales"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Full Time",
+                    level: "Staff / Officer",
+                    function: "Penjualan / Telesales",
+                    education: "SMA / SMK / D3 Semua Jurusan",
+                    salary: "Rp 2 - 5 Juta"
+                },
+                about: "Sebagai ujung tombak penjualan produk Fabrica Indonesia lewat sambungan telepon, Anda bertanggung jawab menghubungi calon distributor/klien baru dan memelihara hubungan baik dengan pelanggan lama.",
+                responsibilities: [
+                    "Melakukan panggilan telepon kepada calon pelanggan dari database yang disediakan",
+                    "Memperkenalkan produk perusahaan dan menawarkan promosi menarik",
+                    "Mencapai target penjualan bulanan yang ditentukan",
+                    "Menginput data hasil panggilan dan transaksi ke dalam sistem CRM"
+                ],
+                qualifications: [
+                    "Pendidikan minimal SMA/SMK sederajat",
+                    "Memiliki pengalaman minimal 6 bulan sebagai Telesales/Telemarketing/Sales Counter",
+                    "Komunikatif, persuasif, dan tidak mudah menyerah",
+                    "Memiliki suara yang ramah dan intonasi yang baik saat menelepon"
+                ],
+                benefits: "Gaji Pokok, Uang Pulsa & Kuota, Training intensif penjualan",
+                incentives: "Komisi Penjualan Tinggi (Insentif tidak terbatas berdasarkan target)",
+                applyUrl: "https://wa.me/6281234567891"
+            },
+            {
+                id: 5,
+                logo: "",
+                company: "IGB Media",
+                title: "Motion Graphic Designer & AI Image Specialist",
+                location: "Surabaya",
+                salary: "Gaji Dirahasiakan",
+                posted: "2 jam yang lalu",
+                tags: ["Full Time", "Freshgraduate - 2 Tahun", "Staff / Officer", "Multimedia Editor"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Full Time",
+                    level: "Staff / Officer",
+                    function: "Multimedia & Kreatif",
+                    education: "SMK Multimedia / D3 / S1 Desain Grafis",
+                    salary: "Gaji Dirahasiakan"
+                },
+                about: "IGB Media adalah agensi kreatif terkemuka di Surabaya yang fokus pada video produksi, branding, dan teknologi AI. Kami mencari Motion Graphic Designer yang siap mengintegrasikan AI Image tools dalam alur kerja kreatif mereka.",
+                responsibilities: [
+                    "Membuat video animasi/motion graphic untuk kebutuhan promosi media sosial",
+                    "Mengembangkan konsep visual, storyboard, dan aset desain",
+                    "Bereksperimen dengan AI generator tools (Midjourney, Stable Diffusion) untuk mempercepat pembuatan aset gambar",
+                    "Berkolaborasi dengan Video Editor dan Creative Director untuk hasil video terbaik"
+                ],
+                qualifications: [
+                    "Pendidikan minimal SMK Multimedia / D3/S1 DKV/Desain Grafis",
+                    "Menguasai Adobe After Effects, Premiere Pro, Photoshop, & Illustrator",
+                    "Memiliki portofolio karya motion graphic yang menarik (Wajib dicantumkan)",
+                    "Tertarik dan antusias mempelajari teknologi AI visual generator"
+                ],
+                benefits: "Gaji Bulanan Menarik, Workplace modern dan asyik, Kopi gratis, Asuransi Kesehatan",
+                incentives: "Bonus Project Kreatif",
+                applyUrl: "https://igbmedia.com/careers"
+            },
+            {
+                id: 6,
+                logo: "",
+                company: "IGB Media",
+                title: "Photo Editor & Retoucher",
+                location: "Surabaya",
+                salary: "Gaji Dirahasiakan",
+                posted: "4 jam yang lalu",
+                tags: ["Full Time", "Freshgraduate - 2 Tahun", "Staff / Officer", "Multimedia Editor"],
+                specs: {
+                    location: "Surabaya",
+                    type: "Full Time",
+                    level: "Staff / Officer",
+                    function: "Editing Foto & Retouching",
+                    education: "SMA / SMK / D3 Desain",
+                    salary: "Gaji Dirahasiakan"
+                },
+                about: "Bergabunglah bersama tim pascaproduksi IGB Media sebagai Photo Editor & Retoucher. Anda akan menyunting, memperbaiki detail warna, dan memastikan visual foto komersial klien kami tampil sempurna.",
+                responsibilities: [
+                    "Melakukan penyuntingan dan retouching foto produk, komersial, dan arsitektur",
+                    "Memperbaiki detail warna (color grading), pencahayaan, dan membersihkan objek mengganggu",
+                    "Memastikan output foto sesuai dengan guideline branding klien",
+                    "Menyelesaikan tugas editing tepat waktu sesuai deadline project"
+                ],
+                qualifications: [
+                    "Pendidikan minimal SMA/SMK/D3 Desain Komunikasi Visual atau setara",
+                    "Ahli menggunakan Adobe Photoshop dan Lightroom",
+                    "Memiliki ketelitian tinggi terhadap detail bayangan, refleksi, dan tekstur kulit/produk",
+                    "Memiliki sense visual seni yang baik"
+                ],
+                benefits: "Gaji Tetap, Tunjangan Hari Raya, Mess/Tempat tinggal jika dari luar kota",
+                incentives: "Uang Lembur, Bonus Kerajinan",
+                applyUrl: "https://igbmedia.com/careers"
+            }
+        ];
+
+        let lokerData = [];
+        let activeLokerId = null;
+        let isSplitMode = false;
+
+        // Preloader
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                preloader.style.opacity = '0';
+                setTimeout(() => preloader.style.display = 'none', 500);
+            }
+        });
+
+        // Initialize Data
+        async function initPage() {
+            // Load data from DB
+            lokerData = await DB.load('lokerData', defaultLoker);
+            renderLoker();
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Scroll Top Button
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 400) {
+                    scrollTopBtn.classList.remove('opacity-0', 'invisible');
+                } else {
+                    scrollTopBtn.classList.add('opacity-0', 'invisible');
+                }
+            });
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Render Loker Cards
+        function renderLoker() {
+            const gridContainer = document.getElementById('loker-grid-view');
+            const masterListContainer = document.getElementById('loker-master-list');
+            const emptyState = document.getElementById('loker-empty-state');
+
+            const activeJobs = lokerData;
+
+            if (activeJobs.length === 0) {
+                gridContainer.innerHTML = '';
+                masterListContainer.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            } else {
+                emptyState.classList.add('hidden');
+            }
+
+            // 1. Render Grid Cards (Foto 1)
+            gridContainer.innerHTML = activeJobs.map(job => {
+                const logoHtml = getLogoMarkup(job);
+
+                // Split tags into priority tag and other tags
+                const hasPriority = job.tags.some(t => t.toLowerCase() === 'prioritas');
+                const cleanTags = job.tags.filter(t => t.toLowerCase() !== 'prioritas');
+
+                const tagsMarkup = cleanTags.map(tag => 
+                    `<span class="bg-red-50 dark:bg-slate-800 text-red-700 dark:text-red-400 border border-red-100 dark:border-slate-700 text-[10px] font-bold px-2 py-0.5 rounded-lg">${tag}</span>`
+                ).join(' ');
+
+                return `
+                    <div class="bg-white dark:bg-secondary border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-6 flex flex-col justify-between hover:shadow-lg transition duration-300 group/card relative" id="loker-grid-${job.id}">
+                        <!-- Top details -->
+                        <div class="space-y-4">
+                            <!-- Logo and Action buttons -->
+                            <div class="flex items-start justify-between">
+                                <div class="flex items-center gap-3">
+                                    ${logoHtml}
+                                    <div>
+                                        <h4 class="font-display font-black text-xs text-red-600 dark:text-red-400 leading-tight">${job.company}</h4>
+                                        <h3 class="font-display font-black text-base text-slate-850 dark:text-white leading-tight mt-0.5 group-hover/card:text-red-600 transition-colors cursor-pointer" onclick="enterSplitView(${job.id})">${job.title}</h3>
+                                        <p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1">
+                                            <i class="fas fa-map-marker-alt"></i> ${job.location}
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tags -->
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                ${hasPriority ? `<span class="bg-red-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-lg">Prioritas</span>` : ''}
+                                ${tagsMarkup}
+                            </div>
+                        </div>
+
+                        <!-- Footer detail (Salary and Time) -->
+                        <div class="border-t border-slate-100 dark:border-slate-800/80 pt-4 mt-6 flex items-center justify-between text-xs">
+                            <span class="font-display font-bold text-slate-800 dark:text-white flex items-center gap-1.5 text-red-600 dark:text-red-400">
+                                <i class="fas fa-wallet"></i> ${job.salary}
+                            </span>
+                            <span class="text-slate-400 flex items-center gap-1">
+                                <i class="far fa-clock"></i> ${job.posted}
+                            </span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // 2. Render Master List (Foto 2 & 3 Left column)
+            masterListContainer.innerHTML = activeJobs.map(job => {
+                const logoHtml = getLogoMarkup(job);
+                const isActive = job.id === activeLokerId ? 'active-loker-card' : '';
+
+                return `
+                    <div onclick="selectLokerDetail(${job.id})" class="bg-white dark:bg-secondary border border-slate-200 dark:border-slate-850 rounded-2xl p-4 flex flex-col justify-between hover:shadow-md transition duration-200 cursor-pointer relative ${isActive}" id="loker-master-card-${job.id}">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <div class="flex items-center gap-3">
+                                    ${logoHtml}
+                                    <div class="max-w-[170px] md:max-w-xs truncate">
+                                        <h4 class="font-display font-black text-xs text-red-500 dark:text-red-400 leading-tight truncate">${job.company}</h4>
+                                        <h3 class="font-display font-black text-base text-slate-850 dark:text-white leading-tight mt-0.5 truncate">${job.title}</h3>
+                                        <p class="text-xs text-slate-400 mt-1 flex items-center gap-1">
+                                            <i class="fas fa-map-marker-alt"></i> ${job.location}
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-t border-slate-100 dark:border-slate-800/80 pt-2 mt-4 flex items-center justify-between text-xs">
+                            <span class="font-display font-bold text-red-600 dark:text-red-400">${job.salary}</span>
+                            <span class="text-slate-400">${job.posted}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Get company logo markup
+        function getLogoMarkup(job) {
+            if (job.logo) {
+                return `<img src="${job.logo}" alt="${job.company}" class="w-12 h-12 object-cover rounded-xl border border-slate-200 dark:border-slate-700">`;
+            } else {
+                // Generate initials
+                const initials = job.company.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase();
+                return `
+                    <div class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center font-display font-black text-slate-700 dark:text-slate-300 text-sm tracking-tighter shrink-0">
+                        ${initials}
+                    </div>
+                `;
+            }
+        }
+
+        // (Like and Hide functionality removed)
+
+        // Live Search Filtering for Grid
+        function filterLokerGrid() {
+            const query = document.getElementById('loker-search-input').value.toLowerCase().trim();
+            const cards = document.querySelectorAll('#loker-grid-view > div');
+            let hasVisible = false;
+
+            lokerData.forEach((job, idx) => {
+
+                const match = job.title.toLowerCase().includes(query) || 
+                              job.company.toLowerCase().includes(query) || 
+                              job.location.toLowerCase().includes(query);
+
+                const el = document.getElementById(`loker-grid-${job.id}`);
+                if (el) {
+                    if (match) {
+                        el.classList.remove('hidden');
+                        hasVisible = true;
+                    } else {
+                        el.classList.add('hidden');
+                    }
+                }
+            });
+
+            const emptyState = document.getElementById('loker-empty-state');
+            if (!hasVisible && query !== '') {
+                emptyState.classList.remove('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+            }
+        }
+
+        // Enter Split View Layout (Master-Detail)
+        function enterSplitView(id) {
+            isSplitMode = true;
+            activeLokerId = id;
+
+            // Hide Grid view and header search
+            document.getElementById('loker-header').classList.add('hidden');
+            document.getElementById('loker-grid-view').classList.add('hidden');
+
+            // Show Split view
+            const splitView = document.getElementById('loker-split-view');
+            splitView.classList.remove('hidden');
+            splitView.classList.add('grid');
+
+            // Select active card details
+            renderLoker();
+            selectLokerDetail(id);
+        }
+
+        // Exit Split View and Return to Grid
+        function exitSplitView() {
+            isSplitMode = false;
+            activeLokerId = null;
+
+            // Hide Split view
+            const splitView = document.getElementById('loker-split-view');
+            splitView.classList.add('hidden');
+            splitView.classList.remove('grid');
+
+            // Show Grid view and header search
+            document.getElementById('loker-header').classList.remove('hidden');
+            document.getElementById('loker-grid-view').classList.remove('hidden');
+
+            renderLoker();
+        }
+
+        // Select Job for Detail View
+        function selectLokerDetail(id) {
+            activeLokerId = id;
+            
+            // Remove active classes from other master list items
+            document.querySelectorAll('[id^="loker-master-card-"]').forEach(el => {
+                el.classList.remove('active-loker-card');
+            });
+
+            // Add active class to selected master list item
+            const activeCard = document.getElementById(`loker-master-card-${id}`);
+            if (activeCard) {
+                activeCard.classList.add('active-loker-card');
+            }
+
+            // Check if on mobile (screen < 1024px)
+            if (window.innerWidth < 1024) {
+                openMobileDetail();
+            } else {
+                renderDetailPane();
+            }
+        }
+
+        // Render Right Detail Column (Foto 2 & 3 Right column)
+        function renderDetailPane() {
+            const detailPlaceholder = document.getElementById('loker-detail-placeholder');
+            const detailContent = document.getElementById('loker-detail-content');
+
+            if (!activeLokerId) {
+                detailPlaceholder.classList.remove('hidden');
+                detailContent.classList.add('hidden');
+                return;
+            }
+
+            detailPlaceholder.classList.add('hidden');
+            detailContent.classList.remove('hidden');
+
+            const job = lokerData.find(x => x.id === activeLokerId);
+            if (!job) return;
+
+            detailContent.innerHTML = getDetailsHTML(job);
+        }
+
+        // Open Mobile Detail Modal Overlay
+        function openMobileDetail() {
+            const job = lokerData.find(x => x.id === activeLokerId);
+            if (!job) return;
+
+            const modal = document.getElementById('loker-mobile-detail-modal');
+            const modalBody = document.getElementById('loker-mobile-detail-body');
+
+            modalBody.innerHTML = getDetailsHTML(job);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        // Close Mobile Detail Modal Overlay
+        function closeMobileDetail() {
+            const modal = document.getElementById('loker-mobile-detail-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Share Loker function
+        function shareLoker(company, title) {
+            if (navigator.share) {
+                navigator.share({
+                    title: `Lowongan Kerja ${title} di ${company}`,
+                    text: `Mari lamar pekerjaan sebagai ${title} di ${company} lewat BKK SMKN 1 Mojokerto!`,
+                    url: window.location.href
+                }).catch(err => console.error(err));
+            } else {
+                alert(`Tautan lowongan ${title} di ${company} disalin ke clipboard!`);
+            }
+        }
+
+        // Build HTML markup for job details view
+        function getDetailsHTML(job) {
+            
+            // Format gallery images
+            let galleryHtml = '';
+            if (job.galeri && Array.isArray(job.galeri)) {
+                const validImages = job.galeri.filter(Boolean);
+                if (validImages.length > 0) {
+                    const galleryItems = validImages.map(img => `
+                        <div class="relative overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800 group/gallery cursor-pointer" onclick="openLokerLightbox('${img}')">
+                            <img src="${img}" alt="Foto Pendukung" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover/gallery:scale-105">
+                            <div class="absolute inset-0 bg-black/25 opacity-0 group-hover/gallery:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <i class="fas fa-search-plus text-white text-base"></i>
+                            </div>
+                        </div>
+                    `).join('');
+                    galleryHtml = `
+                        <!-- Job Gallery -->
+                        <div class="space-y-3">
+                            <h4 class="font-display font-black text-slate-800 dark:text-white text-base uppercase tracking-wide">Galeri / Lampiran Lowongan :</h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                                ${galleryItems}
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+            
+            // Format responsibilities
+            let respHtml = '';
+            if (job.responsibilities && Array.isArray(job.responsibilities)) {
+                const validResp = job.responsibilities.filter(Boolean);
+                if (validResp.length > 0) {
+                    const respPoints = validResp.map(pt => `
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 mt-2 shrink-0"></span>
+                            <span>${pt}</span>
+                        </li>
+                    `).join('');
+                    respHtml = `
+                        <!-- Responsibilities -->
+                        <div class="space-y-3">
+                            <h4 class="font-display font-black text-slate-800 dark:text-white text-base uppercase tracking-wide">Tanggung Jawab Pekerjaan :</h4>
+                            <ul class="space-y-2 pl-1">
+                                ${respPoints}
+                            </ul>
+                        </div>
+                    `;
+                }
+            }
+
+            // Format qualifications
+            let qualHtml = '';
+            if (job.qualifications && Array.isArray(job.qualifications)) {
+                const validQual = job.qualifications.filter(Boolean);
+                if (validQual.length > 0) {
+                    const qualPoints = validQual.map(pt => `
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 mt-2 shrink-0"></span>
+                            <span>${pt}</span>
+                        </li>
+                    `).join('');
+                    qualHtml = `
+                        <!-- Qualifications (Foto 2) -->
+                        <div class="space-y-3">
+                            <h4 class="font-display font-black text-slate-800 dark:text-white text-base uppercase tracking-wide">Kualifikasi Pekerjaan :</h4>
+                            <ul class="space-y-2 pl-1">
+                                ${qualPoints}
+                            </ul>
+                        </div>
+                    `;
+                }
+            }
+
+            // Format benefits
+            let benefitHtml = '';
+            if (job.benefits && typeof job.benefits === 'string') {
+                const benefitPoints = job.benefits.split(',').map(b => b.trim()).filter(Boolean);
+                if (benefitPoints.length > 0) {
+                    const benefitListHtml = benefitPoints.map(pt => `
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 mt-2 shrink-0"></span>
+                            <span>${pt}</span>
+                        </li>
+                    `).join('');
+                    benefitHtml = `
+                        <!-- Benefits (Foto 2 lower) -->
+                        <div class="space-y-3">
+                            <h4 class="font-display font-black text-slate-800 dark:text-white text-base uppercase tracking-wide">Benefit Pekerjaan :</h4>
+                            <ul class="space-y-2 pl-1">
+                                ${benefitListHtml}
+                            </ul>
+                        </div>
+                    `;
+                }
+            }
+
+            // Format incentives
+            let incentiveHtml = '';
+            if (job.incentives && typeof job.incentives === 'string') {
+                const incentivePoints = job.incentives.split(',').map(i => i.trim()).filter(Boolean);
+                if (incentivePoints.length > 0) {
+                    const incentiveListHtml = incentivePoints.map(pt => `
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 mt-2 shrink-0"></span>
+                            <span>${pt}</span>
+                        </li>
+                    `).join('');
+                    incentiveHtml = `
+                        <!-- Incentives (Foto 2 lower) -->
+                        <div class="space-y-3">
+                            <h4 class="font-display font-black text-slate-800 dark:text-white text-base uppercase tracking-wide">Insentif Kompensasi :</h4>
+                            <ul class="space-y-2 pl-1">
+                                ${incentiveListHtml}
+                            </ul>
+                        </div>
+                    `;
+                }
+            }
+
+            let waHtml = '';
+            if (job.specs && job.specs.wa) {
+                let cleanWa = job.specs.wa.replace(/[^0-9]/g, '');
+                if (cleanWa.startsWith('0')) {
+                    cleanWa = '62' + cleanWa.substring(1);
+                }
+                waHtml = `
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fab fa-whatsapp text-emerald-500 mr-1"></i> No. Telepon WA</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">
+                            <a href="https://wa.me/${cleanWa}" target="_blank" class="text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-350 transition flex items-center gap-1.5">
+                                <i class="fab fa-whatsapp text-lg"></i> ${job.specs.wa}
+                            </a>
+                        </p>
+                    </div>
+                `;
+            }
+
+            let emailHtml = '';
+            if (job.specs && job.specs.email) {
+                emailHtml = `
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-envelope text-red-655 mr-1"></i> Email</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white leading-tight">
+                            <a href="mailto:${job.specs.email}" class="text-red-600 dark:text-red-500 hover:text-red-700 dark:hover:text-red-400 transition flex items-center gap-1.5">
+                                <i class="fas fa-envelope text-sm"></i> ${job.specs.email}
+                            </a>
+                        </p>
+                    </div>
+                `;
+            }
+
+            let urlHtml = '';
+            if (job.specs && job.specs.url) {
+                urlHtml = `
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-link text-red-655 mr-1"></i> Link / URL</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white leading-tight">
+                            <a href="${job.specs.url}" target="_blank" class="text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 transition flex items-center gap-1.5">
+                                <i class="fas fa-external-link-alt text-xs"></i> Buka Tautan
+                            </a>
+                        </p>
+                    </div>
+                `;
+            }
+
+            return `
+                <!-- Header (Foto 3 top) -->
+                <div class="border-b border-slate-100 dark:border-slate-800/80 pb-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div class="space-y-1">
+                        <h2 class="font-display font-black text-2xl md:text-3xl text-slate-800 dark:text-white leading-tight">${job.title}</h2>
+                        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
+                            <span class="font-semibold text-red-600 dark:text-red-400 flex items-center gap-1">
+                                <i class="fas fa-building"></i> ${job.company}
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <i class="far fa-clock"></i> ${job.posted}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Specification Table (Foto 3 middle grid) -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 bg-slate-50 dark:bg-slate-900/60 p-6 rounded-3xl border border-slate-100 dark:border-slate-800/80">
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-map-marker-alt text-red-655 mr-1"></i> Lokasi</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">${job.specs.location}</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-briefcase text-red-655 mr-1"></i> Tipe Pekerjaan</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">${job.specs.type}</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-user-tie text-red-655 mr-1"></i> Level Pekerjaan</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">${job.specs.level}</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-cogs text-red-655 mr-1"></i> Fungsi</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">${job.specs.function}</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-graduation-cap text-red-655 mr-1"></i> Pendidikan</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white leading-tight">${job.specs.education}</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest block"><i class="fas fa-wallet text-red-655 mr-1"></i> Gaji</span>
+                        <p class="text-sm font-bold text-slate-800 dark:text-white">${job.specs.salary}</p>
+                    </div>
+                    ${waHtml}
+                    ${emailHtml}
+                    ${urlHtml}
+                </div>
+
+                ${galleryHtml}
+
+                <!-- Job Description (Foto 3 lower) -->
+                <div class="space-y-6 text-[15px] text-slate-650 dark:text-slate-350 leading-relaxed">
+                    ${job.about ? `
+                    <div class="space-y-2">
+                        <p class="text-justify font-medium text-slate-700 dark:text-slate-300">${job.about}</p>
+                    </div>
+                    ` : ''}
+
+                    ${respHtml}
+
+                    ${qualHtml}
+
+                    ${benefitHtml}
+
+                    ${incentiveHtml}
+                </div>
+
+                <!-- Footer report link -->
+                <div class="border-t border-slate-100 dark:border-slate-800/80 pt-6 mt-8 flex items-center justify-between text-xs text-slate-400">
+                    <a href="mailto:spmb@smkn1mojokerto.sch.id?subject=Laporan Lowongan Kerja: ${job.title} di ${job.company}" class="hover:text-red-600 transition flex items-center gap-1.5">
+                        <i class="fas fa-flag"></i> Laporkan lowongan kerja / perusahaan
+                    </a>
+                </div>
+            `;
+        }
+
+        // Lightbox Zoom Event Handlers
+        function openLokerLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            if (lightbox && img) {
+                img.src = src;
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+                setTimeout(() => {
+                    lightbox.classList.remove('opacity-0');
+                    img.classList.remove('scale-95');
+                    img.classList.add('scale-100');
+                }, 50);
+            }
+        }
+
+        function closeLokerLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            if (lightbox && img) {
+                lightbox.classList.add('opacity-0');
+                img.classList.remove('scale-100');
+                img.classList.add('scale-95');
+                setTimeout(() => {
+                    lightbox.classList.remove('flex');
+                    lightbox.classList.add('hidden');
+                    img.src = '';
+                }, 300);
+            }
+        }
+
+        // Initialize script
+        document.addEventListener('DOMContentLoaded', initPage);
+    </script>
+
+    <!-- Lightbox Modal for Vacancy Gallery Zoom -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-black/95 hidden items-center justify-center opacity-0 transition-opacity duration-300">
+        <button onclick="closeLokerLightbox()" class="absolute top-6 right-6 text-white hover:text-red-500 text-3xl"><i
+                class="fas fa-times"></i></button>
+        <img id="lightbox-img" src="" alt="Zoomed image"
+            class="max-w-[90%] max-h-[90vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+    </div>
+</body>
+
+</html>

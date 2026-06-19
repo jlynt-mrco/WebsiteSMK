@@ -1,0 +1,939 @@
+{
+    "albumData": {
+        "pameran-karya": {
+            "title": "Pameran Karya Siswa",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1513542789411-b6a5d4f31634?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1517048676732-d65bc937f952?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1606761568499-6d2451b23c66?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1427504494785-3a9ca7044f45?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1516321497487-e288fb19713f?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "omni-sains": {
+            "title": "OMNI Sains Indonesia",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1532094349884-543bc11b234d?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1576086213369-97a306d36557?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1518152006812-edab29b069ac?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1530210124221-d342b1235018?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1445620466293-d731999d714d?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1562774053-701939374585?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1507413245164-6160d8298b31?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1554475901-4538ddfbccc2?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1579389083046-e3df9c2b3325?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "jambore-aino": {
+            "title": "Jambore AINO 2025",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1504280390367-361c6d9f38f4?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1478131143081-80f7f84ca84d?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1533240332313-0db49b439ad3?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1508873696983-2df519f0397e?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1464822759023-fed622ff2c3b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1501555088652-021faa106b9b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1475924156734-496f6cac6ec1?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1441974231531-c6227db76b6e?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1470071459604-3b5ec3a7fe05?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1469474968028-56623f02e42e?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "pagelaran-budaya": {
+            "title": "Pagelaran Kebudayaan",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1460661419201-fd4cecdf8a8b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1508962914676-134849a727f0?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1465847899084-d164df4dedc6?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1459749411175-04bf5292ceea?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1506157786151-b8491531f063?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1516450360452-9312f5e86fc7?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1484755560693-a4074577af3a?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1501386761578-eac5c94b800a?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1481886107889-be2a7de3fe67?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "hut-pgri": {
+            "title": "HUT PGRI Ke-79",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1524178232363-1fb2b075b655?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1497633762265-9d179a990aa6?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1427504494785-3a9ca7044f45?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1544535830-9df3f56fff6a?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1456513080510-7bf3a84b82f8?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1501290791795-1424f0576e4e?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1588072432836-e10032774350?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1510531704581-5b2870972060?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "in-house-training": {
+            "title": "In House Training 2024",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1515187029135-18ee286d815b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1528605248644-14dd04022da1?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1542744094-2ab25be78b90?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1434030216411-0b793f4b4173?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1556761175-5973dc0f32e7?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1507537297725-24a1c029d3ca?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-15222071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1455390582262-044cdead277a?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "pengurus-osis": {
+            "title": "Pengurus Osis 2024-2025",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1529070538774-1843cb3265df?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1517245386807-bb43f82c33c4?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1556761175-b413da4baf72?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1531545514256-b1400bc00f31?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1543269865-cbf427effbad?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1517486808906-6ca8b3f04846?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1515187029135-18ee286d815b?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "kunjungan-prakerin": {
+            "title": "Kunjungan Prakerin",
+            "images": [
+                "https:\/\/images.unsplash.com\/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1581092921461-eab62e97a780?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1537462715879-360eeb61a0bc?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1563770660941-20978e870e26?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1581092335397-9583fe92d232?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1504917595217-d4dc5ebe6122?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1416339306562-f3d12fefd36f?q=80&w=800&auto=format&fit=crop",
+                "https:\/\/images.unsplash.com\/photo-1513828742140-ccaa34f3be09?q=80&w=800&auto=format&fit=crop"
+            ]
+        },
+        "hut-hut-hut": {
+            "title": "HUT HUT HUT",
+            "images": []
+        }
+    },
+    "allBerita": [
+        {
+            "id": 4,
+            "judul": "UNIM UWELEKK",
+            "kategori": "Prestasi",
+            "tanggal": "2026-06-02",
+            "gambar": "..\/uploads\/berita\/unim-uwelekk\/IMG_0707_JPG_1780365889.jpeg",
+            "deskripsi": "<p class=\"mb-4\">UNIM UWELEKK LEKK NGUELAG WIFI E<\/p>",
+            "penulis": "Humas SKANESA",
+            "dibaca": "3 Menit Baca",
+            "dilihat": "0 Dilihat",
+            "galeri": [
+                "..\/uploads\/berita\/unim-uwelekk\/IMG_0707_JPG_1780365889.jpeg",
+                "..\/uploads\/berita\/unim-uwelekk\/WhatsApp_Image_2026_05_21_at_20_07_10_1780365889.jpeg",
+                "..\/uploads\/berita\/unim-uwelekk\/IMG_0707_JPG_1780365889.jpeg"
+            ]
+        },
+        {
+            "id": 2,
+            "judul": "Upacara Peringatan Hari Pahlawan Berlangsung Khidmat",
+            "kategori": "Kegiatan Sekolah",
+            "tanggal": "2025-11-24",
+            "gambar": "https:\/\/images.unsplash.com\/photo-1503676260728-1c00da094a0b?w=600&auto=format&fit=crop",
+            "penulis": "Humas SKANESA",
+            "dibaca": "3 Menit Baca",
+            "dilihat": "150 Dilihat",
+            "deskripsi": "<p class=\"mb-4\">Peringatan Hari Pahlawan tahun ini dilaksanakan secara meriah dan khidmat di halaman utama SMKN 1 MOJOKERTO. Seluruh guru, tenaga kependidikan, serta perwakilan siswa hadir dengan mengenakan pakaian adat tradisional dan kostum pejuang tempo dulu.<\/p>",
+            "galeri": [
+                "https:\/\/images.unsplash.com\/photo-1503676260728-1c00da094a0b?w=600&auto=format&fit=crop"
+            ]
+        },
+        {
+            "id": 3,
+            "judul": "Dies Natalis SMKN 1 MOJOKERTO ke-6: Perayaan Kreativitas",
+            "kategori": "Kegiatan Sekolah",
+            "tanggal": "2025-11-20",
+            "gambar": "https:\/\/images.unsplash.com\/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop",
+            "penulis": "Humas SKANESA",
+            "dibaca": "3 Menit Baca",
+            "dilihat": "302 Dilihat",
+            "deskripsi": "<p class=\"mb-4\">Kemeriahan perayaan Dies Natalis ke-6 SMKN 1 MOJOKERTO sukses mencuri perhatian publik. Acara yang bertajuk \"Sinergi Kreativitas Menuju Sekolah Unggul\" ini diisi dengan pameran gelar karya siswa dari seluruh program keahlian.<\/p>",
+            "galeri": [
+                "https:\/\/images.unsplash.com\/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop"
+            ]
+        }
+    ],
+    "allTestimonials": [
+        {
+            "id": 1,
+            "name": "Andi Saputra",
+            "status": "Software Engineer @ Tokopedia",
+            "category": "Alumni",
+            "rating": 5,
+            "text": "Fasilitas lab komputer yang lengkap dan pembelajaran berbasis proyek riil membuat transisi saya ke dunia kerja sangat lancar. Guru-guru RPL sangat suportif dan berorientasi masa depan.",
+            "info": "Alumni RPL 2020",
+            "approved": true
+        },
+        {
+            "id": 2,
+            "name": "Citra Lestari",
+            "status": "HRD PT Maspion IT",
+            "category": "Partner Industri",
+            "rating": 5,
+            "text": "Lulusan SMKN 1 Mojokerto selalu unggul dalam hal kedisiplinan and etos kerja. Kemampuan adaptasi dan pemecahan masalah mereka patut diacungi jempol saat magang maupun bekerja.",
+            "info": "Mitra Industri",
+            "approved": true
+        },
+        {
+            "id": 3,
+            "name": "Haji Budi Santoso",
+            "status": "Wali Murid Kelas XII TKR",
+            "category": "Wali Murid",
+            "rating": 5,
+            "text": "Saya sangat bangga melihat perkembangan kemandirian dan kedisiplinan anak saya sejak menempuh pendidikan di sini. Sekolah tidak hanya melatih skill, tetapi juga karakter berakhlak mulia.",
+            "info": "Orang Tua Murid",
+            "approved": true
+        }
+    ],
+    "spmbData": {
+        "informasi": {
+            "deskripsi": "Selamat datang di portal informasi Sistem Penerimaan Murid Baru (SPMB) **SMKN 1 MOJOKERTO**. Sebagai salah satu Sekolah Menengah Kejuruan Pusat Keunggulan di Jawa Timur, kami berkomitmen untuk melahirkan lulusan yang berkarakter unggul, kompeten secara teknis, dan berwawasan industri digital.",
+            "highlightTitle": "Keikutsertaan SPMB Jawa Timur:",
+            "highlightText": "Seluruh rangkaian proses pendaftaran dan seleksi calon peserta didik baru SMKN 1 MOJOKERTO terintegrasi secara penuh dalam sistem **SPMB Provinsi Jawa Timur Tahun Ajaran 2026\/2027**.",
+            "warningTitle": "PEMBERITAHUAN PENTING:",
+            "warningText": "Seluruh proses pendaftaran dilakukan melalui portal resmi SPMB Jawa Timur. Panitia di sekolah hanya melayani helpdesk konsultasi dan fasilitasi pendaftaran mandiri.",
+            "alurProses": [
+                "Sekolah asal melakukan entri nilai rapor siswa secara online.",
+                "Siswa melakukan verifikasi nilai rapor dan mengajukan pengambilan PIN pendaftaran.",
+                "Siswa memilih jalur seleksi (Domisili, Afirmasi, Prestasi, atau Perpindahan Orang Tua).",
+                "Siswa melakukan pemilihan program keahlian di SMKN 1 MOJOKERTO.",
+                "Sistem melakukan seleksi otomatis dan mengumumkan hasil kelulusan.",
+                "Siswa yang lolos melakukan konfirmasi dan daftar ulang sesuai jadwal."
+            ]
+        },
+        "jadwal": [
+            {
+                "id": 1,
+                "title": "Verifikasi Nilai Rapor",
+                "status": "Selesai",
+                "date": "25 Mei \u2013 8 Juni 2026",
+                "description": "Pengecekan kebenaran nilai rapor semester 1 s.d. 5 yang diunggah oleh sekolah asal."
+            },
+            {
+                "id": 2,
+                "title": "Pengambilan PIN Pendaftaran",
+                "status": "Berjalan",
+                "date": "12 Juni \u2013 2 Juli 2026",
+                "description": "Login menggunakan Nomor Induk Siswa Nasional (NISN) untuk menentukan lokasi domisili dan mendapatkan PIN."
+            },
+            {
+                "id": 3,
+                "title": "Pendaftaran Seleksi Online",
+                "status": "Mendatang",
+                "date": "3 Juli \u2013 10 Juli 2026",
+                "description": "Pemilihan sekolah tujuan dan jurusan (kompetensi keahlian) yang diminati."
+            },
+            {
+                "id": 4,
+                "title": "Pengumuman Kelulusan",
+                "status": "Mendatang",
+                "date": "14 Juli 2026 (Pukul 08:00 WIB)",
+                "description": "Hasil diumumkan serentak secara online melalui situs resmi."
+            },
+            {
+                "id": 5,
+                "title": "Daftar Ulang di Sekolah",
+                "status": "Mendatang",
+                "date": "15 Juli \u2013 16 Juli 2026",
+                "description": "Penyerahan dokumen persyaratan asli ke posko pendaftaran SMKN 1 MOJOKERTO."
+            }
+        ],
+        "persyaratan": [
+            {
+                "id": 1,
+                "title": "Kartu Keluarga (KK)",
+                "description": "Dikeluarkan minimal 1 (satu) tahun sebelum tanggal dimulainya pendaftaran SPMB."
+            },
+            {
+                "id": 2,
+                "title": "Akta Kelahiran",
+                "description": "Surat keterangan lahir asli yang sah, dengan usia maksimal 21 tahun per 1 Juli 2026."
+            },
+            {
+                "id": 3,
+                "title": "Rapor SMP\/Sederajat",
+                "description": "Nilai rapor gabungan semester 1 s.d. 5 dari sekolah asal yang telah divalidasi operator."
+            },
+            {
+                "id": 4,
+                "title": "Nomor Induk Siswa Nasional (NISN)",
+                "description": "NISN resmi yang aktif dan terdaftar secara valid dalam database nasional Dapodik."
+            },
+            {
+                "id": 5,
+                "title": "Pas Foto Terbaru",
+                "description": "Foto digital berwarna dengan ukuran 3x4 (Background merah) format JPG."
+            },
+            {
+                "id": 6,
+                "title": "Dokumen Khusus Penunjang",
+                "description": "Kartu KIP\/PIP (Afirmasi), Piagam Prestasi (Jalur Prestasi), SK Mutasi Orang Tua (Jalur Mutasi)."
+            }
+        ],
+        "jalur": [
+            {
+                "id": 1,
+                "title": "Jalur Domisili (Zonasi)",
+                "quota": "Kuota 50%",
+                "description": "Diberikan prioritas tinggi bagi calon siswa dengan domisili terdekat dari lokasi sekolah SMKN 1 MOJOKERTO.",
+                "specialRequirement": "KK asli yang membuktikan domisili minimum 1 tahun di lokasi terkait."
+            },
+            {
+                "id": 2,
+                "title": "Jalur Afirmasi",
+                "quota": "Kuota 15%",
+                "description": "Dikhususkan bagi anak dari keluarga kurang mampu, anak buruh industri, dan calon peserta didik disabilitas.",
+                "specialRequirement": "Bukti kepemilikan Kartu KIP, PIP, PKH, KPS, atau kartu jaminan sosial lainnya dari pemerintah."
+            },
+            {
+                "id": 3,
+                "title": "Jalur Prestasi",
+                "quota": "Kuota 30%",
+                "description": "Menggunakan akumulasi rata-rata nilai akademis rapor gabungan atau pencapaian prestasi lomba non-akademis.",
+                "specialRequirement": "Rata-rata nilai rapor memadai atau piagam kejuaraan minimal tingkat Kabupaten\/Kota Juara 1-3."
+            },
+            {
+                "id": 4,
+                "title": "Jalur Mutasi Orang Tua",
+                "quota": "Kuota 5%",
+                "description": "Jalur khusus bagi pendaftar yang orang tua\/walinya dipindahtugaskan dinas kerjanya, atau anak kandung pendidik.",
+                "specialRequirement": "Surat Keputusan (SK) mutasi tugas orang tua dari instansi\/perusahaan resmi."
+            }
+        ],
+        "dayaTampung": [
+            {
+                "id": 1,
+                "major": "Teknik Kendaraan Ringan (TKR)",
+                "capacity": 108
+            },
+            {
+                "id": 2,
+                "major": "Desain Komunikasi Visual (DKV)",
+                "capacity": 72
+            },
+            {
+                "id": 3,
+                "major": "Teknik Komputer dan Jaringan (TKJ)",
+                "capacity": 108
+            },
+            {
+                "id": 4,
+                "major": "Desain Pemodelan Bangunan (DPIB)",
+                "capacity": 72
+            },
+            {
+                "id": 5,
+                "major": "Teknik Sepeda Motor (TSM)",
+                "capacity": 72
+            }
+        ],
+        "tataCara": [
+            {
+                "id": 1,
+                "title": "Verifikasi Rapor",
+                "description": "Login ke portal SPMB Jatim menggunakan NISN untuk memeriksa kebenaran nilai rapor SMP Anda."
+            },
+            {
+                "id": 2,
+                "title": "Ambil PIN Pendaftaran",
+                "description": "Ajukan pengambilan PIN dengan memasukkan data KK, domisili, dan mengunggah berkas wajib."
+            },
+            {
+                "id": 3,
+                "title": "Login Portal Pendaftaran",
+                "description": "Masuk kembali ke portal menggunakan kombinasi NISN and PIN pendaftaran Anda yang valid."
+            },
+            {
+                "id": 4,
+                "title": "Pilih Sekolah",
+                "description": "Pilih sekolah tujuan pendaftaran Anda, yakni **SMKN 1 MOJOKERTO**."
+            },
+            {
+                "id": 5,
+                "title": "Pilih Jurusan",
+                "description": "Tentukan hingga 3 kompetensi keahlian yang paling Anda prioritaskan di SMKN 1 MOJOKERTO."
+            },
+            {
+                "id": 6,
+                "title": "Finalisasi & Cetak Bukti",
+                "description": "Periksa ulang pilihan Anda, tekan tombol Submit, lalu unduh dan cetak Bukti Pendaftaran."
+            },
+            {
+                "id": 7,
+                "title": "Pantau Hasil Real-Time",
+                "description": "Secara berkala cek posisi peringkat Anda pada laman hasil seleksi portal SPMB Jatim."
+            }
+        ],
+        "pengumuman": [
+            {
+                "id": 1,
+                "badgeType": "PDF",
+                "date": "22 Mei 2026",
+                "title": "Brosur Resmi SPMB SMKN 1 MOJOKERTO TA 2026\/2027",
+                "description": "Panduan lengkap kompetensi keahlian, profil sekolah, dan peta jalur.",
+                "actionText": "Unduh Brosur",
+                "actionUrl": "#"
+            },
+            {
+                "id": 2,
+                "badgeType": "Info Terbaru",
+                "date": "15 Mei 2026",
+                "title": "Ketentuan Batas Akhir Sinkronisasi Nilai Rapor",
+                "description": "Informasi batas waktu entri nilai rapor oleh sekolah asal di sistem dindik.",
+                "actionText": "Detail Info",
+                "actionUrl": "#"
+            },
+            {
+                "id": 3,
+                "badgeType": "Berita",
+                "date": "10 Mei 2026",
+                "title": "Jadwal Pelayanan Offline Helpdesk SPMB di Kampus",
+                "description": "Informasi jam layanan konsultasi tatap muka bagi orang tua dan calon siswa baru.",
+                "actionText": "Detail Berita",
+                "actionUrl": "#"
+            }
+        ],
+        "kontakPanitia": {
+            "contacts": [
+                {
+                    "id": 1,
+                    "name": "WhatsApp Panitia 1",
+                    "phone": "0812-3456-7890 (Pak Budi)",
+                    "link": "https:\/\/wa.me\/6281234567890"
+                },
+                {
+                    "id": 2,
+                    "name": "WhatsApp Panitia 2",
+                    "phone": "0898-7654-3210 (Bu Siti)",
+                    "link": "https:\/\/wa.me\/6289876543210"
+                }
+            ],
+            "email": "spmb@smkn1mojokerto.sch.id",
+            "serviceHours": "Senin - Jumat: 08:00 - 15:00 WIB | Sabtu: 08:00 - 12:00 WIB",
+            "address": "Kampus SMKN 1 MOJOKERTO (Gedung Pusat Informasi & Layanan Publik Lantai 1), Jl. Raya Kedungsari, Magersari, Kota Mojokerto, Jawa Timur."
+        },
+        "daftarSekarang": {
+            "registrationUrl": "https:\/\/ppdbjatim.net",
+            "title": "Sudah Siap Melakukan Pendaftaran?",
+            "description": "Anda akan diarahkan langsung menuju portal pendaftaran terpusat resmi Dinas Pendidikan Provinsi Jawa Timur (PPDB Jatim).",
+            "buttonText": "DAFTAR SPMB",
+            "note": "* Pastikan Anda telah memiliki PIN pendaftaran dan berkas persyaratan yang lengkap sebelum mengakses portal."
+        }
+    },
+    "kontakData": [
+        {
+            "id": "tu",
+            "title": "Tata Usaha & Umum",
+            "desc": "Layanan administrasi persuratan, legalisir ijazah, dan informasi umum sekolah.",
+            "hours": "Senin - Jumat | 07:00 - 15:30",
+            "phone": "(0321) 321943",
+            "email": "tu@smkn1mojokerto.sch.id",
+            "icon": "fa-building"
+        },
+        {
+            "id": "humas",
+            "title": "Humas & Hubin",
+            "desc": "Layanan kemitraan industri, magang kerja (prakerin), kunjungan industri, dan BKK.",
+            "hours": "Senin - Jumat | 07:00 - 15:30",
+            "phone": "+62 812-3456-7890",
+            "email": "humas@smkn1mojokerto.sch.id",
+            "icon": "fa-handshake"
+        },
+        {
+            "id": "kesiswaan",
+            "title": "Kesiswaan & OSIS",
+            "desc": "Informasi ekstrakurikuler, beasiswa prestasi, kedisiplinan, dan kegiatan organisasi kesiswaan.",
+            "hours": "Senin - Jumat | 07:00 - 15:30",
+            "phone": "+62 823-4567-8901",
+            "email": "kesiswaan@smkn1mojokerto.sch.id",
+            "icon": "fa-running"
+        },
+        {
+            "id": "spmb",
+            "title": "Pendaftaran (SPMB)",
+            "desc": "Pusat bantuan SPMB, informasi persyaratan masuk, jalur seleksi, dan daftar ulang.",
+            "hours": "Jam Kerja SPMB (Selama Jalur Dibuka)",
+            "phone": "+62 834-5678-9012",
+            "email": "spmb@smkn1mojokerto.sch.id",
+            "icon": "fa-user-plus"
+        }
+    ],
+    "newsCategories": [
+        "Prestasi",
+        "Kegiatan Sekolah",
+        "Pengumuman",
+        "Kemitraan & Kerja Sama",
+        "Karya & Inovasi Siswa",
+        "Artikel & Edukasi",
+        "Alumni"
+    ],
+    "bkkData": {
+        "team": [
+            {
+                "id": 1,
+                "initials": "HP",
+                "name": "Hidayat, S.Pd., M.Pd.",
+                "role": "Penanggung Jawab",
+                "subrole": "Kepala SMKN 1 Mojokerto",
+                "color": "red"
+            },
+            {
+                "id": 2,
+                "initials": "BW",
+                "name": "Drs. Bambang Wijanarko",
+                "role": "Ketua BKK",
+                "subrole": "Koordinator Karir & Industri",
+                "color": "teal"
+            },
+            {
+                "id": 3,
+                "initials": "RK",
+                "name": "Rina Kartika, S.Pd.",
+                "role": "Sekretaris BKK",
+                "subrole": "Administrasi & Surat Resmi",
+                "color": "amber"
+            },
+            {
+                "id": 4,
+                "initials": "SW",
+                "name": "Sri Wahyuni, S.E.",
+                "role": "Bendahara BKK",
+                "subrole": "Pengelola Anggaran Operasional",
+                "color": "purple"
+            }
+        ],
+        "partners": [
+            {
+                "id": 1,
+                "acronym": "AHM",
+                "name": "PT Astra Honda Motor",
+                "industry": "Industri Manufaktur Otomotif",
+                "category": "otomotif",
+                "tags": [
+                    "Penyaluran Lulusan",
+                    "Magang\/PKL"
+                ]
+            },
+            {
+                "id": 2,
+                "acronym": "MSP",
+                "name": "PT Maspion IT \/ Group",
+                "industry": "Manufaktur & IT Services",
+                "category": "otomotif",
+                "tags": [
+                    "Penyaluran Lulusan",
+                    "Kelas Industri"
+                ]
+            },
+            {
+                "id": 3,
+                "acronym": "TLK",
+                "name": "PT Telkom Indonesia",
+                "industry": "Infrastruktur & Jaringan IT",
+                "category": "it",
+                "tags": [
+                    "Magang\/PKL",
+                    "Guru Tamu"
+                ]
+            },
+            {
+                "id": 4,
+                "acronym": "JH",
+                "name": "Jagoan Hosting",
+                "industry": "Web Hosting & Cloud Services",
+                "category": "it",
+                "tags": [
+                    "Penyaluran Lulusan",
+                    "Magang\/PKL"
+                ]
+            },
+            {
+                "id": 5,
+                "acronym": "PAL",
+                "name": "PT PAL Indonesia",
+                "industry": "Konstruksi Maritim & Pengelasan",
+                "category": "kontrak",
+                "tags": [
+                    "Magang\/PKL",
+                    "Guru Tamu"
+                ]
+            },
+            {
+                "id": 6,
+                "acronym": "PLT",
+                "name": "PT Hartono Istana Teknologi",
+                "industry": "Manufaktur Audio & Elektronika",
+                "category": "kontrak",
+                "tags": [
+                    "Penyaluran Lulusan",
+                    "Kelas Industri"
+                ]
+            }
+        ],
+        "marqueeLogos": [
+            {
+                "name": "Google",
+                "icon": "fab fa-google",
+                "color": "dark:text-white"
+            },
+            {
+                "name": "Microsoft",
+                "icon": "fab fa-microsoft",
+                "color": "text-blue-600"
+            },
+            {
+                "name": "AWS",
+                "icon": "fab fa-aws",
+                "color": "text-orange-500"
+            },
+            {
+                "name": "Apple",
+                "icon": "fab fa-apple",
+                "color": "dark:text-white"
+            },
+            {
+                "name": "Meta",
+                "icon": "fab fa-meta",
+                "color": "text-blue-500"
+            },
+            {
+                "name": "Figma",
+                "icon": "fab fa-figma",
+                "color": "text-pink-500"
+            }
+        ]
+    },
+    "alumniMessages": [
+        {
+            "id": 1780356975686,
+            "nama": "JULYANT MARCO",
+            "email": "julyant@gmail.com",
+            "angkatan": "2023",
+            "jurusan": "Teknik Komputer dan Jaringan (TKJ)",
+            "pesan": "SMKN 1 MOJOKERTO",
+            "tanggal": "2026-06-01",
+            "approved": true
+        },
+        {
+            "id": 1780121817677,
+            "nama": "Julyant Marco Melandry",
+            "email": "ciombois49@gmail.com",
+            "angkatan": "2022",
+            "jurusan": "Teknik Sepeda Motor (TSM)",
+            "pesan": "MANTAPPP",
+            "tanggal": "2026-05-30",
+            "approved": true
+        },
+        {
+            "id": 1,
+            "nama": "Eko Prasetyo, S.Kom.",
+            "email": "eko.prasetyo@goto.com",
+            "angkatan": "2018",
+            "jurusan": "Rekayasa Perangkat Lunak (RPL)",
+            "pesan": "SMKN 1 Mojokerto memberikan landasan pemrograman yang kuat serta melatih kami berkolaborasi dengan standar profesional. Ini sangat membantu karier saya di GoTo.",
+            "tanggal": "2026-05-10",
+            "approved": true
+        },
+        {
+            "id": 2,
+            "nama": "Indah Lestari",
+            "email": "indah.lestari@unilever.com",
+            "angkatan": "2020",
+            "jurusan": "Kimia Industri",
+            "pesan": "Pembelajaran praktikum laboratorium yang lengkap dan disiplin tinggi di sekolah memudahkan adaptasi saya saat mengoperasikan mesin QC skala internasional.",
+            "tanggal": "2026-05-08",
+            "approved": true
+        },
+        {
+            "id": 3,
+            "nama": "Rahmat Hidayat",
+            "email": "rahmat.h@rh-cars.com",
+            "angkatan": "2019",
+            "jurusan": "Teknik Kendaraan Ringan (TKR)",
+            "pesan": "Berbekal mental kewirausahaan dan keahlian otomotif praktis yang diajarkan, saya mantap mendirikan usaha bengkel mobil mandiri setelah lulus.",
+            "tanggal": "2026-05-05",
+            "approved": true
+        }
+    ],
+    "lokerData": [
+        {
+            "company": "SMKN 1 MOJOKERTO",
+            "logo": "",
+            "title": "PENGAJAR",
+            "location": "Surabaya",
+            "salary": "Rp 3.5 - 5.5 Juta",
+            "posted": "21 jam yang lalu",
+            "tags": [
+                "Prioritas",
+                "Kontrak",
+                "Fresh Graduate",
+                "Junior \/ Entry Level",
+                "Spa & Pijat Relaksasi"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Kontrak",
+                "level": "Junior \/ Entry Level",
+                "function": "Terapis Massage",
+                "education": "SMA \/ SMK \/ STM Diploma \/ D1 \/ D2 \/ D3",
+                "salary": "Rp 3.5 - 5.5 Juta",
+                "wa": "0895808726543",
+                "email": "julyantmarco@gmail.com",
+                "url": "dmasdnasjkhdkjashda"
+            },
+            "about": "Havanna Family Reflexology merupakan tempat reflexology keluarga yang menyediakan layanan pijat dan relaksasi dengan standar pelayanan yang ramah, sopan, dan profesional. Saat ini kami membuka kesempatan bergabung sebagai Terapis untuk penempatan cabang Surabaya.",
+            "responsibilities": [
+                "Melakukan treatment reflexology, body massage sesuai dengan SOP perusahaan",
+                "Memberikan pelayanan yang ramah, sopan, dan profesional kepada customer",
+                "Menjaga kenyamanan, kebersihan dan kerapihan area kerja serta ruang treatment",
+                "Memastikan kualitas pelayanan sesuai standar perusahaan"
+            ],
+            "qualifications": [
+                "Pendidikan minimal SMA\/K",
+                "Dapat mengendarai motor",
+                "Terbuka untuk kandidat tanpa pengalaman",
+                "Bersedia Bekerja dengan Sistem Shift",
+                "Bersedia ditempatkan di Cabang: Citraland \/ Darmo \/ Jemursari \/ Manyar Surabaya"
+            ],
+            "benefits": "Training Gratis, Mess (S&K berlaku), Uang Makan (selama training dan tinggal di Mess), Performance Reward (Umrah\/Perjalanan Ibadah)",
+            "incentives": "Bonus Hari Raya, Bonus Kinerja",
+            "applyUrl": "https:\/\/wa.me\/6281234567890",
+            "galeri": [
+                "..\/uploads\/loker\/therapist\/WhatsApp_Image_2026_05_21_at_20_07_10_1780288020.jpeg"
+            ],
+            "id": 1
+        },
+        {
+            "id": 2,
+            "logo": "",
+            "company": "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+            "title": "Brand Marketing Analyst",
+            "location": "Surabaya",
+            "salary": "Rp 4 - 5 Juta",
+            "posted": "1 hari yang lalu",
+            "tags": [
+                "Prioritas",
+                "Full Time",
+                "1-2 Tahun",
+                "Staff \/ Officer",
+                "Brand Marketing"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Full Time",
+                "level": "Staff \/ Officer",
+                "function": "Brand Marketing \/ Analyst",
+                "education": "D3 \/ S1 Semua Jurusan",
+                "salary": "Rp 4 - 5 Juta"
+            },
+            "about": "Fabrica Indonesia (PT Karya Nuansa Bahagia) adalah perusahaan FMCG yang sedang berkembang pesat di Jawa Timur. Kami mencari Brand Marketing Analyst muda berbakat untuk mengoptimalkan performa brand kami.",
+            "responsibilities": [
+                "Melakukan riset pasar dan menganalisis tren perilaku konsumen secara periodik",
+                "Merumuskan strategi promosi, positioning, dan branding produk di berbagai channel media",
+                "Memantau ROI kampanye marketing dan membuat laporan analisis berkala",
+                "Bekerjasama dengan tim sales dan design untuk integrasi campaign"
+            ],
+            "qualifications": [
+                "Pendidikan minimal D3\/S1 Pemasaran, Komunikasi, atau setara",
+                "Memiliki pengalaman minimal 1 tahun di bidang marketing\/brand analyst",
+                "Mampu menganalisis data digital marketing (Google Analytics, Social Media Metrics)",
+                "Memiliki kemampuan komunikasi dan presentasi yang baik"
+            ],
+            "benefits": "Gaji Pokok Kompetitif, Tunjangan Kesehatan, Laptop Kantor, Lingkungan Kerja Kreatif",
+            "incentives": "Bonus Project, Bonus Kinerja Tahunan",
+            "applyUrl": "mailto:recruitment@fabricaindonesia.com"
+        },
+        {
+            "id": 3,
+            "logo": "",
+            "company": "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+            "title": "Staff Finance and Accounting",
+            "location": "Surabaya",
+            "salary": "Rp 4 - 5 Juta",
+            "posted": "15 jam yang lalu",
+            "tags": [
+                "Prioritas",
+                "Full Time",
+                "1-2 Tahun",
+                "Staff \/ Officer",
+                "Akuntansi Finansial"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Full Time",
+                "level": "Staff \/ Officer",
+                "function": "Akunting & Keuangan",
+                "education": "SMK \/ D3 \/ S1 Akuntansi",
+                "salary": "Rp 4 - 5 Juta"
+            },
+            "about": "Kami membuka kesempatan bagi tenaga profesional di bidang keuangan untuk bergabung sebagai Staff Finance and Accounting di Fabrica Indonesia. Anda akan mengelola laporan arus kas, faktur perpajakan, serta rekonsiliasi bank.",
+            "responsibilities": [
+                "Menyusun laporan keuangan berkala (bulanan dan tahunan)",
+                "Mengelola transaksi keuangan harian, faktur, dan pembayaran vendor",
+                "Melakukan rekonsiliasi bank secara periodik",
+                "Mengurus administrasi perpajakan perusahaan (PPN, PPh)"
+            ],
+            "qualifications": [
+                "Pendidikan minimal D3\/S1 Akuntansi atau Keuangan",
+                "Memiliki pengalaman minimal 1 tahun di posisi Finance\/Accounting",
+                "Menguasai software akuntansi (Zahir, Accurate, atau sejenisnya)",
+                "Teliti, jujur, dan memiliki integritas tinggi"
+            ],
+            "benefits": "Gaji Pokok, Tunjangan Hari Raya (THR), BPJS Kesehatan & Ketenagakerjaan",
+            "incentives": "Uang Lembur, Bonus Kinerja",
+            "applyUrl": "mailto:finance@fabricaindonesia.com"
+        },
+        {
+            "id": 4,
+            "logo": "",
+            "company": "Fabrica Indonesia (PT Karya Nuansa Bahagia)",
+            "title": "Telesales",
+            "location": "Surabaya",
+            "salary": "Rp 2 - 5 Juta",
+            "posted": "14 jam yang lalu",
+            "tags": [
+                "Prioritas",
+                "Full Time",
+                "1-2 Tahun",
+                "Staff \/ Officer",
+                "Telemarketing \/ Telesales"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Full Time",
+                "level": "Staff \/ Officer",
+                "function": "Penjualan \/ Telesales",
+                "education": "SMA \/ SMK \/ D3 Semua Jurusan",
+                "salary": "Rp 2 - 5 Juta"
+            },
+            "about": "Sebagai ujung tombak penjualan produk Fabrica Indonesia lewat sambungan telepon, Anda bertanggung jawab menghubungi calon distributor\/klien baru dan memelihara hubungan baik dengan pelanggan lama.",
+            "responsibilities": [
+                "Melakukan panggilan telepon kepada calon pelanggan dari database yang disediakan",
+                "Memperkenalkan produk perusahaan dan menawarkan promosi menarik",
+                "Mencapai target penjualan bulanan yang ditentukan",
+                "Menginput data hasil panggilan dan transaksi ke dalam sistem CRM"
+            ],
+            "qualifications": [
+                "Pendidikan minimal SMA\/SMK sederajat",
+                "Memiliki pengalaman minimal 6 bulan sebagai Telesales\/Telemarketing\/Sales Counter",
+                "Komunikatif, persuasif, dan tidak mudah menyerah",
+                "Memiliki suara yang ramah dan intonasi yang baik saat menelepon"
+            ],
+            "benefits": "Gaji Pokok, Uang Pulsa & Kuota, Training intensif penjualan",
+            "incentives": "Komisi Penjualan Tinggi (Insentif tidak terbatas berdasarkan target)",
+            "applyUrl": "https:\/\/wa.me\/6281234567891"
+        },
+        {
+            "id": 5,
+            "logo": "",
+            "company": "IGB Media",
+            "title": "Motion Graphic Designer & AI Image Specialist",
+            "location": "Surabaya",
+            "salary": "Gaji Dirahasiakan",
+            "posted": "2 jam yang lalu",
+            "tags": [
+                "Full Time",
+                "Freshgraduate - 2 Tahun",
+                "Staff \/ Officer",
+                "Multimedia Editor"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Full Time",
+                "level": "Staff \/ Officer",
+                "function": "Multimedia & Kreatif",
+                "education": "SMK Multimedia \/ D3 \/ S1 Desain Grafis",
+                "salary": "Gaji Dirahasiakan"
+            },
+            "about": "IGB Media adalah agensi kreatif terkemuka di Surabaya yang fokus pada video produksi, branding, dan teknologi AI. Kami mencari Motion Graphic Designer yang siap mengintegrasikan AI Image tools dalam alur kerja kreatif mereka.",
+            "responsibilities": [
+                "Membuat video animasi\/motion graphic untuk kebutuhan promosi media sosial",
+                "Mengembangkan konsep visual, storyboard, dan aset desain",
+                "Bereksperimen dengan AI generator tools (Midjourney, Stable Diffusion) untuk mempercepat pembuatan aset gambar",
+                "Berkolaborasi dengan Video Editor dan Creative Director untuk hasil video terbaik"
+            ],
+            "qualifications": [
+                "Pendidikan minimal SMK Multimedia \/ D3\/S1 DKV\/Desain Grafis",
+                "Menguasai Adobe After Effects, Premiere Pro, Photoshop, & Illustrator",
+                "Memiliki portofolio karya motion graphic yang menarik (Wajib dicantumkan)",
+                "Tertarik dan antusias mempelajari teknologi AI visual generator"
+            ],
+            "benefits": "Gaji Bulanan Menarik, Workplace modern dan asyik, Kopi gratis, Asuransi Kesehatan",
+            "incentives": "Bonus Project Kreatif",
+            "applyUrl": "https:\/\/igbmedia.com\/careers"
+        },
+        {
+            "id": 6,
+            "logo": "",
+            "company": "IGB Media",
+            "title": "Photo Editor & Retoucher",
+            "location": "Surabaya",
+            "salary": "Gaji Dirahasiakan",
+            "posted": "4 jam yang lalu",
+            "tags": [
+                "Full Time",
+                "Freshgraduate - 2 Tahun",
+                "Staff \/ Officer",
+                "Multimedia Editor"
+            ],
+            "specs": {
+                "location": "Surabaya",
+                "type": "Full Time",
+                "level": "Staff \/ Officer",
+                "function": "Editing Foto & Retouching",
+                "education": "SMA \/ SMK \/ D3 Desain",
+                "salary": "Gaji Dirahasiakan"
+            },
+            "about": "Bergabunglah bersama tim pascaproduksi IGB Media sebagai Photo Editor & Retoucher. Anda akan menyunting, memperbaiki detail warna, dan memastikan visual foto komersial klien kami tampil sempurna.",
+            "responsibilities": [
+                "Melakukan penyuntingan dan retouching foto produk, komersial, dan arsitektur",
+                "Memperbaiki detail warna (color grading), pencahayaan, dan membersihkan objek mengganggu",
+                "Memastikan output foto sesuai dengan guideline branding klien",
+                "Menyelesaikan tugas editing tepat waktu sesuai deadline project"
+            ],
+            "qualifications": [
+                "Pendidikan minimal SMA\/SMK\/D3 Desain Komunikasi Visual atau setara",
+                "Ahli menggunakan Adobe Photoshop dan Lightroom",
+                "Memiliki ketelitian tinggi terhadap detail bayangan, refleksi, dan tekstur kulit\/produk",
+                "Memiliki sense visual seni yang baik"
+            ],
+            "benefits": "Gaji Tetap, Tunjangan Hari Raya, Mess\/Tempat tinggal jika dari luar kota",
+            "incentives": "Uang Lembur, Bonus Kerajinan",
+            "applyUrl": "https:\/\/igbmedia.com\/careers"
+        }
+    ]
+}
